@@ -1,0 +1,122 @@
+{
+ "order": 15,
+ "project": "rag-evaluation-dashboard",
+ "number": 2,
+ "title": "RAG evaluation dashboard",
+ "category": "Improve and test RAG",
+ "summary": "Compare five ways to search on the same 380 questions and see which one finds the answer.",
+ "teaches": "Measuring retrieval",
+ "how": [
+  "Ask five kinds of search the same questions.",
+  "Check whether each one found the passages that hold the answer.",
+  "Compare the scores, and what a model answered from them."
+ ],
+ "result": "Hybrid search with a reranker had all the evidence in its top five for 74% of questions. Keyword search managed 63%.",
+ "button": "Compare",
+ "writers": [],
+ "fields": [
+  {
+   "name": "documents",
+   "label": "Documents",
+   "type": "select",
+   "options": [
+    [
+     "all",
+     "All six"
+    ],
+    [
+     "code",
+     "Flask source code"
+    ],
+    [
+     "visas",
+     "NZ visa law"
+    ],
+    [
+     "holidays",
+     "NZ holidays law"
+    ],
+    [
+     "notes",
+     "Personal notes"
+    ],
+    [
+     "kubernetes",
+     "Kubernetes docs"
+    ],
+    [
+     "wikipedia",
+     "Wikipedia chains"
+    ]
+   ]
+  },
+  {
+   "name": "metric",
+   "label": "Measure",
+   "type": "select",
+   "options": [
+    [
+     "complete",
+     "All evidence found"
+    ],
+    [
+     "recall",
+     "Share of evidence found"
+    ],
+    [
+     "mrr",
+     "How high the first right passage is (MRR)"
+    ]
+   ]
+  },
+  {
+   "name": "k",
+   "label": "Results counted",
+   "type": "select",
+   "options": [
+    [
+     "5",
+     "Top 5"
+    ],
+    [
+     "1",
+     "Top 1"
+    ],
+    [
+     "3",
+     "Top 3"
+    ],
+    [
+     "10",
+     "Top 10"
+    ]
+   ]
+  }
+ ],
+ "examples": [
+  {
+   "label": "All documents, top 5",
+   "inputs": {
+    "documents": "all",
+    "metric": "complete",
+    "k": "5"
+   }
+  },
+  {
+   "label": "Finding code",
+   "inputs": {
+    "documents": "code",
+    "metric": "mrr",
+    "k": "10"
+   }
+  },
+  {
+   "label": "Questions that chain facts",
+   "inputs": {
+    "documents": "wikipedia",
+    "metric": "recall",
+    "k": "5"
+   }
+  }
+ ]
+}

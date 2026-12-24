@@ -1,0 +1,21 @@
+[theme]
+font = "'Inter Tight':https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;700&display=swap, system-ui, sans-serif"
+baseRadius = "6px"
+
+[theme.light]
+primaryColor = "#00463c"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f2f5ee"
+textColor = "#10211d"
+
+[theme.dark]
+primaryColor = "#8fdcb0"
+backgroundColor = "#0c1a17"
+secondaryBackgroundColor = "#142722"
+textColor = "#e9f0ea"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

@@ -1,6 +1,6 @@
 # All RAG projects
 
-One web page for 14 RAG projects. RAG (retrieval-augmented generation) means a system looks things up in documents before it answers. Pick a tool, try an example, then use your own text. Behind the page, each tool is its own program.
+One web page for 15 RAG projects. RAG (retrieval-augmented generation) means a system looks things up in documents before it answers. Pick a tool, try an example, then use your own text. Behind the page, each tool is its own program.
 
 ## Start it
 
@@ -39,8 +39,11 @@ Every tool works without a language model, by quoting its sources or replaying a
 | Fine-tuned reranker | See how a model trained on finance questions reorders search results. | `fine-tuned-reranker` |
 | Hallucination detector | Paste an answer and its sources to see which sentences the sources do not support. | `rag-hallucination-detector` |
 | Prompt-injection tester | Plant a hidden order in a made-up bike shop bot and see which defences stop it. | `prompt-injection-red-teamer` |
+| RAG evaluation dashboard | Compare five ways to search on the same 380 questions and see which one finds the answer. | `rag-evaluation-dashboard` |
 
 Each tool's page says how well it did when it was tested.
+
+The RAG evaluation dashboard also has a fuller version of its own, made with Streamlit. [Its README](projects/rag-evaluation-dashboard/README.md) says how to open it or put it online.
 
 ## How it fits together
 

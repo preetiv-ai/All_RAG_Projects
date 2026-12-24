@@ -1,0 +1,1230 @@
+{
+ "model": "Qwen3.5-2B",
+ "judge": "Claude Opus 5.6",
+ "answers": {
+  "code-4": {
+   "keyword": {
+    "answer": "Config.from_prefixed_env loads environment variables starting with a specified prefix (defaulting to \"FLASK\") by dropping the prefix from the key, then attempts to parse the values using a specified JSON loading function (defaulting to json.loads) to convert them into more specific types.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Config.from_prefixed_env loads environment variables starting with a specified prefix (default \"FLASK\"), drops the prefix from the key, and converts values using a provided loading function (defaulting to JSON parsing).",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "It loads environment variables starting with a specified prefix (defaulting to \"FLASK\"), drops the prefix from the key, and converts the values using a provided loading function (defaulting to JSON parsing).",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-7": {
+   "keyword": {
+    "answer": "The session cookie is signed using a secret key derived via HMAC, with the salt set to \"cookie-session\" and the digest method set to sha1.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The session cookie is signed using the `hmac` key derivation method with a salt of \"cookie-session\" and a JSON serializer.",
+    "verdict": "partly",
+    "reason": "Leaves out the secret key."
+   },
+   "hybrid_rerank": {
+    "answer": "The session cookie is signed using a `SecureCookieSession` instance created with the data from the signed cookie, where the signature is generated using the `digest_method` (defaulting to `sha1`) and the `key_derivation` (defaulting to `hmac`) configured in the `SecureCookieSessionInterface`.",
+    "verdict": "partly",
+    "reason": "Names the right hash and key method but mixes up which class does the signing."
+   }
+  },
+  "code-10": {
+   "keyword": {
+    "answer": "The command line finds the application by locating the nearest `.env` or `.flaskenv` file to set environment variables and change the working directory to the directory containing that file.",
+    "verdict": "wrong",
+    "reason": "Loading .env files is a different step."
+   },
+   "meaning": {
+    "answer": "The command line finds the application by attempting to locate the module using `locate_app`, which imports the module and then calls `find_best_app` to determine the best app instance based on the module's location.",
+    "verdict": "partly",
+    "reason": "Leaves out that it looks in wsgi.py, then app.py."
+   },
+   "hybrid_rerank": {
+    "answer": "The command line finds the application by searching for the most common names like \"app\" or \"application\" in the module, or by locating the only Flask instance present in the module's namespace.",
+    "verdict": "partly",
+    "reason": "Leaves out that it looks in wsgi.py, then app.py."
+   }
+  },
+  "code-20": {
+   "keyword": {
+    "answer": "It checks if a given string is a variable name or a function call to get the app instance, or returns the variable directly if it is valid.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "It checks if a given string is a variable name or a function call to get the app instance, or returns the variable directly if it is a valid attribute name.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "It checks if a given string is a valid variable name or function call to get the Flask app instance, or returns the variable directly if it is a valid attribute name.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-24": {
+   "keyword": {
+    "answer": "wsgi_app is the actual WSGI application method that handles incoming requests by creating a request context and processing the request, which can be wrapped to apply middleware.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "wsgi_app is the actual WSGI application method that the WSGI server calls to execute the Flask application, which can be wrapped to apply middleware.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "wsgi_app is the actual WSGI application that handles the request by creating a request context and executing the application logic.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-33": {
+   "keyword": {
+    "answer": "The error occurs because the `SecureCookieSession` class cannot reliably track whether a session is new or empty, so it hard-codes `new` to `False`, which prevents the session from being created without a secret key.",
+    "verdict": "wrong",
+    "reason": "The empty session object raises the error because no key is set. This describes something else."
+   },
+   "meaning": {
+    "answer": "The error occurs because the `NullSession` class raises a `RuntimeError` when the secret key is not set, as shown in the `_fail` method of `NullSession`.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "When you change the session without a secret key, the `NullSession` class raises a `RuntimeError` because it cannot verify the session's integrity without the secret key to sign the cookie.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-35": {
+   "keyword": {
+    "answer": "You can send a fake request to your app in unit tests by using the `Flask.test_client()` class, which is created by calling `app.test_client()` as shown in the documentation.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "You can send a fake request to your app in unit tests by using `app.test_request_context()` to create a request environment and then using `app.test_client()` to make the request within a `with` block.",
+    "verdict": "partly",
+    "reason": "test_client() alone is enough. Creating a request context first is not needed."
+   },
+   "hybrid_rerank": {
+    "answer": "You can send a fake request to your app in unit tests by using the `app.test_client()` method, which creates a test client for the application.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-38": {
+   "keyword": {
+    "answer": "The maximum size of an upload is limited by the `max_form_memory_size` property, which defaults to 500,000 bytes unless configured otherwise.",
+    "verdict": "wrong",
+    "reason": "That limits form text fields. Uploads are limited by MAX_CONTENT_LENGTH."
+   },
+   "meaning": {
+    "answer": "The maximum size of an upload is limited by the `max_form_memory_size` property, which defaults to 500,000 bytes unless configured otherwise.",
+    "verdict": "wrong",
+    "reason": "That limits form text fields. Uploads are limited by MAX_CONTENT_LENGTH."
+   },
+   "hybrid_rerank": {
+    "answer": "The maximum size of an upload is limited by the `max_form_memory_size` attribute, which defaults to 500,000 bytes.",
+    "verdict": "wrong",
+    "reason": "That limits form text fields. Uploads are limited by MAX_CONTENT_LENGTH."
+   }
+  },
+  "code-42": {
+   "keyword": {
+    "answer": "It searches by iterating over the app's blueprints and their associated Jinja loaders, yielding tuples of (Scaffold, BaseLoader) for each blueprint found.",
+    "verdict": "partly",
+    "reason": "Leaves out the app itself, which is searched first."
+   },
+   "meaning": {
+    "answer": "It searches for templates by iterating through a list of loaders, attempting to find a match in each one. If a loader is an `App`, it checks the application's name; if it is a `Blueprint`, it checks the blueprint's name and import name. If a match is found, it reports the loader and the specific template name (or '<string>' if no match was found).",
+    "verdict": "partly",
+    "reason": "Describes the debugging report as well as the search."
+   },
+   "hybrid_rerank": {
+    "answer": "It searches for templates by iterating through all blueprints in the application and collecting their template names, then combining these with templates found directly in the application's Jinja loader.",
+    "verdict": "partly",
+    "reason": "Describes listing templates, not searching for one."
+   }
+  },
+  "code-51": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Nested blueprints are registered with their dotted name, which allows different blueprints with the same name to be nested at different locations.",
+    "verdict": "wrong",
+    "reason": "Does not say how: call register_blueprint on the outer one."
+   },
+   "hybrid_rerank": {
+    "answer": "Nested blueprints are registered with their dotted name, which allows different blueprints with the same name to be nested at different locations.",
+    "verdict": "wrong",
+    "reason": "Does not say how: call register_blueprint on the outer one."
+   }
+  },
+  "code-53": {
+   "keyword": {
+    "answer": "The server uses HTTPS with a certificate when the `--cert` option is specified, which requires Python to be compiled with SSL support and the `cryptography` library.",
+    "verdict": "partly",
+    "reason": "The cryptography library is only needed for ad hoc certificates."
+   },
+   "meaning": {
+    "answer": "The server uses HTTPS with a certificate when the `--cert` option specifies an existing file, an `ssl.SSLContext` object, or the string `'adhoc'`.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "The server uses HTTPS with a certificate when the `--cert` option is specified, which specifies a certificate file to use HTTPS.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "code-65": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "visas-2": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "visas-3": {
+   "keyword": {
+    "answer": "Yes, a person may travel to New Zealand more than once under the same valid ETA.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Yes, a person may travel to New Zealand more than once under the same valid ETA.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Yes, a person may travel to New Zealand more than once under the same valid ETA.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "visas-4": {
+   "keyword": {
+    "answer": "You must provide the details of the alleged offence, the amount of the infringement fee, the address of the Department, how the fee may be paid, the time within which the fee must be paid, a summary of the relevant provisions, a statement of your right to request a hearing, and a statement of what will happen if you neither pay the fee nor request a hearing.",
+    "verdict": "wrong",
+    "reason": "Describes an infringement notice."
+   },
+   "meaning": {
+    "answer": "You must provide your full name as shown in your passport or United Nations laissez-passer, any previous names, your date and place of birth, your gender, your nationality, the details of your passport or laissez-passer (including number, issuing country, issue date, and expiry date), your national identity number (if applicable), whether you hold a current permanent residence visa, whether you hold a visa of a class specified in Part 2 of Schedule 2, whether you have previously travelled to New Zealand, whether you have previously applied for a New Zealand visa, your address, phone number, and email address.",
+    "verdict": "partly",
+    "reason": "Leaves out convictions, deportations and the photo."
+   },
+   "hybrid_rerank": {
+    "answer": "You must provide your full name as shown in your passport or United Nations laissez-passer, any previous names, your date and place of birth, your gender, your nationality, the details of your passport or laissez-passer (including number, issuing country, dates, and expiry date), your national identity number if applicable, whether you hold a current permanent residence visa, whether you hold a visa of a class specified in Part 2 of Schedule 2, whether you have previously travelled to New Zealand, whether you have previously applied for a New Zealand visa, and your address, phone number, and email address.",
+    "verdict": "partly",
+    "reason": "Leaves out convictions, deportations and the photo."
+   }
+  },
+  "visas-5": {
+   "keyword": {
+    "answer": "An ETA ceases to be valid if the period of validity has expired, the person is an excluded person, the purpose of their visit includes medical consultation or treatment, the person is not described in Schedule 1 or Schedule 2, the request for a crew ETA was made in accordance with regulation 23J and the person is not employed by the carrier, or a special direction issued by the Minister applies.",
+    "verdict": "partly",
+    "reason": "Misreads the special direction rule."
+   },
+   "meaning": {
+    "answer": "An ETA ceases to be valid if the period of validity has expired, the person is an excluded person, the person is a purpose of whose visit includes medical consultation or treatment, or in the case of a transit ETA, the person is not described in Schedule 1; for a crew ETA, it ceases if the person is not crew or positioning crew, or if the request was made in accordance with regulation 23J and the person is not employed by the carrier or representative.",
+    "verdict": "partly",
+    "reason": "Leaves out the traveller ETA case."
+   },
+   "hybrid_rerank": {
+    "answer": "An ETA ceases to be valid if the period of validity has expired, the person is an excluded person, the purpose of the visit includes medical consultation or treatment, the ETA is a transit ETA and the person is not described in Schedule 1, the ETA is a traveller ETA and the person is not described in Schedule 2, the ETA is a crew ETA and the person is not crew or positioning crew, or the request for the crew ETA was made in accordance with regulation 23J and the person is not employed by the carrier or representative who made the request.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "visas-7": {
+   "keyword": {
+    "answer": "You must include an approved form, provide further information or evidence (including photographs) as the officer deems necessary, and undergo a medical examination or another medical examination as the case may be.",
+    "verdict": "wrong",
+    "reason": "Describes what an officer can ask for later."
+   },
+   "meaning": {
+    "answer": "You must include the approved form, the prescribed fee (if any), and the applicant's passport or certificate of identity.",
+    "verdict": "partly",
+    "reason": "Leaves out photos and the evidence of eligibility."
+   },
+   "hybrid_rerank": {
+    "answer": "You must make the application on the approved form, complete it in English, and sign it by the applicant (or a parent/guardian if the applicant is under 18).",
+    "verdict": "partly",
+    "reason": "Leaves out the passport, photos and evidence."
+   }
+  },
+  "visas-11": {
+   "keyword": {
+    "answer": "You must notify your interest by completing the approved form in English and giving it to an immigration officer, either in hard copy or in an electronic form acceptable to the officer.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "You must complete the approved form in English and give it to an immigration officer, either in hard copy or in an electronic form acceptable to the officer.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "You must notify your interest by completing an approved form in English and giving it to an immigration officer either in hard copy or in an electronic form acceptable to the officer.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "visas-12": {
+   "keyword": {
+    "answer": "unlawfully in New Zealand, in relation to a person, has the meaning given to it in section 9",
+    "verdict": "wrong",
+    "reason": "Points to the section without giving the meaning."
+   },
+   "meaning": {
+    "answer": "A person is in the country unlawfully if they are not a New Zealand citizen and have entered New Zealand without obtaining the required entry permission.",
+    "verdict": "partly",
+    "reason": "Leaves out people whose visa has expired."
+   },
+   "hybrid_rerank": {
+    "answer": "A person is unlawfully in New Zealand if they are in New Zealand but are not the holder of a visa granted under this Act or have not been granted entry permission under this Act.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "visas-13": {
+   "keyword": {
+    "answer": "You must pay the infringement fee within the time specified in the notice and request a hearing if you have a right to do so, as outlined in the regulations and the Immigration Act 2009.",
+    "verdict": "wrong",
+    "reason": "Describes infringement fees."
+   },
+   "meaning": {
+    "answer": "You must leave New Zealand immediately, as you have an obligation to do so regardless of whether you are aware of the requirement.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "You may not work or study in New Zealand, and you are liable for deportation unless you appeal on humanitarian grounds within 42 days of becoming unlawfully present.",
+    "verdict": "wrong",
+    "reason": "Leaves out the duty to leave New Zealand."
+   }
+  },
+  "visas-17": {
+   "keyword": {
+    "answer": "Yes, the Minister may impose conditions in addition to those specified in temporary entry instructions in relation to a visa of that type, or vary or waive conditions that would otherwise apply to a visa of that type.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Yes, the Minister or an immigration officer may impose, vary, or cancel conditions on a temporary entry class visa, subject to restrictions depending on whether the visa is subject to restricted temporary entry instructions.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Yes, the Minister may impose further conditions, vary or cancel conditions, or vary or waive conditions on a temporary entry class visa, either from the date the visa is granted or from the date specified in the notice, provided the Minister is satisfied that the special direction is reasonably necessary to respond to any unusual, unmanageable, or uncontrolled circumstance.",
+    "verdict": "partly",
+    "reason": "Applies the limits of a special direction to every change."
+   }
+  },
+  "visas-18": {
+   "keyword": {
+    "answer": "An interim visa is a temporary visa granted to a person in New Zealand to maintain their lawful status while their application is being considered, and it cannot be applied for by a holder of a limited visa, interim visa, or transit visa.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "An interim visa is a temporary visa granted by the Minister or an immigration officer to maintain a person's lawful status in New Zealand while their application is being considered, provided they hold a temporary visa and have applied for a further visa.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "An interim visa is a temporary visa granted to a person in New Zealand who holds a temporary visa and has applied for a further visa, allowing the holder to maintain lawful status while the application is being considered.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "visas-21": {
+   "keyword": {
+    "answer": "28 days after service of a deportation liability notice.",
+    "verdict": "correct",
+    "reason": "28 days after the liability notice. The evidence listed for this question covers a different case."
+   },
+   "meaning": {
+    "answer": "28 days after the date of service of a deportation liability notice.",
+    "verdict": "correct",
+    "reason": "28 days after the liability notice. The evidence listed for this question covers a different case."
+   },
+   "hybrid_rerank": {
+    "answer": "Not later than 28 days after the date of service of a deportation liability notice.",
+    "verdict": "correct",
+    "reason": "28 days after the liability notice. The evidence listed for this question covers a different case."
+   }
+  },
+  "visas-23": {
+   "keyword": {
+    "answer": "An employer commits an offence under Section 350 if they allow a person to work who is not entitled under the Act, and they are liable to a fine not exceeding double the total infringement fees payable or an infringement fee of $1,000 (for individuals) or $3,000 (for bodies corporate) for each employee in respect of whom the offence is committed.",
+    "verdict": "partly",
+    "reason": "Leaves out the fine for knowingly hiring."
+   },
+   "meaning": {
+    "answer": "An employer who hires someone without the right to work commits an offence and is liable to an infringement fee of $1,000 for each employee in the case of an individual employer, or a fine not exceeding double the total infringement fees payable in the case of a body corporate or other entity.",
+    "verdict": "partly",
+    "reason": "Mixes up the fees and leaves out the fine for knowingly hiring."
+   },
+   "hybrid_rerank": {
+    "answer": "A person convicted of an offence against section 350(1) is liable to a fine not exceeding $50,000.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q01": {
+   "keyword": {
+    "answer": "10 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "10 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "10 days",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q02": {
+   "keyword": {
+    "answer": "20 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "20 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "20 days",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q03": {
+   "keyword": {
+    "answer": "14 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "14 days",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "14 days",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q04": {
+   "keyword": {
+    "answer": "$20,000",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "$20,000",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "$20,000",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q05": {
+   "keyword": {
+    "answer": "6 years after the date on which the information is entered.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "6 years after the date on which the information is entered.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "6 years after the date on which the information is entered.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q09": {
+   "keyword": {
+    "answer": "Within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q10": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The Armed Forces are excluded from the Holidays Act.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "holidays-q11": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "holidays-q12": {
+   "keyword": {
+    "answer": "Within 1 month after the dismissal.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Within 1 month after the dismissal.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Within 1 month after the dismissal.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q13": {
+   "keyword": {
+    "answer": "Family violence leave provides up to 10 days per 12-month period, while sick leave provides up to 20 days per 12-month period. Both types of leave can be carried over to subsequent periods.",
+    "verdict": "partly",
+    "reason": "Sick leave is 10 days, and family violence leave does not carry over."
+   },
+   "meaning": {
+    "answer": "Family violence leave provides up to 10 days per 12-month period, while sick leave provides up to 10 days per 12-month period. Both types of leave can be carried over to subsequent periods.",
+    "verdict": "partly",
+    "reason": "Family violence leave does not carry over."
+   },
+   "hybrid_rerank": {
+    "answer": "Sick leave provides 10 days per 12-month period, while family violence leave provides 10 days per 12-month period. Both types of leave can be carried over to subsequent 12-month periods.",
+    "verdict": "partly",
+    "reason": "Family violence leave does not carry over."
+   }
+  },
+  "holidays-q18": {
+   "keyword": {
+    "answer": "An individual is liable to a penalty not exceeding $10,000, while a company or other body corporate is liable to a penalty not exceeding $20,000. A Labour Inspector and the employee concerned may bring an action to recover a penalty under section 75, whereas only a Labour Inspector may bring an action to recover a penalty under section 75A.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "An individual is liable to a penalty not exceeding $10,000, while a company or other body corporate is liable to a penalty not exceeding $20,000. A Labour Inspector or the employee concerned may bring an action to recover these penalties.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "An individual is liable to a penalty not exceeding $10,000, while a company or other body corporate is liable to a penalty not exceeding $20,000. A Labour Inspector or the employee concerned may bring an action to recover these penalties.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "holidays-q21": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "notes-2": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "notes-4": {
+   "keyword": {
+    "answer": "36 psi",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The Leaf needs 36 psi all round when cold.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "The Leaf needs 36 psi all round when cold.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-5": {
+   "keyword": {
+    "answer": "9 February 2027",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The Corolla's warrant runs out on 9 February 2027.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "The warrant runs out on 9 February 2027.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-10": {
+   "keyword": {
+    "answer": "October.",
+    "verdict": "wrong",
+    "reason": "It goes live on 10 November."
+   },
+   "meaning": {
+    "answer": "October 10, 2026",
+    "verdict": "wrong",
+    "reason": "It goes live on 10 November."
+   },
+   "hybrid_rerank": {
+    "answer": "October 2026",
+    "verdict": "wrong",
+    "reason": "It goes live on 10 November."
+   }
+  },
+  "notes-12": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Nine days was too short, so twelve days were allowed.",
+    "verdict": "partly",
+    "reason": "Finds the nine days, then confuses them with the next plan."
+   },
+   "hybrid_rerank": {
+    "answer": "Nine days was too short, so twelve days were allowed.",
+    "verdict": "partly",
+    "reason": "Finds the nine days, then confuses them with the next plan."
+   }
+  },
+  "notes-17": {
+   "keyword": {
+    "answer": "Every six weeks in winter.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Every six weeks in winter.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Every six weeks in winter.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-18": {
+   "keyword": {
+    "answer": "Restart the fibre box first, then restart the router.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Restart the fibre box first, then restart the router.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Restart the fibre box first, then restart the router.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-19": {
+   "keyword": {
+    "answer": "The lounge walls are painted Quarter Tea with a low sheen.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Quarter Tea",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Lounge walls are painted Quarter Tea with a low sheen.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-21": {
+   "keyword": {
+    "answer": "$14,500",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "$14,500",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "$14,500",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-26": {
+   "keyword": {
+    "answer": "Groups have three people at most.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Groups have three people at most.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Groups have three people at most.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-27": {
+   "keyword": {
+    "answer": "Late work loses 10% of its marks per day for up to five days, after which it is not marked.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Late work loses 10% of its marks per day for up to five days, after which it is not marked.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Late work loses 10% of its marks per day for up to five days, after which it is not marked.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "notes-33": {
+   "keyword": {
+    "answer": "Tide widget",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Tide widget",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Tide widget",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "kubernetes-m07": {
+   "keyword": {
+    "answer": "A Pod Disruption Budget (PDB) can make kubectl drain refuse to remove a Pod, but it cannot stop involuntary disruptions.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The object that can make `kubectl drain` refuse to remove a Pod is a PodDisruptionBudget (PDB), which limits the number of Pods down simultaneously from voluntary disruptions. However, the provided passages do not mention whether a PDB can stop involuntary disruptions.\n\nNOT FOUND",
+    "verdict": "partly",
+    "reason": "Does not say that it cannot stop involuntary disruptions."
+   },
+   "hybrid_rerank": {
+    "answer": "The object that can make `kubectl drain` refuse to remove a Pod is a PodDisruptionBudget (PDB), which limits the number of Pods down simultaneously from voluntary disruptions. However, the provided passages do not state that a PDB can stop involuntary disruptions.",
+    "verdict": "partly",
+    "reason": "Does not say that it cannot stop involuntary disruptions."
+   }
+  },
+  "kubernetes-m08": {
+   "keyword": {
+    "answer": "node.kubernetes.io/unschedulable",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "The toleration that lets the workload run on nodes marked as unschedulable is `node.kubernetes.io/unschedulable`.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "node.kubernetes.io/unschedulable",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "kubernetes-m10": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "kubernetes-m13": {
+   "keyword": {
+    "answer": "5.9",
+    "verdict": "wrong",
+    "reason": "The reference answer is 5.8."
+   },
+   "meaning": {
+    "answer": "5.9",
+    "verdict": "wrong",
+    "reason": "The reference answer is 5.8."
+   },
+   "hybrid_rerank": {
+    "answer": "5.9",
+    "verdict": "wrong",
+    "reason": "The reference answer is 5.8."
+   }
+  },
+  "kubernetes-m20": {
+   "keyword": {
+    "answer": "The built-in admission controller is the Pod Security Admission Controller, and you label the namespace with the `securityContext` field to enforce the Restricted profile.",
+    "verdict": "partly",
+    "reason": "The label is the policy level, not securityContext."
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "The built-in admission controller that enforces the Restricted profile is the Pod Security Admission Controller, and you label the namespace with the `restricted` Pod Security Standard.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "kubernetes-s42": {
+   "keyword": {
+    "answer": "ReadWriteOncePod means the volume can be mounted as read-write by a single Pod, and it is only supported for CSI volumes and Kubernetes.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "ReadWriteOncePod means the volume can be mounted as read-write by a single Pod, and it is only supported for CSI volumes.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "ReadWriteOncePod means the volume can be mounted as read-write by a single Pod, and it is only supported for CSI volumes.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "kubernetes-m47": {
+   "keyword": {
+    "answer": "Allow",
+    "verdict": "wrong",
+    "reason": "That is a concurrency policy."
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Allow",
+    "verdict": "wrong",
+    "reason": "That is a concurrency policy."
+   }
+  },
+  "kubernetes-m51": {
+   "keyword": {
+    "answer": "The built-in replacement for Pod Security Policy, Pod Security Admission, has three modes: enforce, audit, and warn.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Restricted, Baseline, and Privileged",
+    "verdict": "wrong",
+    "reason": "Those are the policy levels, not the modes."
+   },
+   "hybrid_rerank": {
+    "answer": "The built-in replacement for Pod Security Policy, Pod Security Admission, has three modes: warn, audit, and enforce.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "kubernetes-m65": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "kubernetes-m69": {
+   "keyword": {
+    "answer": "63 characters",
+    "verdict": "wrong",
+    "reason": "The limit for a CronJob is 52."
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "63 characters",
+    "verdict": "wrong",
+    "reason": "The limit for a CronJob is 52."
+   }
+  },
+  "kubernetes-m75": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "kubernetes-m85": {
+   "keyword": {
+    "answer": "A change to the Deployment's Pod template (specifically the labels or container images) triggers a new rollout.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Updating the Deployment's PodTemplateSpec triggers a new rollout.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "A change to the Deployment's Pod template (specifically the labels or container images) triggers a new rollout.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "wikipedia-7": {
+   "keyword": {
+    "answer": "John Kukuzelis introduced a system of musical notation in the 14th century used in the area where the Ottoman slave trade flourished.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "John Kukuzelis introduced a system of musical notation in the 14th century used in the Balkans, where the Ottoman slave trade flourished.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-10": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-13": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-20": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-42": {
+   "keyword": {
+    "answer": "207.77 million",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "10",
+    "verdict": "wrong",
+    "reason": "Not a population."
+   },
+   "hybrid_rerank": {
+    "answer": "The 2017 population of Pakistan was 211,059,000.",
+    "verdict": "wrong",
+    "reason": "Does not match the known answer."
+   }
+  },
+  "wikipedia-47": {
+   "keyword": {
+    "answer": "The person who argued that the country Mark Fradkin is a citizen of (the USSR) had become an imperialist power declared he would intervene in the Korean conflict at the United Nations Security Council.",
+    "verdict": "wrong",
+    "reason": "It was at the Politburo."
+   },
+   "meaning": {
+    "answer": "Mark Fradkin was a citizen of the Soviet Union, which declared war on Imperial Japan in August 1945 and declared he would intervene in the Korean conflict when the People's Liberation Army's Taiwan invasion force was reorganized into the PLA North East Frontier Force.",
+    "verdict": "wrong",
+    "reason": "It was at the Politburo."
+   },
+   "hybrid_rerank": {
+    "answer": "The person who argued that the country Mark Fradkin is a citizen of (the Soviet Union) had become an imperialist power declared he would intervene in the Korean conflict in the framework of a client state in competition with the Americans during the Cold War.",
+    "verdict": "wrong",
+    "reason": "It was at the Politburo."
+   }
+  },
+  "wikipedia-51": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-69": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "Colin Firth played the person who was the King of England in 1950.",
+    "verdict": "correct",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Colin Firth played the person who was the King of England in 1950.",
+    "verdict": "correct",
+    "reason": ""
+   }
+  },
+  "wikipedia-75": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-84": {
+   "keyword": {
+    "answer": "Moston",
+    "verdict": "wrong",
+    "reason": "Moston is part of the same city."
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "Moston",
+    "verdict": "wrong",
+    "reason": "Moston is part of the same city."
+   }
+  },
+  "wikipedia-106": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  },
+  "wikipedia-122": {
+   "keyword": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "meaning": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   },
+   "hybrid_rerank": {
+    "answer": "NOT FOUND",
+    "verdict": "no answer",
+    "reason": ""
+   }
+  }
+ }
+}
