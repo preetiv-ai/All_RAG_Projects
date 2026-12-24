@@ -1,0 +1,3099 @@
+[
+ {
+  "id": "2hop__17508_17335",
+  "split": "dev",
+  "hops": 2,
+  "question": "When did the person all of the diadochi painted themselves to look like die?",
+  "answers": [
+   "323 BC"
+  ],
+  "gold_steps": [
+   {
+    "question": "All of the diadochi painted themselves to look like what leader?",
+    "answer": "Alexander the Great",
+    "passage": 0
+   },
+   {
+    "question": "When did #1 die?",
+    "answer": "323 BC",
+    "passage": 9
+   }
+  ]
+ },
+ {
+  "id": "2hop__178922_5385",
+  "split": "dev",
+  "hops": 2,
+  "question": "How many people work in the publisher of World Literature Today?",
+  "answers": [
+   "11,900"
+  ],
+  "gold_steps": [
+   {
+    "question": "World Literature Today >> publisher",
+    "answer": "University of Oklahoma",
+    "passage": 24
+   },
+   {
+    "question": "How many people work in #1 ?",
+    "answer": "11,900",
+    "passage": 39
+   }
+  ]
+ },
+ {
+  "id": "2hop__216535_370666",
+  "split": "dev",
+  "hops": 2,
+  "question": "In what city is Alain Lascoux's employer located?",
+  "answers": [
+   "Tianjin"
+  ],
+  "gold_steps": [
+   {
+    "question": "Alain Lascoux >> employer",
+    "answer": "Nankai University",
+    "passage": 43
+   },
+   {
+    "question": "#1 >> located in the administrative territorial entity",
+    "answer": "Tianjin",
+    "passage": 45
+   }
+  ]
+ },
+ {
+  "id": "2hop__695432_18803",
+  "split": "dev",
+  "hops": 2,
+  "question": "The operator of Brent field announced it was in the process of doing what in April 2010?",
+  "answers": [
+   "trying to find a potential buyer for all of its operations in Finland",
+   "FIN",
+   "fi",
+   "Finland"
+  ],
+  "gold_steps": [
+   {
+    "question": "Brent field >> operator",
+    "answer": "Shell",
+    "passage": 61
+   },
+   {
+    "question": "#1 announced it was in the process of doing what in April 2010?",
+    "answer": "trying to find a potential buyer for all of its operations in Finland",
+    "passage": 77
+   }
+  ]
+ },
+ {
+  "id": "2hop__40270_11402",
+  "split": "dev",
+  "hops": 2,
+  "question": "According to the agency that considers if Los Angeles County is to be a separate metropolitan area, what is the total area in square miles?",
+  "answers": [
+   "17.037 square miles"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who considers Los Angeles County to be a separate metropolitan area?",
+    "answer": "United States Census Bureau",
+    "passage": 90
+   },
+   {
+    "question": "According to #1 , what is the total area in square miles?",
+    "answer": "17.037 square miles",
+    "passage": 80
+   }
+  ]
+ },
+ {
+  "id": "2hop__50432_56873",
+  "split": "dev",
+  "hops": 2,
+  "question": "When did the team that won the 1959 fa cup final beating luton town 2-1 win the fa cup?",
+  "answers": [
+   "1898 and 1959"
+  ],
+  "gold_steps": [
+   {
+    "question": "who won the 1959 fa cup final beating luton town 2-1",
+    "answer": "Nottingham Forest",
+    "passage": 106
+   },
+   {
+    "question": "when did #1 win the fa cup",
+    "answer": "1898 and 1959",
+    "passage": 109
+   }
+  ]
+ },
+ {
+  "id": "2hop__10900_21567",
+  "split": "dev",
+  "hops": 2,
+  "question": "Who introduced a system of musical notation in the 14th century used in the area where the Ottoman slave trade flourished?",
+  "answers": [
+   "John Kukuzelis"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where did the Ottoman slave trade flourish?",
+    "answer": "in the Balkans",
+    "passage": 139
+   },
+   {
+    "question": "Who introduced a system of musical notation used in the #1 in the 14th century?",
+    "answer": "John Kukuzelis",
+    "passage": 134
+   }
+  ]
+ },
+ {
+  "id": "2hop__74084_75184",
+  "split": "dev",
+  "hops": 2,
+  "question": "Who played the girlfriend of Chance's voice actor in Homeward Bound in Back to the Future?",
+  "answers": [
+   "Claudia Wells"
+  ],
+  "gold_steps": [
+   {
+    "question": "who was the voice of chance in homeward bound",
+    "answer": "Michael J. Fox",
+    "passage": 149
+   },
+   {
+    "question": "who played #1 girlfriend in back to the future",
+    "answer": "Claudia Wells",
+    "passage": 159
+   }
+  ]
+ },
+ {
+  "id": "2hop__391857_162018",
+  "split": "dev",
+  "hops": 2,
+  "question": "What year did the author of Prince Prigio die?",
+  "answers": [
+   "1912"
+  ],
+  "gold_steps": [
+   {
+    "question": "Prince Prigio >> author",
+    "answer": "Andrew Lang",
+    "passage": 163
+   },
+   {
+    "question": "What year did #1 pass?",
+    "answer": "1912",
+    "passage": 162
+   }
+  ]
+ },
+ {
+  "id": "2hop__475808_71302",
+  "split": "dev",
+  "hops": 2,
+  "question": "In The Godfather, who does the producer of Mistress play?",
+  "answers": [
+   "Vito Corleone",
+   "Vito Andolini",
+   "Vito Andolini Corleone"
+  ],
+  "gold_steps": [
+   {
+    "question": "Mistress >> producer",
+    "answer": "Robert De Niro",
+    "passage": 188
+   },
+   {
+    "question": "who does #1 play in the godfather",
+    "answer": "Vito Corleone",
+    "passage": 182
+   }
+  ]
+ },
+ {
+  "id": "2hop__160151_23241",
+  "split": "dev",
+  "hops": 2,
+  "question": "According to Pew, in 2010, what percent of Nigeria's population was the religion that Pickthall was buried in?",
+  "answers": [
+   "48.8 percent"
+  ],
+  "gold_steps": [
+   {
+    "question": "In what type of section was Pickthall buried in?",
+    "answer": "Muslim",
+    "passage": 218
+   },
+   {
+    "question": "According to Pew, in 2010, what percent of Nigeria's population was #1 ?",
+    "answer": "48.8 percent",
+    "passage": 214
+   }
+  ]
+ },
+ {
+  "id": "2hop__567588_67465",
+  "split": "dev",
+  "hops": 2,
+  "question": "When did the performer of Goosebumpz release best day ever?",
+  "answers": [
+   "March 11, 2011"
+  ],
+  "gold_steps": [
+   {
+    "question": "Goosebumpz >> performer",
+    "answer": "Mac Miller",
+    "passage": 238
+   },
+   {
+    "question": "when did #1 release best day ever",
+    "answer": "March 11, 2011",
+    "passage": 228
+   }
+  ]
+ },
+ {
+  "id": "3hop1__73796_87694_64412",
+  "split": "dev",
+  "hops": 3,
+  "question": "When did the location of the basilica named after the apostle crucified upside down become its own country?",
+  "answers": [
+   "11 February 1929"
+  ],
+  "gold_steps": [
+   {
+    "question": "who was the apostle that was crucified upside down",
+    "answer": "Peter",
+    "passage": 251
+   },
+   {
+    "question": "st. #1 ’s basilica the head of the catholic religion is located in",
+    "answer": "Vatican City",
+    "passage": 254
+   },
+   {
+    "question": "when did #2 become its own country",
+    "answer": "11 February 1929",
+    "passage": 241
+   }
+  ]
+ },
+ {
+  "id": "3hop1__365934_87694_64412",
+  "split": "dev",
+  "hops": 3,
+  "question": "When did the location of the head of the catholic religion with a basilica named after the same saint as Mantua Cathedral become its own country?",
+  "answers": [
+   "11 February 1929"
+  ],
+  "gold_steps": [
+   {
+    "question": "Mantua Cathedral >> named after",
+    "answer": "Peter",
+    "passage": 261
+   },
+   {
+    "question": "st. #1 ’s basilica the head of the catholic religion is located in",
+    "answer": "Vatican City",
+    "passage": 254
+   },
+   {
+    "question": "when did #2 become its own country",
+    "answer": "11 February 1929",
+    "passage": 241
+   }
+  ]
+ },
+ {
+  "id": "3hop1__462960_160545_34751",
+  "split": "dev",
+  "hops": 3,
+  "question": "What year did the country where Pao Sarasin was born form an alliance with Japan?",
+  "answers": [
+   "1941"
+  ],
+  "gold_steps": [
+   {
+    "question": "Pao Sarasin >> place of birth",
+    "answer": "Bangkok",
+    "passage": 275
+   },
+   {
+    "question": "Where is #1 located?",
+    "answer": "Thailand",
+    "passage": 287
+   },
+   {
+    "question": "What year did #2 form an alliance with Japan?",
+    "answer": "1941",
+    "passage": 271
+   }
+  ]
+ },
+ {
+  "id": "3hop1__222497_309482_41132",
+  "split": "dev",
+  "hops": 3,
+  "question": "How many times did plague occur in Al gran sole carico d'amore's composer's work location?",
+  "answers": [
+   "22"
+  ],
+  "gold_steps": [
+   {
+    "question": "Al gran sole carico d'amore >> composer",
+    "answer": "Luigi Nono",
+    "passage": 304
+   },
+   {
+    "question": "#1 >> work location",
+    "answer": "Venice",
+    "passage": 307
+   },
+   {
+    "question": "How many times did plague occur in #2 ?",
+    "answer": "22",
+    "passage": 303
+   }
+  ]
+ },
+ {
+  "id": "3hop1__120881_2053_5289",
+  "split": "dev",
+  "hops": 3,
+  "question": "What label was bought in the UK by the other major New York broadcast that is in addition to ABC, and the one who released Stand Against Fear?",
+  "answers": [
+   "Oriole Records.",
+   "Oriole Records"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who released Stand Against Fear?",
+    "answer": "NBC",
+    "passage": 315
+   },
+   {
+    "question": "Along with ABC and #1 , what other major broadcaster is based in New York?",
+    "answer": "CBS",
+    "passage": 326
+   },
+   {
+    "question": "What lable was bought by #2 in the UK?",
+    "answer": "Oriole Records.",
+    "passage": 317
+   }
+  ]
+ },
+ {
+  "id": "3hop1__131820_59747_60748",
+  "split": "dev",
+  "hops": 3,
+  "question": "The largest city in the state where WEKL broadcasts had an historic battle that was fought when?",
+  "answers": [
+   "July 22, 1864"
+  ],
+  "gold_steps": [
+   {
+    "question": "Which state is WEKL located?",
+    "answer": "Georgia",
+    "passage": 348
+   },
+   {
+    "question": "what is the largest city in #1 by population",
+    "answer": "Atlanta",
+    "passage": 339
+   },
+   {
+    "question": "when did the battle of #2 start and end",
+    "answer": "July 22, 1864",
+    "passage": 345
+   }
+  ]
+ },
+ {
+  "id": "3hop1__749581_443779_52195",
+  "split": "dev",
+  "hops": 3,
+  "question": "Who is the president of the newly declared independent country that is part of the Commission of Truth and Friendship with the country where Sambas is located?",
+  "answers": [
+   "Francisco Guterres"
+  ],
+  "gold_steps": [
+   {
+    "question": "Sambas >> country",
+    "answer": "Indonesia",
+    "passage": 356
+   },
+   {
+    "question": "#1 –Timor Leste Commission of Truth and Friendship >> country",
+    "answer": "East Timor",
+    "passage": 363
+   },
+   {
+    "question": "who is the president of newly declared independent country #2",
+    "answer": "Francisco Guterres",
+    "passage": 359
+   }
+  ]
+ },
+ {
+  "id": "4hop1__370129_621192_10659_59955",
+  "split": "dev",
+  "hops": 4,
+  "question": "What country is between Lithuania and the country many expelled French Jews relocated to, along with the country of citizenship of Marie Antoinette's mother?",
+  "answers": [
+   "Kaliningrad Oblast"
+  ],
+  "gold_steps": [
+   {
+    "question": "Marie Antoinette >> mother",
+    "answer": "Maria Theresa",
+    "passage": 385
+   },
+   {
+    "question": "#1 of Austria >> country of citizenship",
+    "answer": "Hungary",
+    "passage": 381
+   },
+   {
+    "question": "Along with #2 , where did many expelled French Jews relocate to?",
+    "answer": "Poland",
+    "passage": 383
+   },
+   {
+    "question": "what country is in between #3 and lithuania",
+    "answer": "Kaliningrad Oblast",
+    "passage": 384
+   }
+  ]
+ },
+ {
+  "id": "4hop1__570103_49925_13759_736921",
+  "split": "dev",
+  "hops": 4,
+  "question": "Where is the district that the person who wanted to reform and address Brian Nobles's religion preached a sermon on Marian devotion before his death located?",
+  "answers": [
+   "Saxony-Anhalt"
+  ],
+  "gold_steps": [
+   {
+    "question": "Brian Noble >> religion",
+    "answer": "Catholic Church",
+    "passage": 399
+   },
+   {
+    "question": "who wanted #1 to reform and address",
+    "answer": "Martin Luther",
+    "passage": 392
+   },
+   {
+    "question": "Where did #2 preach a sermon on Marian devotion a month before his death?",
+    "answer": "Wittenberg",
+    "passage": 404
+   },
+   {
+    "question": "#3 >> located in the administrative territorial entity",
+    "answer": "Saxony-Anhalt",
+    "passage": 393
+   }
+  ]
+ },
+ {
+  "id": "4hop1__726391_153080_33952_34109",
+  "split": "dev",
+  "hops": 4,
+  "question": "What is the PBS station in the second largest city in the state where Oh Yeah's performer is from?",
+  "answers": [
+   "KUAT-TV 6",
+   "KUAT-TV"
+  ],
+  "gold_steps": [
+   {
+    "question": "Oh Yeah >> performer",
+    "answer": "Charles Mingus",
+    "passage": 429
+   },
+   {
+    "question": "What city is #1 from?",
+    "answer": "Arizona",
+    "passage": 415
+   },
+   {
+    "question": "What is the second largest city in #2 ?",
+    "answer": "Tucson",
+    "passage": 424
+   },
+   {
+    "question": "What is #3 's PBS station?",
+    "answer": "KUAT-TV 6",
+    "passage": 423
+   }
+  ]
+ },
+ {
+  "id": "4hop2__161602_426860_88460_20988",
+  "split": "dev",
+  "hops": 4,
+  "question": "What major conflict is the country between the country that hosted the tournament and the country where That Dam is from known for?",
+  "answers": [
+   "one of the world's longest-running ongoing civil wars."
+  ],
+  "gold_steps": [
+   {
+    "question": "Who hosted the tournament?",
+    "answer": "Thailand",
+    "passage": 448
+   },
+   {
+    "question": "That Dam >> country",
+    "answer": "Laos",
+    "passage": 444
+   },
+   {
+    "question": "what natural boundary lies between #1 and #2",
+    "answer": "Myanmar",
+    "passage": 437
+   },
+   {
+    "question": "What major conflict is #3 known for?",
+    "answer": "one of the world's longest-running ongoing civil wars.",
+    "passage": 446
+   }
+  ]
+ },
+ {
+  "id": "4hop1__58323_375563_161848_20546",
+  "split": "dev",
+  "hops": 4,
+  "question": "Who discovered the country near the country of citizenship of the author of The Book Thief for the Dutch?",
+  "answers": [
+   "Abel Tasman"
+  ],
+  "gold_steps": [
+   {
+    "question": "who wrote the book thief soon to appear as a film",
+    "answer": "Markus Zusak",
+    "passage": 469
+   },
+   {
+    "question": "#1 >> country of citizenship",
+    "answer": "Australia",
+    "passage": 462
+   },
+   {
+    "question": "What country located near #2 was a first time participant in these games?",
+    "answer": "New Zealand",
+    "passage": 455
+   },
+   {
+    "question": "Who discovered #3 for the Dutch?",
+    "answer": "Abel Tasman",
+    "passage": 450
+   }
+  ]
+ },
+ {
+  "id": "2hop__606439_127399",
+  "split": "test",
+  "hops": 2,
+  "question": "What year did the group that performed From Them, Through Us, to You form?",
+  "answers": [
+   "2005"
+  ],
+  "gold_steps": [
+   {
+    "question": "From Them, Through Us, to You >> performer",
+    "answer": "Madina Lake",
+    "passage": 483
+   },
+   {
+    "question": "Which year witnessed the formation of #1 ?",
+    "answer": "2005",
+    "passage": 475
+   }
+  ]
+ },
+ {
+  "id": "2hop__70490_21567",
+  "split": "test",
+  "hops": 2,
+  "question": "Who introduced a system of musical notation used in the region referred to as \"the powderkeg of Europe\" in the 14th century?",
+  "answers": [
+   "John Kukuzelis"
+  ],
+  "gold_steps": [
+   {
+    "question": "what region was referred to as the powderkeg of europe",
+    "answer": "the Balkans",
+    "passage": 494
+   },
+   {
+    "question": "Who introduced a system of musical notation used in the #1 in the 14th century?",
+    "answer": "John Kukuzelis",
+    "passage": 134
+   }
+  ]
+ },
+ {
+  "id": "2hop__706637_93362",
+  "split": "test",
+  "hops": 2,
+  "question": "What is the movie starring Preity Zinta, Madhuri Dixit and the spouse of Kajol?",
+  "answers": [
+   "Yeh Raaste Hain Pyaar Ke"
+  ],
+  "gold_steps": [
+   {
+    "question": "Kajol >> spouse",
+    "answer": "Ajay Devgan",
+    "passage": 506
+   },
+   {
+    "question": "#1 preity zinta and madhuri dixit movie",
+    "answer": "Yeh Raaste Hain Pyaar Ke",
+    "passage": 513
+   }
+  ]
+ },
+ {
+  "id": "2hop__256553_617289",
+  "split": "test",
+  "hops": 2,
+  "question": "Who is the uncle of Liu Bin?",
+  "answers": [
+   "Liu Yin"
+  ],
+  "gold_steps": [
+   {
+    "question": "Liu Bin >> father",
+    "answer": "Liu Yan",
+    "passage": 528
+   },
+   {
+    "question": "#1 >> sibling",
+    "answer": "Liu Yin",
+    "passage": 534
+   }
+  ]
+ },
+ {
+  "id": "2hop__91021_19033",
+  "split": "test",
+  "hops": 2,
+  "question": "Where did the wrestler who has held the intercontinental championship the most times win in 2008?",
+  "answers": [
+   "Great American Bash",
+   "The Great American Bash"
+  ],
+  "gold_steps": [
+   {
+    "question": "who has held the intercontinental championship the most times",
+    "answer": "Chris Jericho",
+    "passage": 558
+   },
+   {
+    "question": "Where did #1 win in 2008?",
+    "answer": "Great American Bash",
+    "passage": 548
+   }
+  ]
+ },
+ {
+  "id": "2hop__14092_8311",
+  "split": "test",
+  "hops": 2,
+  "question": "When was John's eldest son crowned?",
+  "answers": [
+   "1216"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who was John's eldest son?",
+    "answer": "Henry III",
+    "passage": 563
+   },
+   {
+    "question": "When was #1 crowned?",
+    "answer": "1216",
+    "passage": 577
+   }
+  ]
+ },
+ {
+  "id": "2hop__744055_408817",
+  "split": "test",
+  "hops": 2,
+  "question": "Who is the lead singer of the band performing Bang Bang Rock & Roll?",
+  "answers": [
+   "Eddie Argos"
+  ],
+  "gold_steps": [
+   {
+    "question": "Bang Bang Rock & Roll >> performer",
+    "answer": "Art Brut",
+    "passage": 582
+   },
+   {
+    "question": "#1 >> has part",
+    "answer": "Eddie Argos",
+    "passage": 587
+   }
+  ]
+ },
+ {
+  "id": "2hop__38229_84500",
+  "split": "test",
+  "hops": 2,
+  "question": "What does the name of the topic that Eisenhower didn't discuss during the campaign stand for?",
+  "answers": [
+   "North Atlantic Treaty Organization",
+   "NATO",
+   "North Atlantic Alliance"
+  ],
+  "gold_steps": [
+   {
+    "question": "What topic did Eisenhower not discuss during the campaign?",
+    "answer": "NATO",
+    "passage": 616
+   },
+   {
+    "question": "what do the letters in #1 stand for",
+    "answer": "North Atlantic Treaty Organization",
+    "passage": 611
+   }
+  ]
+ },
+ {
+  "id": "2hop__386236_350892",
+  "split": "test",
+  "hops": 2,
+  "question": "Where was Osbert Sitwell's sibling educated?",
+  "answers": [
+   "Eton College"
+  ],
+  "gold_steps": [
+   {
+    "question": "Osbert Sitwell >> sibling",
+    "answer": "Sacheverell Sitwell",
+    "passage": 633
+   },
+   {
+    "question": "#1 >> educated at",
+    "answer": "Eton College",
+    "passage": 624
+   }
+  ]
+ },
+ {
+  "id": "2hop__30741_85990",
+  "split": "test",
+  "hops": 2,
+  "question": "Who were the leaders of the opposition of the party that dominated until the mid-20th century?",
+  "answers": [
+   "anti-slavery activists, modernizers, ex Whigs and ex Free Soilers"
+  ],
+  "gold_steps": [
+   {
+    "question": "What party dominated until the mid-20th century",
+    "answer": "Republican Party",
+    "passage": 640
+   },
+   {
+    "question": "who were the leaders of the opposition #1",
+    "answer": "anti-slavery activists, modernizers, ex Whigs and ex Free Soilers",
+    "passage": 651
+   }
+  ]
+ },
+ {
+  "id": "2hop__341176_711757",
+  "split": "test",
+  "hops": 2,
+  "question": "What other district is found in the same county as Gmina Stężyca?",
+  "answers": [
+   "Gmina Ryki",
+   "Ryki"
+  ],
+  "gold_steps": [
+   {
+    "question": "Gmina Stężyca, Lublin Voivodeship >> located in the administrative territorial entity",
+    "answer": "Ryki County",
+    "passage": 665
+   },
+   {
+    "question": "#1 >> contains administrative territorial entity",
+    "answer": "Gmina Ryki",
+    "passage": 660
+   }
+  ]
+ },
+ {
+  "id": "2hop__13353_17738",
+  "split": "test",
+  "hops": 2,
+  "question": "What area that abuts the country where the Prunus spinosa leaf much sooner still has some older people who speak West Flemish?",
+  "answers": [
+   "French Flanders"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where does the Prunus spinosa leaf much sooner?",
+    "answer": "In Belgium",
+    "passage": 687
+   },
+   {
+    "question": "What area that abuts #1 still has some older people who speak West Flemish?",
+    "answer": "French Flanders",
+    "passage": 675
+   }
+  ]
+ },
+ {
+  "id": "2hop__96414_159054",
+  "split": "test",
+  "hops": 2,
+  "question": "What was the story of the character from The Bourne Ultimatum based on?",
+  "answers": [
+   "the novel of the same name by Robert Ludlum",
+   "Robert Ludlum"
+  ],
+  "gold_steps": [
+   {
+    "question": "The The Bourne Ultimatum has what character?",
+    "answer": "Jason Bourne",
+    "passage": 712
+   },
+   {
+    "question": "What was the story of #1 based on?",
+    "answer": "the novel of the same name by Robert Ludlum",
+    "passage": 700
+   }
+  ]
+ },
+ {
+  "id": "2hop__30384_30351",
+  "split": "test",
+  "hops": 2,
+  "question": "Who did Hay work for after being hired by his other notable influence regarding resource distribution other than Max Weber?",
+  "answers": [
+   "the Austrian government",
+   "Austria",
+   "AT",
+   "at"
+  ],
+  "gold_steps": [
+   {
+    "question": "Other than Max Weber, who was a notable influence to Hayek's statements regarding resource distribution?",
+    "answer": "Ludwig von Mises",
+    "passage": 727
+   },
+   {
+    "question": "For whom did Hayek work upon being hired by #1 ?",
+    "answer": "the Austrian government",
+    "passage": 725
+   }
+  ]
+ },
+ {
+  "id": "2hop__358582_189042",
+  "split": "test",
+  "hops": 2,
+  "question": "What is the record label of the Thrill of a Lifetime performer?",
+  "answers": [
+   "New Renaissance Records"
+  ],
+  "gold_steps": [
+   {
+    "question": "Thrill of a Lifetime >> performer",
+    "answer": "King Kobra",
+    "passage": 750
+   },
+   {
+    "question": "#1 >> record label",
+    "answer": "New Renaissance Records",
+    "passage": 753
+   }
+  ]
+ },
+ {
+  "id": "2hop__384238_74735",
+  "split": "test",
+  "hops": 2,
+  "question": "What song did Paul McCartney write for Sean Lennon's siblings?",
+  "answers": [
+   "``Hey Jude ''",
+   "Hey Jude"
+  ],
+  "gold_steps": [
+   {
+    "question": "Sean Lennon >> sibling",
+    "answer": "Julian Lennon",
+    "passage": 771
+   },
+   {
+    "question": "what song did paul mccartney wrote for #1",
+    "answer": "``Hey Jude ''",
+    "passage": 758
+   }
+  ]
+ },
+ {
+  "id": "2hop__157339_156796",
+  "split": "test",
+  "hops": 2,
+  "question": "Into what river does the river that Thuli River turns into flow?",
+  "answers": [
+   "Limpopo River",
+   "Limpopo"
+  ],
+  "gold_steps": [
+   {
+    "question": "What river does Thuli River turn into?",
+    "answer": "Shashe River",
+    "passage": 776
+   },
+   {
+    "question": "What does #1 flow into?",
+    "answer": "Limpopo River",
+    "passage": 775
+   }
+  ]
+ },
+ {
+  "id": "2hop__106864_80460",
+  "split": "test",
+  "hops": 2,
+  "question": "What was the 2017 population of the country where Bedari was made?",
+  "answers": [
+   "207.77 million people"
+  ],
+  "gold_steps": [
+   {
+    "question": "What is the country Bedari is from?",
+    "answer": "Pakistan",
+    "passage": 812
+   },
+   {
+    "question": "what is the current population of #1 2017",
+    "answer": "207.77 million people",
+    "passage": 811
+   }
+  ]
+ },
+ {
+  "id": "2hop__81268_85407",
+  "split": "test",
+  "hops": 2,
+  "question": "What was the 2018 population of the Italian city that's underwater?",
+  "answers": [
+   "260,897"
+  ],
+  "gold_steps": [
+   {
+    "question": "what is the city in italy that is under water",
+    "answer": "Venice",
+    "passage": 829
+   },
+   {
+    "question": "what was the population of the city of #1",
+    "answer": "260,897",
+    "passage": 819
+   }
+  ]
+ },
+ {
+  "id": "2hop__159741_40169",
+  "split": "test",
+  "hops": 2,
+  "question": "When did a storm disperse the fleet led by the English king who trusted William de Longchamp?",
+  "answers": [
+   "1191"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who's trust did Longchamp retain?",
+    "answer": "Richard",
+    "passage": 844
+   },
+   {
+    "question": "What year did the storm hit #1 's fleet?",
+    "answer": "1191",
+    "passage": 837
+   }
+  ]
+ },
+ {
+  "id": "3hop1__534450_831637_91775",
+  "split": "test",
+  "hops": 3,
+  "question": "What does seal stand for in the division of the U.S. military branch that operates destroyer classes and the USS Chinquapin?",
+  "answers": [
+   "Sea, Air, and Land"
+  ],
+  "gold_steps": [
+   {
+    "question": "USS Chinquapin >> operator",
+    "answer": "United States Navy",
+    "passage": 864
+   },
+   {
+    "question": "list of destroyer classes of #1 >> operator",
+    "answer": "U.S. Navy",
+    "passage": 859
+   },
+   {
+    "question": "what does seal stand for in #2 seals",
+    "answer": "Sea, Air, and Land",
+    "passage": 857
+   }
+  ]
+ },
+ {
+  "id": "3hop1__797496_831637_91775",
+  "split": "test",
+  "hops": 3,
+  "question": "What does seal stand for in the operator of the list of destroyer classes of the operator of the USS Acme seals?",
+  "answers": [
+   "Sea, Air, and Land"
+  ],
+  "gold_steps": [
+   {
+    "question": "USS Acme >> operator",
+    "answer": "United States Navy",
+    "passage": 876
+   },
+   {
+    "question": "list of destroyer classes of #1 >> operator",
+    "answer": "U.S. Navy",
+    "passage": 859
+   },
+   {
+    "question": "what does seal stand for in #2 seals",
+    "answer": "Sea, Air, and Land",
+    "passage": 857
+   }
+  ]
+ },
+ {
+  "id": "3hop1__759384_42197_18397",
+  "split": "test",
+  "hops": 3,
+  "question": "Where did the person who argued that the country that Mark Fradkin is a citizen of had become an imperialist power declare he would intervene in the Korean conflict?",
+  "answers": [
+   "the Politburo",
+   "Politburo"
+  ],
+  "gold_steps": [
+   {
+    "question": "Mark Fradkin >> country of citizenship",
+    "answer": "USSR",
+    "passage": 878
+   },
+   {
+    "question": "Who argued that the #1 had itself become an imperialist power?",
+    "answer": "Mao Zedong",
+    "passage": 889
+   },
+   {
+    "question": "Where did #2 declare that he would intervene in the Korean conflict?",
+    "answer": "the Politburo",
+    "passage": 883
+   }
+  ]
+ },
+ {
+  "id": "3hop1__579562_629431_124169",
+  "split": "test",
+  "hops": 3,
+  "question": "What year did the Governor of the city where Pacem in Terris' author died end?",
+  "answers": [
+   "1952"
+  ],
+  "gold_steps": [
+   {
+    "question": "Pacem in Terris >> author",
+    "answer": "John XXIII",
+    "passage": 910
+   },
+   {
+    "question": "#1 >> place of death",
+    "answer": "Vatican City",
+    "passage": 911
+   },
+   {
+    "question": "On what date did Governor of #2 end?",
+    "answer": "1952",
+    "passage": 907
+   }
+  ]
+ },
+ {
+  "id": "3hop1__109113_720914_27537",
+  "split": "test",
+  "hops": 3,
+  "question": "Why did Roncalli leave the city where the painter of Venus with a Mirror died?",
+  "answers": [
+   "for the conclave in Rome",
+   "Rome",
+   "Roma"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who developed Venus with a Mirror?",
+    "answer": "Titian",
+    "passage": 935
+   },
+   {
+    "question": "#1 >> place of death",
+    "answer": "Venice",
+    "passage": 932
+   },
+   {
+    "question": "Why did Roncalli leave #2 ?",
+    "answer": "for the conclave in Rome",
+    "passage": 919
+   }
+  ]
+ },
+ {
+  "id": "3hop1__64957_87694_64412",
+  "split": "test",
+  "hops": 3,
+  "question": "When did the city that contains the basilica named after the saint who is holding a knife in the last supper become a country?",
+  "answers": [
+   "11 February 1929"
+  ],
+  "gold_steps": [
+   {
+    "question": "who is holding a knife in the last supper",
+    "answer": "Peter",
+    "passage": 939
+   },
+   {
+    "question": "st. #1 ’s basilica the head of the catholic religion is located in",
+    "answer": "Vatican City",
+    "passage": 254
+   },
+   {
+    "question": "when did #2 become its own country",
+    "answer": "11 February 1929",
+    "passage": 241
+   }
+  ]
+ },
+ {
+  "id": "3hop1__818422_160545_62931",
+  "split": "test",
+  "hops": 3,
+  "question": "What part of the country that includes the birth city of Beatrice Heuser was the film The Beach filmed?",
+  "answers": [
+   "island Koh Phi Phi"
+  ],
+  "gold_steps": [
+   {
+    "question": "Beatrice Heuser >> place of birth",
+    "answer": "Bangkok",
+    "passage": 950
+   },
+   {
+    "question": "Where is #1 located?",
+    "answer": "Thailand",
+    "passage": 287
+   },
+   {
+    "question": "where was the film the beach filmed in #2",
+    "answer": "island Koh Phi Phi",
+    "passage": 952
+   }
+  ]
+ },
+ {
+  "id": "3hop1__79039_131926_89261",
+  "split": "test",
+  "hops": 3,
+  "question": "Where does the body of water by the home of the Juicy Lucy empty into the gulf of Mexico?",
+  "answers": [
+   "the Mississippi River Delta",
+   "Mississippi River Delta"
+  ],
+  "gold_steps": [
+   {
+    "question": "where is the home of the juicy lucy",
+    "answer": "Minneapolis",
+    "passage": 973
+   },
+   {
+    "question": "Which is the body of water by #1 ?",
+    "answer": "Mississippi River",
+    "passage": 979
+   },
+   {
+    "question": "where does #2 empty into the gulf of mexico",
+    "answer": "the Mississippi River Delta",
+    "passage": 977
+   }
+  ]
+ },
+ {
+  "id": "3hop2__57233_11282_56883",
+  "split": "test",
+  "hops": 3,
+  "question": "When was conscription introduced in country having Emus during the war setting The Things They Carried?",
+  "answers": [
+   "1964"
+  ],
+  "gold_steps": [
+   {
+    "question": "when does the things they carried take place",
+    "answer": "the Vietnam War",
+    "passage": 1002
+   },
+   {
+    "question": "Where are Emus from?",
+    "answer": "Australia",
+    "passage": 992
+   },
+   {
+    "question": "when was conscription introduced in #2 during #1",
+    "answer": "1964",
+    "passage": 986
+   }
+  ]
+ },
+ {
+  "id": "3hop1__617062_127905_80286",
+  "split": "test",
+  "hops": 3,
+  "question": "Who has the most hits in the history of the organization that includes the team Jim Wilson was released by?",
+  "answers": [
+   "Pete Rose"
+  ],
+  "gold_steps": [
+   {
+    "question": "Jim Wilson >> member of sports team",
+    "answer": "Indians",
+    "passage": 1013
+   },
+   {
+    "question": "What league was Cleveland #1 ?",
+    "answer": "Major League Baseball",
+    "passage": 1009
+   },
+   {
+    "question": "who has the most hits in #2 history",
+    "answer": "Pete Rose",
+    "passage": 1011
+   }
+  ]
+ },
+ {
+  "id": "3hop2__326964_851134_7713",
+  "split": "test",
+  "hops": 3,
+  "question": "How long had Pfrang Association's headquarters location been the capitol city of Yaxing Coach's headquarters location?",
+  "answers": [
+   "about 400 years"
+  ],
+  "gold_steps": [
+   {
+    "question": "Yaxing Coach >> headquarters location",
+    "answer": "Yangzhou",
+    "passage": 1041
+   },
+   {
+    "question": "Pfrang Association >> headquarters location",
+    "answer": "Nanjing",
+    "passage": 1037
+   },
+   {
+    "question": "How long had #2 been the capital city of #1 ?",
+    "answer": "about 400 years",
+    "passage": 1034
+   }
+  ]
+ },
+ {
+  "id": "3hop1__426806_42197_18397",
+  "split": "test",
+  "hops": 3,
+  "question": "Where did who argued that the country of citizenship of Victor Denisov had itself beome an imperialist power declare that he would intervene in the Korean conflict?",
+  "answers": [
+   "the Politburo",
+   "Politburo"
+  ],
+  "gold_steps": [
+   {
+    "question": "Victor Denisov >> country of citizenship",
+    "answer": "USSR",
+    "passage": 1042
+   },
+   {
+    "question": "Who argued that the #1 had itself become an imperialist power?",
+    "answer": "Mao Zedong",
+    "passage": 889
+   },
+   {
+    "question": "Where did #2 declare that he would intervene in the Korean conflict?",
+    "answer": "the Politburo",
+    "passage": 883
+   }
+  ]
+ },
+ {
+  "id": "4hop3__827497_354093_254885_76356",
+  "split": "test",
+  "hops": 4,
+  "question": "The Pee Dee River leads to a bay which leads to an ocean. Who led an attempt to link that ocean with the Pacific via a canal through the continental region containing the El Valle volcano?",
+  "answers": [
+   "Ferdinand de Lesseps"
+  ],
+  "gold_steps": [
+   {
+    "question": "Pee Dee River >> mouth of the watercourse",
+    "answer": "Winyah Bay",
+    "passage": 1049
+   },
+   {
+    "question": "#1 >> mouth of the watercourse",
+    "answer": "Atlantic Ocean",
+    "passage": 1054
+   },
+   {
+    "question": "El Valle >> continent",
+    "answer": "Central America",
+    "passage": 1050
+   },
+   {
+    "question": "who pushed for a canal across #3 linking #2 and the pacific ocean",
+    "answer": "Ferdinand de Lesseps",
+    "passage": 1053
+   }
+  ]
+ },
+ {
+  "id": "4hop1__726152_153080_33897_81096",
+  "split": "test",
+  "hops": 4,
+  "question": "Who won the Indy Car Race in the largest populated city of the state where the performer of Tijuana Moods is from?",
+  "answers": [
+   "Mario Andretti"
+  ],
+  "gold_steps": [
+   {
+    "question": "Tijuana Moods >> performer",
+    "answer": "Charles Mingus",
+    "passage": 1075
+   },
+   {
+    "question": "What city is #1 from?",
+    "answer": "Arizona",
+    "passage": 415
+   },
+   {
+    "question": "What is the largest populated city in #2 ?",
+    "answer": "Phoenix",
+    "passage": 334
+   },
+   {
+    "question": "who won the indy car race in #3",
+    "answer": "Mario Andretti",
+    "passage": 1079
+   }
+  ]
+ },
+ {
+  "id": "4hop1__436202_378185_282674_759393",
+  "split": "test",
+  "hops": 4,
+  "question": "What is the seat of the county sharing a border with the county in which J.P. Hayes was born?",
+  "answers": [
+   "Green Bay"
+  ],
+  "gold_steps": [
+   {
+    "question": "J. P. Hayes >> place of birth",
+    "answer": "Appleton",
+    "passage": 1098
+   },
+   {
+    "question": "#1 >> located in the administrative territorial entity",
+    "answer": "Outagamie County",
+    "passage": 1096
+   },
+   {
+    "question": "#2 >> shares border with",
+    "answer": "Brown County",
+    "passage": 1091
+   },
+   {
+    "question": "#3 >> capital",
+    "answer": "Green Bay",
+    "passage": 1088
+   }
+  ]
+ },
+ {
+  "id": "4hop3__130404_29339_508306_70744",
+  "split": "test",
+  "hops": 4,
+  "question": "Who has more national championships, the university where Fort Hill is, or the university in the state where Edwards won the primary, along with winning in the state containing WDXQ?",
+  "answers": [
+   "University of South Carolina",
+   "USC",
+   "SC"
+  ],
+  "gold_steps": [
+   {
+    "question": "What is the name of the state where WDXQ is located?",
+    "answer": "Georgia",
+    "passage": 1100
+   },
+   {
+    "question": "Besides #1 , what other state primary did Edwards win?",
+    "answer": "South Carolina",
+    "passage": 1109
+   },
+   {
+    "question": "Fort Hill >> located in the administrative territorial entity",
+    "answer": "Clemson",
+    "passage": 1102
+   },
+   {
+    "question": "who has more national championships #3 or #2",
+    "answer": "University of South Carolina",
+    "passage": 1108
+   }
+  ]
+ },
+ {
+  "id": "4hop1__88342_49853_128008_54974",
+  "split": "test",
+  "hops": 4,
+  "question": "What is the longest home run hit in the league where the team with the most titles from the event after which the MLB MVP is awarded plays?",
+  "answers": [
+   "about 575 feet"
+  ],
+  "gold_steps": [
+   {
+    "question": "when do they give out the mlb mvp award",
+    "answer": "after the World Series",
+    "passage": 1118
+   },
+   {
+    "question": "what team has the most #1 titles",
+    "answer": "the New York Yankees",
+    "passage": 1117
+   },
+   {
+    "question": "Which is the league of #2 ?",
+    "answer": "Major League Baseball",
+    "passage": 1130
+   },
+   {
+    "question": "what is the farthest home run ever hit in #3",
+    "answer": "about 575 feet",
+    "passage": 1126
+   }
+  ]
+ },
+ {
+  "id": "4hop1__130404_59747_211319_557671",
+  "split": "test",
+  "hops": 4,
+  "question": "Which county shares a border with the county where the most populous city in the state where WDXQ can be found is located?",
+  "answers": [
+   "Presque Isle County"
+  ],
+  "gold_steps": [
+   {
+    "question": "What is the name of the state where WDXQ is located?",
+    "answer": "Georgia",
+    "passage": 1100
+   },
+   {
+    "question": "what is the largest city in #1 by population",
+    "answer": "Atlanta",
+    "passage": 339
+   },
+   {
+    "question": "#2 >> located in the administrative territorial entity",
+    "answer": "Montmorency County",
+    "passage": 1138
+   },
+   {
+    "question": "#3 >> shares border with",
+    "answer": "Presque Isle County",
+    "passage": 1143
+   }
+  ]
+ },
+ {
+  "id": "4hop1__146971_698949_157828_162309",
+  "split": "test",
+  "hops": 4,
+  "question": "When did the country that has the same co-official language as that of the movie about the city where Petar Trifunović died send an independent team to the Olympics?",
+  "answers": [
+   "2016"
+  ],
+  "gold_steps": [
+   {
+    "question": "What city did Petar Trifunović live when he died?",
+    "answer": "Belgrade",
+    "passage": 1163
+   },
+   {
+    "question": "#1 >> original language of film or TV show",
+    "answer": "Serbian",
+    "passage": 1158
+   },
+   {
+    "question": "#2 is the co-official language of what country?",
+    "answer": "Kosovo",
+    "passage": 1167
+   },
+   {
+    "question": "When did #3 first attend the Olympics games as an independent team?",
+    "answer": "2016",
+    "passage": 1160
+   }
+  ]
+ },
+ {
+  "id": "4hop1__129682_59747_211319_557671",
+  "split": "test",
+  "hops": 4,
+  "question": "Which county shares a border with the county where the most populous city in the state where WSFN can be found is located?",
+  "answers": [
+   "Presque Isle County"
+  ],
+  "gold_steps": [
+   {
+    "question": "In which state is WSFN located?",
+    "answer": "Georgia",
+    "passage": 1169
+   },
+   {
+    "question": "what is the largest city in #1 by population",
+    "answer": "Atlanta",
+    "passage": 339
+   },
+   {
+    "question": "#2 >> located in the administrative territorial entity",
+    "answer": "Montmorency County",
+    "passage": 1138
+   },
+   {
+    "question": "#3 >> shares border with",
+    "answer": "Presque Isle County",
+    "passage": 1143
+   }
+  ]
+ },
+ {
+  "id": "2hop__79875_84469",
+  "split": "spare",
+  "hops": 2,
+  "question": "In the movie A League of their Own, who played the husband of the person who also played Thelma in the movie Thelma and Louise?",
+  "answers": [
+   "Bill Pullman"
+  ],
+  "gold_steps": [
+   {
+    "question": "who played thelma in the movie thelma and louise",
+    "answer": "Geena Davis",
+    "passage": 1177
+   },
+   {
+    "question": "#1 husband in league of their own",
+    "answer": "Bill Pullman",
+    "passage": 1189
+   }
+  ]
+ },
+ {
+  "id": "2hop__45296_83837",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who duets with the singer of Someone Else Calling You Baby on the song Home Alone Tonight?",
+  "answers": [
+   "Karen Fairchild"
+  ],
+  "gold_steps": [
+   {
+    "question": "who sings is someone else calling you baby",
+    "answer": "Luke Bryan",
+    "passage": 1197
+   },
+   {
+    "question": "who sings home alone tonight with #1",
+    "answer": "Karen Fairchild",
+    "passage": 1196
+   }
+  ]
+ },
+ {
+  "id": "2hop__170341_43945",
+  "split": "spare",
+  "hops": 2,
+  "question": "Why was Common Sense, by the same author as Rights of Man, an important work?",
+  "answers": [
+   "crystallized the rebellious demand for independence from Great Britain",
+   "Great Britain"
+  ],
+  "gold_steps": [
+   {
+    "question": "Rights of Man >> author",
+    "answer": "Thomas Paine",
+    "passage": 1226
+   },
+   {
+    "question": "common sense which was written by #1 was an important work because it",
+    "answer": "crystallized the rebellious demand for independence from Great Britain",
+    "passage": 1212
+   }
+  ]
+ },
+ {
+  "id": "2hop__293131_110222",
+  "split": "spare",
+  "hops": 2,
+  "question": "What is the date of birth of the 'Woman with a Parrot' creator?",
+  "answers": [
+   "10 June 1819"
+  ],
+  "gold_steps": [
+   {
+    "question": "Woman with a Parrot >> creator",
+    "answer": "Gustave Courbet",
+    "passage": 1249
+   },
+   {
+    "question": "The date of birth of #1 is?",
+    "answer": "10 June 1819",
+    "passage": 1246
+   }
+  ]
+ },
+ {
+  "id": "2hop__88906_55840",
+  "split": "spare",
+  "hops": 2,
+  "question": "In the King's Speech, who played the person who was the King of England in 1950?",
+  "answers": [
+   "Colin Firth"
+  ],
+  "gold_steps": [
+   {
+    "question": "who was the king of england in 1950",
+    "answer": "George VI",
+    "passage": 1256
+   },
+   {
+    "question": "who played king #1 in the king's speech",
+    "answer": "Colin Firth",
+    "passage": 1251
+   }
+  ]
+ },
+ {
+  "id": "2hop__488811_30078",
+  "split": "spare",
+  "hops": 2,
+  "question": "What military overran much of Erich Zakowski's place of birth?",
+  "answers": [
+   "Russian troops"
+  ],
+  "gold_steps": [
+   {
+    "question": "Erich Zakowski >> place of birth",
+    "answer": "East Prussia",
+    "passage": 1278
+   },
+   {
+    "question": "What military overran much of #1 ?",
+    "answer": "Russian troops",
+    "passage": 1286
+   }
+  ]
+ },
+ {
+  "id": "2hop__85463_54688",
+  "split": "spare",
+  "hops": 2,
+  "question": "What type of government did North Korea have during the conflict when UN troops approached the Yalu River?",
+  "answers": [
+   "a communist government"
+  ],
+  "gold_steps": [
+   {
+    "question": "when did un troops approach the yalu river",
+    "answer": "During the Korean War",
+    "passage": 1292
+   },
+   {
+    "question": "what type of government did north korea have during #1",
+    "answer": "a communist government",
+    "passage": 1293
+   }
+  ]
+ },
+ {
+  "id": "2hop__57638_72467",
+  "split": "spare",
+  "hops": 2,
+  "question": "What team picked the highest point average holder in NBA history in the NBA draft?",
+  "answers": [
+   "Seattle SuperSonics",
+   "Sonics"
+  ],
+  "gold_steps": [
+   {
+    "question": "who has the highest point average in nba history",
+    "answer": "Kevin Durant",
+    "passage": 1317
+   },
+   {
+    "question": "where did #1 go in the nba draft",
+    "answer": "Seattle SuperSonics",
+    "passage": 1324
+   }
+  ]
+ },
+ {
+  "id": "2hop__267938_92763",
+  "split": "spare",
+  "hops": 2,
+  "question": "What is the enrollment at Jack Clay's employer?",
+  "answers": [
+   "16,801"
+  ],
+  "gold_steps": [
+   {
+    "question": "Jack Clay >> employer",
+    "answer": "University of Miami",
+    "passage": 1328
+   },
+   {
+    "question": "what is the enrollment at #1",
+    "answer": "16,801",
+    "passage": 1327
+   }
+  ]
+ },
+ {
+  "id": "2hop__253612_110882",
+  "split": "spare",
+  "hops": 2,
+  "question": "What is the date of birth of the performer of Stand Up?",
+  "answers": [
+   "1 January 1986"
+  ],
+  "gold_steps": [
+   {
+    "question": "Stand Up >> performer",
+    "answer": "James Cottriall",
+    "passage": 1351
+   },
+   {
+    "question": "What is the date of birth for #1 ?",
+    "answer": "1 January 1986",
+    "passage": 1352
+   }
+  ]
+ },
+ {
+  "id": "2hop__593633_82341",
+  "split": "spare",
+  "hops": 2,
+  "question": "Where is New Perry's place of death found in Florida?",
+  "answers": [
+   "in Northern Florida",
+   "Northern Florida"
+  ],
+  "gold_steps": [
+   {
+    "question": "Newt Perry >> place of death",
+    "answer": "Ocala",
+    "passage": 1380
+   },
+   {
+    "question": "where is #1 in the state of florida",
+    "answer": "in Northern Florida",
+    "passage": 1379
+   }
+  ]
+ },
+ {
+  "id": "2hop__31585_61048",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who was the US physicist who directed the project that developed the first atomic bomb at the same place where Feynman worked on Water Boiler?",
+  "answers": [
+   "Robert Oppenheimer",
+   "J. Robert Oppenheimer"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where did Feynman work on the \"Wateer Boiler\"?",
+    "answer": "Los Alamos",
+    "passage": 1389
+   },
+   {
+    "question": "united states physicist who directed the project at #1 that developed the first atomic bomb",
+    "answer": "Robert Oppenheimer",
+    "passage": 1395
+   }
+  ]
+ },
+ {
+  "id": "2hop__422295_8311",
+  "split": "spare",
+  "hops": 2,
+  "question": "When was the sibling of Alice de Lusignan, Countess of Surrey crowned?",
+  "answers": [
+   "1216"
+  ],
+  "gold_steps": [
+   {
+    "question": "Alice de Lusignan, Countess of Surrey >> sibling",
+    "answer": "Henry III",
+    "passage": 1407
+   },
+   {
+    "question": "When was #1 crowned?",
+    "answer": "1216",
+    "passage": 577
+   }
+  ]
+ },
+ {
+  "id": "2hop__9014_679424",
+  "split": "spare",
+  "hops": 2,
+  "question": "The Socialist Autonomous Province of the city where there were mass executions of Danube Swabian population are located in where?",
+  "answers": [
+   "SR Serbia"
+  ],
+  "gold_steps": [
+   {
+    "question": "There were mass executions of Danube Swabian populations in what city?",
+    "answer": "Vojvodina",
+    "passage": 1423
+   },
+   {
+    "question": "Socialist Autonomous Province of #1 >> located in the administrative territorial entity",
+    "answer": "SR Serbia",
+    "passage": 1432
+   }
+  ]
+ },
+ {
+  "id": "2hop__499577_617190",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who is the spouse of the child of Peter Andreas Heiberg?",
+  "answers": [
+   "Johanne Luise Heiberg"
+  ],
+  "gold_steps": [
+   {
+    "question": "Peter Andreas Heiberg >> child",
+    "answer": "Johan Ludvig Heiberg",
+    "passage": 1455
+   },
+   {
+    "question": "#1 >> spouse",
+    "answer": "Johanne Luise Heiberg",
+    "passage": 1450
+   }
+  ]
+ },
+ {
+  "id": "2hop__67660_81007",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who does the narrator on How I Met Your Mother end up with?",
+  "answers": [
+   "Tracy McConnell",
+   "The Mother (How I Met Your Mother)",
+   "The Mother"
+  ],
+  "gold_steps": [
+   {
+    "question": "who is the narrator on how i met your mother",
+    "answer": "Ted Mosby",
+    "passage": 1473
+   },
+   {
+    "question": "who does #1 end up with in how i met your mother",
+    "answer": "Tracy McConnell",
+    "passage": 1460
+   }
+  ]
+ },
+ {
+  "id": "2hop__827755_156034",
+  "split": "spare",
+  "hops": 2,
+  "question": "What is the river that the Kettle Generating Station is located on a tributary of?",
+  "answers": [
+   "Hudson's Bay",
+   "Hudson Bay"
+  ],
+  "gold_steps": [
+   {
+    "question": "Kettle Generating Station >> located on terrain feature",
+    "answer": "Nelson River",
+    "passage": 1486
+   },
+   {
+    "question": "What is #1 a tributary of?",
+    "answer": "Hudson's Bay",
+    "passage": 1485
+   }
+  ]
+ },
+ {
+  "id": "2hop__686395_141338",
+  "split": "spare",
+  "hops": 2,
+  "question": "What company is Frederic Ewen's employer part of?",
+  "answers": [
+   "City University of New York",
+   "The City University of New York"
+  ],
+  "gold_steps": [
+   {
+    "question": "Frederic Ewen >> employer",
+    "answer": "Brooklyn College",
+    "passage": 1505
+   },
+   {
+    "question": "What company is #1 part of?",
+    "answer": "City University of New York",
+    "passage": 1504
+   }
+  ]
+ },
+ {
+  "id": "2hop__50910_177869",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who married the publisher of abolitionist newspaper The North Star?",
+  "answers": [
+   "Helen Pitts Douglass"
+  ],
+  "gold_steps": [
+   {
+    "question": "who published the abolitionist newspaper the north star",
+    "answer": "Frederick Douglass",
+    "passage": 1532
+   },
+   {
+    "question": "#1 >> spouse",
+    "answer": "Helen Pitts Douglass",
+    "passage": 1523
+   }
+  ]
+ },
+ {
+  "id": "2hop__648648_173389",
+  "split": "spare",
+  "hops": 2,
+  "question": "The city which contains Broadhurst Park shares a border with what town?",
+  "answers": [
+   "Middleton"
+  ],
+  "gold_steps": [
+   {
+    "question": "Broadhurst Park >> located in the administrative territorial entity",
+    "answer": "Moston",
+    "passage": 1540
+   },
+   {
+    "question": "#1 >> shares border with",
+    "answer": "Middleton",
+    "passage": 1535
+   }
+  ]
+ },
+ {
+  "id": "2hop__86689_728109",
+  "split": "spare",
+  "hops": 2,
+  "question": "What team drafted the winner of the NBA scoring title this year?",
+  "answers": [
+   "Oklahoma City Thunder"
+  ],
+  "gold_steps": [
+   {
+    "question": "who won the nba scoring title this year",
+    "answer": "James Harden",
+    "passage": 1308
+   },
+   {
+    "question": "#1 >> drafted by",
+    "answer": "Oklahoma City Thunder",
+    "passage": 1548
+   }
+  ]
+ },
+ {
+  "id": "2hop__37656_36240",
+  "split": "spare",
+  "hops": 2,
+  "question": "What specific part of the document that is the highest authority in Protestantism for morals reference Mary?",
+  "answers": [
+   "Genesis 3:15"
+  ],
+  "gold_steps": [
+   {
+    "question": "What is the highest authority in Protestantism for morals?",
+    "answer": "the Bible",
+    "passage": 1564
+   },
+   {
+    "question": "What specific part the #1 does this document reference for Mary ?",
+    "answer": "Genesis 3:15",
+    "passage": 1565
+   }
+  ]
+ },
+ {
+  "id": "2hop__13592_85544",
+  "split": "spare",
+  "hops": 2,
+  "question": "How many games do team in the league where Barcelona won titles in 1948 and 1949 play?",
+  "answers": [
+   "38"
+  ],
+  "gold_steps": [
+   {
+    "question": "What titles did Barcelona win in 1948 and 1949?",
+    "answer": "La Liga",
+    "passage": 1589
+   },
+   {
+    "question": "how many games do #1 teams play",
+    "answer": "38",
+    "passage": 1590
+   }
+  ]
+ },
+ {
+  "id": "2hop__6736_6733",
+  "split": "spare",
+  "hops": 2,
+  "question": "To what division does the place where the most speakers are found belong?",
+  "answers": [
+   "Eastern block"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where are the most speakers found?",
+    "answer": "Central Catalan",
+    "passage": 1608
+   },
+   {
+    "question": "To what division does #1 belong?",
+    "answer": "Eastern block",
+    "passage": 1609
+   }
+  ]
+ },
+ {
+  "id": "2hop__60229_1783",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who was mayor of New York when the first cake mix came out?",
+  "answers": [
+   "Fiorello La Guardia"
+  ],
+  "gold_steps": [
+   {
+    "question": "when did the first cake mix come out",
+    "answer": "During the Great Depression",
+    "passage": 1617
+   },
+   {
+    "question": "Who was mayor of New York during #1 ?",
+    "answer": "Fiorello La Guardia",
+    "passage": 1629
+   }
+  ]
+ },
+ {
+  "id": "2hop__27650_27628",
+  "split": "spare",
+  "hops": 2,
+  "question": "Who is the Vice-President of the body that began to increase their coverage of weaker debts?",
+  "answers": [
+   "Vitor Constâncio"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who began to increase their coverage of weaker debts?",
+    "answer": "The European Central Bank",
+    "passage": 1643
+   },
+   {
+    "question": "Who is the Vice-President of #1 ?",
+    "answer": "Vitor Constâncio",
+    "passage": 1637
+   }
+  ]
+ },
+ {
+  "id": "2hop__62823_654855",
+  "split": "spare",
+  "hops": 2,
+  "question": "What political party was the candidate who garnered a million votes during the 1920 election despite being in prison, a member of?",
+  "answers": [
+   "Socialist Party of America",
+   "Democrat",
+   "Democratic Party"
+  ],
+  "gold_steps": [
+   {
+    "question": "who garnered a million votes during the 1920 election despite being in prison",
+    "answer": "Eugene V. Debs",
+    "passage": 1675
+   },
+   {
+    "question": "#1 >> member of political party",
+    "answer": "Socialist Party of America",
+    "passage": 1668
+   }
+  ]
+ },
+ {
+  "id": "2hop__311694_129669",
+  "split": "spare",
+  "hops": 2,
+  "question": "In which state is Vera Barbosa's place of birth located?",
+  "answers": [
+   "Lisbon District",
+   "Lisbon",
+   "AML"
+  ],
+  "gold_steps": [
+   {
+    "question": "Vera Barbosa >> place of birth",
+    "answer": "Vila Franca de Xira",
+    "passage": 1681
+   },
+   {
+    "question": "In which state is #1 located?",
+    "answer": "Lisbon District",
+    "passage": 1680
+   }
+  ]
+ },
+ {
+  "id": "2hop__89632_40480",
+  "split": "spare",
+  "hops": 2,
+  "question": "Where did Huguenot nobility settle in the state where the Patriot was filmed?",
+  "answers": [
+   "Charleston Orange district"
+  ],
+  "gold_steps": [
+   {
+    "question": "where did they film the movie the patriot",
+    "answer": "South Carolina",
+    "passage": 1704
+   },
+   {
+    "question": "Where in #1 did Huguenot nobility settle?",
+    "answer": "Charleston Orange district",
+    "passage": 1694
+   }
+  ]
+ },
+ {
+  "id": "2hop__115515_779396",
+  "split": "spare",
+  "hops": 2,
+  "question": "Where was the creator of the Lap Engine educated?",
+  "answers": [
+   "University of Glasgow"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who developed Lap Engine?",
+    "answer": "James Watt",
+    "passage": 1716
+   },
+   {
+    "question": "#1 >> educated at",
+    "answer": "University of Glasgow",
+    "passage": 1731
+   }
+  ]
+ },
+ {
+  "id": "3hop2__145209_20335_9331",
+  "split": "spare",
+  "hops": 3,
+  "question": "What dissolved the privileges of the birth empire of Alexey Brodovitch, the kingdom acquiring some Thuringian territory or Habsburg Monarchy?",
+  "answers": [
+   "March Constitution of Poland",
+   "PL",
+   "POL",
+   "Poland"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where was Alexey Brodovitch born?",
+    "answer": "Russian Empire",
+    "passage": 1738
+   },
+   {
+    "question": "Which kingdom acquired some Thuringian territory?",
+    "answer": "the Kingdom of Prussia",
+    "passage": 1750
+   },
+   {
+    "question": "What dissolved the priveleges of #1 , #2 or Habsburg Monarchy?",
+    "answer": "March Constitution of Poland",
+    "passage": 1745
+   }
+  ]
+ },
+ {
+  "id": "3hop2__855821_467331_162182",
+  "split": "spare",
+  "hops": 3,
+  "question": "In what region of the country where Lam Dong is located is the city where Zone 5 Military Museum is found?",
+  "answers": [
+   "South Central Coast"
+  ],
+  "gold_steps": [
+   {
+    "question": "Lâm Đồng >> country",
+    "answer": "Vietnam",
+    "passage": 1765
+   },
+   {
+    "question": "Zone 5 Military Museum >> located in the administrative territorial entity",
+    "answer": "Da Nang",
+    "passage": 1762
+   },
+   {
+    "question": "In what region of #1 is #2 located?",
+    "answer": "South Central Coast",
+    "passage": 1768
+   }
+  ]
+ },
+ {
+  "id": "3hop1__76377_40769_64047",
+  "split": "spare",
+  "hops": 3,
+  "question": "When did the luxury division of the top selling car brand change the body style of the rx 350?",
+  "answers": [
+   "Sales began worldwide in April 2012"
+  ],
+  "gold_steps": [
+   {
+    "question": "what is the top selling brand of car",
+    "answer": "Toyota",
+    "passage": 1778
+   },
+   {
+    "question": "Name a luxury division of #1 .",
+    "answer": "Lexus",
+    "passage": 1790
+   },
+   {
+    "question": "when did #2 rx 350 change body style",
+    "answer": "Sales began worldwide in April 2012",
+    "passage": 1788
+   }
+  ]
+ },
+ {
+  "id": "3hop1__516535_834494_34088",
+  "split": "spare",
+  "hops": 3,
+  "question": "Where are NASCAR races held in the city in the same county as Allen?",
+  "answers": [
+   "Tucson Raceway Park",
+   "Tucson, Arizona",
+   "Tucson"
+  ],
+  "gold_steps": [
+   {
+    "question": "Allen >> located in the administrative territorial entity",
+    "answer": "Pima County",
+    "passage": 1792
+   },
+   {
+    "question": "#1 >> contains administrative territorial entity",
+    "answer": "Tucson",
+    "passage": 1794
+   },
+   {
+    "question": "Where does #2 hold NASCAR races?",
+    "answer": "Tucson Raceway Park",
+    "passage": 1793
+   }
+  ]
+ },
+ {
+  "id": "3hop1__595371_40769_64047",
+  "split": "spare",
+  "hops": 3,
+  "question": "When did the RX 350 from the Scion xB manufacturer's luxury division change body style?",
+  "answers": [
+   "Sales began worldwide in April 2012"
+  ],
+  "gold_steps": [
+   {
+    "question": "Scion xB >> manufacturer",
+    "answer": "Toyota",
+    "passage": 1804
+   },
+   {
+    "question": "Name a luxury division of #1 .",
+    "answer": "Lexus",
+    "passage": 1790
+   },
+   {
+    "question": "when did #2 rx 350 change body style",
+    "answer": "Sales began worldwide in April 2012",
+    "passage": 1788
+   }
+  ]
+ },
+ {
+  "id": "3hop1__801799_547811_41132",
+  "split": "spare",
+  "hops": 3,
+  "question": "How many times did plague occur in the birth city of the composer of La fida ninfa?",
+  "answers": [
+   "22"
+  ],
+  "gold_steps": [
+   {
+    "question": "La fida ninfa >> composer",
+    "answer": "Antonio Vivaldi",
+    "passage": 1817
+   },
+   {
+    "question": "#1 >> place of birth",
+    "answer": "Venice",
+    "passage": 1814
+   },
+   {
+    "question": "How many times did plague occur in #2 ?",
+    "answer": "22",
+    "passage": 303
+   }
+  ]
+ },
+ {
+  "id": "3hop1__128554_39743_24526",
+  "split": "spare",
+  "hops": 3,
+  "question": "What is the average winter daytime temperature in the region where Richmond is found, in the state where WIRR operates?",
+  "answers": [
+   "upper 40s–lower 50s °F"
+  ],
+  "gold_steps": [
+   {
+    "question": "What city is WIRR located?",
+    "answer": "Virginia",
+    "passage": 1822
+   },
+   {
+    "question": "In which of #1 's regions is Richmond?",
+    "answer": "Piedmont",
+    "passage": 1826
+   },
+   {
+    "question": "What is the average winter daytime temperature in the #2 ?",
+    "answer": "upper 40s–lower 50s °F",
+    "passage": 1835
+   }
+  ]
+ },
+ {
+  "id": "3hop1__147135_159767_81096",
+  "split": "spare",
+  "hops": 3,
+  "question": "Who won the Indy car race in the largest city and the state capital of the death state of Cochise?",
+  "answers": [
+   "Mario Andretti"
+  ],
+  "gold_steps": [
+   {
+    "question": "Where did Cochise live when he died?",
+    "answer": "Arizona",
+    "passage": 1845
+   },
+   {
+    "question": "what city is both the largest city and the state capital of #1 ?",
+    "answer": "Phoenix",
+    "passage": 1842
+   },
+   {
+    "question": "who won the indy car race in #2",
+    "answer": "Mario Andretti",
+    "passage": 1079
+   }
+  ]
+ },
+ {
+  "id": "3hop1__248929_160713_77246",
+  "split": "spare",
+  "hops": 3,
+  "question": "What is the meaning of the word that is also a majority religion in the region that became India when the country where Kohat is located was created in the Arabic dictionary?",
+  "answers": [
+   "the country of India",
+   "IND",
+   "IN",
+   "India",
+   "in",
+   "Republic of India"
+  ],
+  "gold_steps": [
+   {
+    "question": "Kohat >> country",
+    "answer": "Pakistan",
+    "passage": 1860
+   },
+   {
+    "question": "What was the majority religion in the area of British India that become India when #1 was created?",
+    "answer": "Hindu",
+    "passage": 1866
+   },
+   {
+    "question": "what is the meaning of #2 in arabic dictionary",
+    "answer": "the country of India",
+    "passage": 1871
+   }
+  ]
+ },
+ {
+  "id": "3hop1__17192_78396_157843",
+  "split": "spare",
+  "hops": 3,
+  "question": "When was Lower Burma annexed by the country that owned the region that secured southern Lebanon in 1978, before it became a nation?",
+  "answers": [
+   "1853"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who secured southern Lebanon?",
+    "answer": "Israel",
+    "passage": 1878
+   },
+   {
+    "question": "who owned #1 before it became a country",
+    "answer": "the British",
+    "passage": 1877
+   },
+   {
+    "question": "When did Lower Burma fall subject to annexation by the #2 ?",
+    "answer": "1853",
+    "passage": 1893
+   }
+  ]
+ },
+ {
+  "id": "3hop1__93963_170667_18967",
+  "split": "spare",
+  "hops": 3,
+  "question": "what is the former name of the country where the airport that Lion Air is part is located?",
+  "answers": [
+   "Dutch East Indies"
+  ],
+  "gold_steps": [
+   {
+    "question": "What airport is Lion Air part of?",
+    "answer": "Juanda International Airport",
+    "passage": 1911
+   },
+   {
+    "question": "#1 >> country",
+    "answer": "Indonesia",
+    "passage": 1904
+   },
+   {
+    "question": "What is the former name for #2 ?",
+    "answer": "Dutch East Indies",
+    "passage": 1908
+   }
+  ]
+ },
+ {
+  "id": "3hop1__278222_42197_18397",
+  "split": "spare",
+  "hops": 3,
+  "question": "Where did the leader who argued that the country of citizenship of Vladimir Lefebvre had become imperialist, declare that he would intervene in the Korean conflict?",
+  "answers": [
+   "the Politburo",
+   "Politburo"
+  ],
+  "gold_steps": [
+   {
+    "question": "Vladimir Lefebvre >> country of citizenship",
+    "answer": "USSR",
+    "passage": 1917
+   },
+   {
+    "question": "Who argued that the #1 had itself become an imperialist power?",
+    "answer": "Mao Zedong",
+    "passage": 889
+   },
+   {
+    "question": "Where did #2 declare that he would intervene in the Korean conflict?",
+    "answer": "the Politburo",
+    "passage": 883
+   }
+  ]
+ },
+ {
+  "id": "3hop1__511157_709625_84283",
+  "split": "spare",
+  "hops": 3,
+  "question": "Who owns the record label of the performer of The Houston Kid?",
+  "answers": [
+   "Warner Music Group",
+   "Warner Music"
+  ],
+  "gold_steps": [
+   {
+    "question": "The Houston Kid >> performer",
+    "answer": "Rodney Crowell",
+    "passage": 1927
+   },
+   {
+    "question": "#1 >> record label",
+    "answer": "Warner Bros. Records",
+    "passage": 1923
+   },
+   {
+    "question": "who is the owner of #2",
+    "answer": "Warner Music Group",
+    "passage": 1929
+   }
+  ]
+ },
+ {
+  "id": "3hop1__857_846_7701",
+  "split": "spare",
+  "hops": 3,
+  "question": "When did the city where the Yongle emperor greeted the person to whom the edict was addressed become the Chinese national capital?",
+  "answers": [
+   "Jin dynasty"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who was the edict addressed to?",
+    "answer": "the Karmapa",
+    "passage": 1937
+   },
+   {
+    "question": "Where did the Yongle Emperor greet the #1 ?",
+    "answer": "Nanjing",
+    "passage": 1947
+   },
+   {
+    "question": "When did #2 become the Chinese national capital?",
+    "answer": "Jin dynasty",
+    "passage": 1935
+   }
+  ]
+ },
+ {
+  "id": "3hop1__88707_91850_685675",
+  "split": "spare",
+  "hops": 3,
+  "question": "On what team was the player who hit the first home run at the new location of NY Yankees home games?",
+  "answers": [
+   "New York Yankees",
+   "baseball",
+   "Yankees"
+  ],
+  "gold_steps": [
+   {
+    "question": "where do the ny yankees play home games",
+    "answer": "Yankee Stadium",
+    "passage": 1956
+   },
+   {
+    "question": "who hit the first home run at the new #1",
+    "answer": "Jorge Posada",
+    "passage": 1955
+   },
+   {
+    "question": "#2 >> member of sports team",
+    "answer": "New York Yankees",
+    "passage": 1953
+   }
+  ]
+ },
+ {
+  "id": "3hop1__346812_15840_36002",
+  "split": "spare",
+  "hops": 3,
+  "question": "What were the Genesis's advantages over the platform that plays Drac's Night Out?",
+  "answers": [
+   "built on 16-bit architectures and offered improved graphics and sound",
+   "16-bit",
+   "16-bit architecture"
+  ],
+  "gold_steps": [
+   {
+    "question": "Drac's Night Out >> platform",
+    "answer": "Nintendo Entertainment System",
+    "passage": 1974
+   },
+   {
+    "question": "What is the abbreviation of #1 ?",
+    "answer": "NES",
+    "passage": 1973
+   },
+   {
+    "question": "What were the Genesis's advantages over the #2 ?",
+    "answer": "built on 16-bit architectures and offered improved graphics and sound",
+    "passage": 1978
+   }
+  ]
+ },
+ {
+  "id": "3hop1__108881_720914_27537",
+  "split": "spare",
+  "hops": 3,
+  "question": "Why did Roncalli leave the city where the creator of The Worship of Venus died?",
+  "answers": [
+   "for the conclave in Rome",
+   "Rome",
+   "Roma"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who is the creator of The Worship of Venus?",
+    "answer": "Titian",
+    "passage": 1988
+   },
+   {
+    "question": "#1 >> place of death",
+    "answer": "Venice",
+    "passage": 932
+   },
+   {
+    "question": "Why did Roncalli leave #2 ?",
+    "answer": "for the conclave in Rome",
+    "passage": 919
+   }
+  ]
+ },
+ {
+  "id": "3hop1__593288_720914_27537",
+  "split": "spare",
+  "hops": 3,
+  "question": "Why did Roncalli leave the place where Violante's painter died?",
+  "answers": [
+   "for the conclave in Rome",
+   "Rome",
+   "Roma"
+  ],
+  "gold_steps": [
+   {
+    "question": "Violante >> creator",
+    "answer": "Titian",
+    "passage": 2001
+   },
+   {
+    "question": "#1 >> place of death",
+    "answer": "Venice",
+    "passage": 932
+   },
+   {
+    "question": "Why did Roncalli leave #2 ?",
+    "answer": "for the conclave in Rome",
+    "passage": 919
+   }
+  ]
+ },
+ {
+  "id": "4hop1__228808_49925_13759_736921",
+  "split": "spare",
+  "hops": 4,
+  "question": "The German priest, who wanted to reform Laurean Rugambwa's religion, preached a sermon on Marian devotion late in his life in which German state?",
+  "answers": [
+   "Saxony-Anhalt"
+  ],
+  "gold_steps": [
+   {
+    "question": "Laurean Rugambwa >> religion",
+    "answer": "Catholic Church",
+    "passage": 2011
+   },
+   {
+    "question": "who wanted #1 to reform and address",
+    "answer": "Martin Luther",
+    "passage": 392
+   },
+   {
+    "question": "Where did #2 preach a sermon on Marian devotion a month before his death?",
+    "answer": "Wittenberg",
+    "passage": 404
+   },
+   {
+    "question": "#3 >> located in the administrative territorial entity",
+    "answer": "Saxony-Anhalt",
+    "passage": 393
+   }
+  ]
+ },
+ {
+  "id": "4hop3__175072_88460_30152_20999",
+  "split": "spare",
+  "hops": 4,
+  "question": "How were the same people who the Somali Muslim Ajuran Empire declared independence from expelled from the natural boundary between Thailand and the country Setthathirath is a citizen of?",
+  "answers": [
+   "The dynasty regrouped and defeated the Portuguese"
+  ],
+  "gold_steps": [
+   {
+    "question": "Setthathirath >> country of citizenship",
+    "answer": "Laos",
+    "passage": 2023
+   },
+   {
+    "question": "what natural boundary lies between thailand and #1",
+    "answer": "Myanmar",
+    "passage": 437
+   },
+   {
+    "question": "New coins were a proclamation of independence by the Somali Muslim Ajuran Empire from whom?",
+    "answer": "the Portuguese",
+    "passage": 132
+   },
+   {
+    "question": "How were the #3 expelled from #2 ?",
+    "answer": "The dynasty regrouped and defeated the Portuguese",
+    "passage": 2027
+   }
+  ]
+ },
+ {
+  "id": "4hop3__373866_5189_38229_86687",
+  "split": "spare",
+  "hops": 4,
+  "question": "A group of nations of which the People's Socialist Republic of Albania was a member was controlled by one country. When did that country agree to a unified Germany inside of the organization Eisenhower would not discuss during the campaign?",
+  "answers": [
+   "May 1990",
+   "1990"
+  ],
+  "gold_steps": [
+   {
+    "question": "People's Socialist Republic of Albania >> member of",
+    "answer": "Warsaw Pact",
+    "passage": 2040
+   },
+   {
+    "question": "Which nation was in effective control of both political and military functions of #1 ?",
+    "answer": "the USSR",
+    "passage": 2041
+   },
+   {
+    "question": "What topic did Eisenhower not discuss during the campaign?",
+    "answer": "NATO",
+    "passage": 616
+   },
+   {
+    "question": "when did the #2 agree to a unified germany inside of #3",
+    "answer": "May 1990",
+    "passage": 2031
+   }
+  ]
+ },
+ {
+  "id": "4hop1__44149_32392_823060_610794",
+  "split": "spare",
+  "hops": 4,
+  "question": "What county is the city that shares a border with the state capital of the state where the RBC Heritage Golf Tournament is played in?",
+  "answers": [
+   "Richland County",
+   "Richland County, South Carolina"
+  ],
+  "gold_steps": [
+   {
+    "question": "where is the rbc heritage golf tournament played",
+    "answer": "South Carolina",
+    "passage": 2051
+   },
+   {
+    "question": "What city became the state capital of #1 ?",
+    "answer": "Columbia",
+    "passage": 2048
+   },
+   {
+    "question": "#2 >> shares border with",
+    "answer": "Forest Acres",
+    "passage": 2050
+   },
+   {
+    "question": "#3 >> located in the administrative territorial entity",
+    "answer": "Richland County",
+    "passage": 2056
+   }
+  ]
+ },
+ {
+  "id": "4hop3__316459_41402_145922_13584",
+  "split": "spare",
+  "hops": 4,
+  "question": "Besides areas of the country gaining control of Florida after the conflict Charles Edmund Nugent participated in, what other differences exist between where Carlos Barral died and Real Madrid?",
+  "answers": [
+   "two cities"
+  ],
+  "gold_steps": [
+   {
+    "question": "Charles Edmund Nugent >> conflict",
+    "answer": "Revolutionary War",
+    "passage": 2078
+   },
+   {
+    "question": "Who gained control of Florida after the conclusion of #1 ?",
+    "answer": "Spain",
+    "passage": 2077
+   },
+   {
+    "question": "In what city did Carlos Barral die?",
+    "answer": "Barcelona",
+    "passage": 2069
+   },
+   {
+    "question": "Besides the areas of #2 , what other differences are there between #3 and Real Madrid?",
+    "answer": "two cities",
+    "passage": 2070
+   }
+  ]
+ },
+ {
+  "id": "4hop2__71753_158985_70784_61381",
+  "split": "spare",
+  "hops": 4,
+  "question": "When was the region immediately north of the region where Israel is located and the site of the most growth in desalination for agricultural use established?",
+  "answers": [
+   "1932"
+  ],
+  "gold_steps": [
+   {
+    "question": "what region of the world is israel located",
+    "answer": "Middle East,",
+    "passage": 2087
+   },
+   {
+    "question": "Where is the most growth taking place in desalination for agricultural use?",
+    "answer": "Persian Gulf",
+    "passage": 2088
+   },
+   {
+    "question": "what region lies immediately to the north of #1 and #2",
+    "answer": "Kingdom of Saudi Arabia",
+    "passage": 2083
+   },
+   {
+    "question": "when was #3 established",
+    "answer": "1932",
+    "passage": 2091
+   }
+  ]
+ },
+ {
+  "id": "4hop3__160230_470287_128875_72134",
+  "split": "spare",
+  "hops": 4,
+  "question": "When did the town WLUJ is licensed in become capitol of the state in which a statue of a Latin mother goddess is located?",
+  "answers": [
+   "1839"
+  ],
+  "gold_steps": [
+   {
+    "question": "what was the title of the various Latin Mother goddess?",
+    "answer": "alma mater",
+    "passage": 2107
+   },
+   {
+    "question": "#1 >> located in the administrative territorial entity",
+    "answer": "Illinois",
+    "passage": 2104
+   },
+   {
+    "question": "What town is WLUJ liscensed in?",
+    "answer": "Springfield",
+    "passage": 2105
+   },
+   {
+    "question": "when did #3 become the capital of #2",
+    "answer": "1839",
+    "passage": 2106
+   }
+  ]
+ },
+ {
+  "id": "4hop1__726675_508773_85832_745702",
+  "split": "spare",
+  "hops": 4,
+  "question": "Who is the child of the Italian navigator who explored the eastern coast of the continent César Gaytan was born in for the English?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_steps": [
+   {
+    "question": "César Gaytan >> place of birth",
+    "answer": "Guadalajara",
+    "passage": 2116
+   },
+   {
+    "question": "#1 >> continent",
+    "answer": "North America",
+    "passage": 2120
+   },
+   {
+    "question": "who was the italian navigator sailing for england that explored the eastern coast of #2",
+    "answer": "John Cabot",
+    "passage": 2122
+   },
+   {
+    "question": "#3 >> child",
+    "answer": "Sebastian Cabot",
+    "passage": 2128
+   }
+  ]
+ },
+ {
+  "id": "4hop1__130276_59747_211319_557671",
+  "split": "spare",
+  "hops": 4,
+  "question": "Which county shares a border with the county where the most populous city in the state where Redan High School is located?",
+  "answers": [
+   "Presque Isle County"
+  ],
+  "gold_steps": [
+   {
+    "question": "What is the name of the state where Redan High School is located?",
+    "answer": "Georgia",
+    "passage": 2137
+   },
+   {
+    "question": "what is the largest city in #1 by population",
+    "answer": "Atlanta",
+    "passage": 339
+   },
+   {
+    "question": "#2 >> located in the administrative territorial entity",
+    "answer": "Montmorency County",
+    "passage": 1138
+   },
+   {
+    "question": "#3 >> shares border with",
+    "answer": "Presque Isle County",
+    "passage": 1143
+   }
+  ]
+ },
+ {
+  "id": "4hop2__161602_426860_88460_126088",
+  "split": "spare",
+  "hops": 4,
+  "question": "Who was in charge in the country that is the natural boundary between the country that hosted the tournament and the country where That Dam is located?",
+  "answers": [
+   "Thein Sein"
+  ],
+  "gold_steps": [
+   {
+    "question": "Who hosted the tournament?",
+    "answer": "Thailand",
+    "passage": 448
+   },
+   {
+    "question": "That Dam >> country",
+    "answer": "Laos",
+    "passage": 444
+   },
+   {
+    "question": "what natural boundary lies between #1 and #2",
+    "answer": "Myanmar",
+    "passage": 437
+   },
+   {
+    "question": "Who was in charge of #3 ?",
+    "answer": "Thein Sein",
+    "passage": 2145
+   }
+  ]
+ },
+ {
+  "id": "4hop1__360072_508773_85832_745702",
+  "split": "spare",
+  "hops": 4,
+  "question": "Who is the child of the Italian navigator who sailed for England and explored the eastern coast of the continent Francisco Bojado's birthplace is located?",
+  "answers": [
+   "Sebastian Cabot"
+  ],
+  "gold_steps": [
+   {
+    "question": "Francisco Bojado >> place of birth",
+    "answer": "Guadalajara",
+    "passage": 2157
+   },
+   {
+    "question": "#1 >> continent",
+    "answer": "North America",
+    "passage": 2120
+   },
+   {
+    "question": "who was the italian navigator sailing for england that explored the eastern coast of #2",
+    "answer": "John Cabot",
+    "passage": 2122
+   },
+   {
+    "question": "#3 >> child",
+    "answer": "Sebastian Cabot",
+    "passage": 2128
+   }
+  ]
+ },
+ {
+  "id": "4hop1__15607_59747_211319_557671",
+  "split": "spare",
+  "hops": 4,
+  "question": "Which county shares a border with the county where the most populous city in the state where armed robbery is a capital crime is located?",
+  "answers": [
+   "Presque Isle County"
+  ],
+  "gold_steps": [
+   {
+    "question": "In what state is armed robbery a capital crime?",
+    "answer": "Georgia",
+    "passage": 2161
+   },
+   {
+    "question": "what is the largest city in #1 by population",
+    "answer": "Atlanta",
+    "passage": 339
+   },
+   {
+    "question": "#2 >> located in the administrative territorial entity",
+    "answer": "Montmorency County",
+    "passage": 1138
+   },
+   {
+    "question": "#3 >> shares border with",
+    "answer": "Presque Isle County",
+    "passage": 1143
+   }
+  ]
+ }
+]

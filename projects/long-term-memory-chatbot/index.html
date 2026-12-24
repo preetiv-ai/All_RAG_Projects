@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long-term memory chatbot</title>
+<meta name="claude:search" content="A chatbot that remembers what you tell it between sessions. A person chats, ends the session, jumps ahead in time and checks what it still knows, while a yellow wall of notes shows every saved memory, which ones were used and which were replaced. Below it are test scores against a bot without memory. Also known as conversational agent memory, vector-store memory or personal memory assistant.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<header>
+  <h1>Long-term memory chatbot</h1>
+  <p id="session"></p>
+  <form id="next">
+    <label for="jump">End this session and come back</label>
+    <select id="jump"><option value="1">the next day</option><option value="7" selected>a week later</option><option value="30">a month later</option><option value="180">six months later</option></select>
+    <button>Start new session</button>
+  </form>
+</header>
+
+<main>
+  <section id="chat" aria-label="Chat">
+    <div id="log" role="log" aria-live="polite"></div>
+    <div id="loading"><progress id="bar" max="1" value="0"></progress><p id="status">Loading the memory model (23 MB, first visit only)…</p></div>
+    <div id="try"></div>
+    <form id="say">
+      <label for="message" class="hide">Message</label>
+      <textarea id="message" rows="1" placeholder="Tell me about you, or ask" disabled></textarea>
+      <button id="send" disabled>Send</button>
+    </form>
+  </section>
+
+  <section id="wall" aria-label="Memories">
+    <h2><span id="count">0 memories</span></h2>
+    <p id="wallnote"></p>
+    <ol id="notes"></ol>
+    <button id="clear" type="button">Erase everything</button>
+  </section>
+</main>
+
+<section class="band">
+  <div>
+    <h2>Use Claude for the replies</h2>
+    <p>Without a key, the bot runs fully in your browser: written rules pick out facts, and replies quote your own words. With an Anthropic API key, Claude writes the replies and decides what to save. The key stays in this tab and is gone when you close it. Your messages and the matching memories then go to Anthropic, and each message costs two API calls.</p>
+    <form id="keyform">
+      <label for="apikey">Anthropic API key</label>
+      <input id="apikey" type="password" autocomplete="off" placeholder="sk-ant-…">
+      <button>Use Claude</button>
+    </form>
+    <p id="keynote" role="status"></p>
+  </div>
+  <div>
+    <h2>How it remembers</h2>
+    <ol class="steps">
+      <li><b>Pick out facts.</b> Questions and small talk are not saved.</li>
+      <li><b>Turn each fact into a vector</b>, a list of 384 numbers that stands for its meaning.</li>
+      <li><b>Replace what changed.</b> “I moved to Napier” crosses out the old home but keeps it, for questions about the past.</li>
+      <li><b>Find the closest memories</b> to each question. If nothing is close enough, say “I don't know”.</li>
+    </ol>
+  </div>
+</section>
+
+<section class="band" id="scores">
+  <div>
+    <h2>Right answers in later sessions</h2>
+    <p id="scorenote"></p>
+    <div id="bars"></div>
+  </div>
+  <div>
+    <h2>By type of question</h2>
+    <p>The bot with long-term memory, without Claude.</p>
+    <div id="kinds"></div>
+  </div>
+</section>
+<script type="module" src="app.js"></script>
+</body></html>

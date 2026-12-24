@@ -1,0 +1,252 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-Hop RAG</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f5,#141917);--card:light-dark(#fff,#1c2320);--ink:light-dark(#1c2521,#e8edea);--soft:light-dark(#5b6862,#a0ada6);--line:light-dark(#d9dfdb,#333d38);--accent:light-dark(#17614a,#7bcdaf);--tint:light-dark(#e3efe9,#20382f);--bad:light-dark(#a13a2a,#f0a192);--badtint:light-dark(#f8e9e5,#3a2521)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:32px 20px 64px}
+h1{font-size:1.9rem;line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:1.15rem;margin:0 0 4px}
+h3{font-size:1rem;margin:0}
+p{margin:0 0 12px;max-width:68ch}
+.soft{color:var(--soft)}.small{font-size:.875rem}
+[role=tablist]{display:flex;gap:4px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:24px 0}
+[role=tab]{background:none;border:0;border-bottom:3px solid transparent;color:var(--soft);padding:10px 14px;font:inherit;cursor:pointer}
+[role=tab][aria-selected=true]{color:var(--ink);border-color:var(--accent);font-weight:600}
+button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+label{display:block;font-weight:600;margin-bottom:4px}
+select,input{width:100%;font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px}
+.go{font:inherit;font-weight:600;background:var(--accent);color:var(--bg);border:0;border-radius:6px;padding:10px 18px;cursor:pointer;white-space:nowrap}
+.go:disabled{opacity:.55;cursor:default}
+.row{display:flex;gap:8px}
+.field{margin-bottom:16px}
+.two{display:grid;grid-template-columns:1fr 1.5fr;gap:20px;margin-top:20px;align-items:start}
+.two>*{min-width:0}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:20px}
+.answer{margin-top:16px;padding:12px 14px;border-radius:6px;background:var(--tint)}
+.answer.bad{background:var(--badtint)}
+.answer b{overflow-wrap:anywhere}
+ol.hops{list-style:none;margin:16px 0 0;padding:0}
+ol.hops>li{position:relative;padding:0 0 20px 40px}
+ol.hops>li:not(:last-child)::before{content:"";position:absolute;left:13px;top:30px;bottom:2px;width:2px;background:var(--line)}
+.n{position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font-weight:700;font-size:.875rem}
+.carry{background:var(--tint);border-radius:4px;padding:1px 5px;font-weight:600}
+details{margin-top:8px}summary{cursor:pointer;color:var(--accent);font-size:.875rem}
+.p{border-top:1px solid var(--line);padding:10px 0;font-size:.875rem;overflow-wrap:anywhere}
+.p b{display:block}
+.tag{display:inline-block;font-size:.75rem;font-weight:600;background:var(--tint);color:var(--accent);border-radius:4px;padding:1px 7px;margin-left:6px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;margin:12px 0 28px}
+th,td{text-align:right;padding:10px 12px;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}
+th{font-size:.875rem;color:var(--soft);font-weight:600}
+tr.us td{font-weight:700;background:var(--tint)}
+[hidden]{display:none!important}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<p class="small"><a href="index.html">Multi-hop and graph RAG</a></p>
+<h1>Multi-Hop RAG</h1>
+<p class="soft">Some questions need a fact you can only search for once you know another fact. Ordinary RAG searches once. This one searches, reads, and uses each answer to write the next search.</p>
+<div role="tablist" aria-label="Sections">
+<button role="tab" id="t-replay" aria-controls="replay" aria-selected="true">Compare the two</button>
+<button role="tab" id="t-hand" aria-controls="hand" aria-selected="false" tabindex="-1">Hop by hand</button>
+<button role="tab" id="t-ask" aria-controls="ask" aria-selected="false" tabindex="-1">Ask your own</button>
+<button role="tab" id="t-results" aria-controls="results" aria-selected="false" tabindex="-1">Results</button>
+</div>
+<p id="load" role="status">Loading the corpus…</p>
+
+<section id="replay" role="tabpanel" aria-labelledby="t-replay" hidden>
+<div class="field"><label for="pick">Test question</label><select id="pick"></select></div>
+<p id="gold" class="soft"></p>
+<div class="two"><div class="panel" id="single"></div><div class="panel" id="multi"></div></div>
+</section>
+
+<section id="hand" role="tabpanel" aria-labelledby="t-hand" hidden>
+<p>Do the retriever’s job yourself. Search until you have found every passage the question needs. The first search rarely finds them all.</p>
+<div class="field"><label for="handpick">Question</label><select id="handpick"></select></div>
+<form id="handform" class="row field"><input id="handq" aria-label="Search the corpus" placeholder="Search for one fact at a time" autocomplete="off"><button class="go">Search</button></form>
+<p id="handstate" role="status"></p>
+<div class="panel" id="handout" hidden></div>
+</section>
+
+<section id="ask" role="tabpanel" aria-labelledby="t-ask" hidden>
+<p>Runs the full loop live with Claude. The corpus is a fixed set of Wikipedia passages, so ask about something in it. A test question from the first tab is a good start.</p>
+<form id="askform">
+<div class="field"><label for="askq">Question</label><input id="askq" required autocomplete="off"></div>
+<div class="field"><label for="key">Anthropic API key</label><input id="key" type="password" required autocomplete="off" aria-describedby="keyhelp"><span class="small soft" id="keyhelp">Sent only to api.anthropic.com and forgotten when you close the page. Each question is billed to your account.</span></div>
+<div class="field"><label for="model">Model</label><input id="model" value="claude-opus-5-6" required autocomplete="off"></div>
+<button class="go" id="askgo">Ask</button>
+</form>
+<div class="panel" id="askout" style="margin-top:20px" hidden></div>
+</section>
+
+<section id="results" role="tabpanel" aria-labelledby="t-results" hidden></section>
+</main>
+
+<script src="engine.js"></script>
+<script type="module">
+import { Search, claude, multiHop } from "./multihop.js";
+
+const $ = (id) => document.getElementById(id);
+const el = (tag, props = {}, ...kids) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...kids.filter((k) => k !== null));
+  return node;
+};
+const pct = (x) => `${Math.round(x * 100)}%`;
+
+// Tabs
+const tabs = [...document.querySelectorAll("[role=tab]")];
+const show = (tab) => tabs.forEach((t) => {
+  const on = t === tab;
+  t.setAttribute("aria-selected", on);
+  t.tabIndex = on ? 0 : -1;
+  if (ready) $(t.getAttribute("aria-controls")).hidden = !on;
+});
+let ready = false;
+tabs.forEach((t, i) => {
+  t.onclick = () => show(t);
+  t.onkeydown = (e) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (step) { const next = tabs[(i + step + tabs.length) % tabs.length]; next.focus(); show(next); }
+  };
+});
+
+let corpus, demo, index;
+try {
+  [corpus, demo] = await Promise.all(["data/multihop/corpus.json", "data/multihop/demo.json"].map(async (u) => {
+    const r = await fetch(u);
+    if (!r.ok) throw new Error(u);
+    return r.json();
+  }));
+  index = new Search(GraphRAG.BM25, corpus);
+  ready = true;
+  $("load").hidden = true;
+  show(tabs.find((t) => t.getAttribute("aria-selected") === "true"));
+} catch {
+  $("load").textContent = "The data files did not load. If you opened this file directly, run “python -m http.server” in this folder and open http://localhost:8000/multihop.html.";
+  throw new Error("data not loaded");
+}
+
+const passage = (id, tag) => {
+  const p = corpus[id];
+  return el("div", { className: "p" }, el("b", {}, p.title, tag ? el("span", { className: "tag", textContent: tag }) : null), p.text);
+};
+
+function hopItem(hop, number, needed) {
+  // Highlight the parts of the query that came from earlier answers.
+  const line = el("h3");
+  const parts = hop.step.split(/#\d+/);
+  let rest = hop.query;
+  parts.forEach((part, i) => {
+    const at = i === parts.length - 1 ? rest.length - part.length : rest.indexOf(part);
+    if (i) line.append(el("span", { className: "carry", textContent: rest.slice(0, at) }));
+    line.append(part);
+    rest = rest.slice(at + part.length);
+  });
+  const list = el("details", {}, el("summary", { textContent: `${hop.retrieved.length} passages searched${hop.retried ? ", over two searches" : ""}` }),
+    ...hop.retrieved.map((id) => passage(id, id === hop.evidence ? "Used" : needed?.has(id) ? "Needed" : "")));
+  return el("li", {}, el("span", { className: "n", textContent: number }), line,
+    el("div", {}, hop.answer ? "Found: " : "Not in these passages", hop.answer ? el("b", { textContent: hop.answer }) : null,
+      hop.evidence !== null && hop.answer ? el("span", { className: "soft small", textContent: `  from “${corpus[hop.evidence].title}”` }) : null), list);
+}
+
+const verdict = (run, ok) => el("div", { className: `answer${ok === false ? " bad" : ""}` },
+  "Answer: ", el("b", { textContent: run.answer || "none, the evidence was not found" }),
+  ok === undefined ? null : ok ? " (correct)" : run.answer ? " (wrong)" : "");
+
+const evidence = (run, needed) => {
+  const got = new Set(run.hops.flatMap((h) => h.retrieved));
+  return el("p", { className: "soft small", textContent: `Found ${[...needed].filter((i) => got.has(i)).length} of the ${needed.size} passages this question needs.` });
+};
+
+// Compare
+const byHops = new Map();
+demo.rows.forEach((r, i) => byHops.set(r.hops, [...(byHops.get(r.hops) || []), i]));
+for (const pick of [$("pick"), $("handpick")]) {
+  for (const [hops, ids] of byHops) {
+    pick.append(el("optgroup", { label: `${hops} hops` }, ...ids.map((i) => el("option", { value: i, textContent: demo.rows[i].question }))));
+  }
+}
+function compare() {
+  const row = demo.rows[$("pick").value], needed = new Set(row.gold_steps.map((s) => s.passage));
+  $("gold").textContent = `Correct answer: ${row.answers[0]}`;
+  const { single, multi } = row.runs;
+  $("single").replaceChildren(el("h2", { textContent: "Ordinary RAG" }), evidence(single, needed),
+    el("ol", { className: "hops" }, ...single.hops.map((h, i) => hopItem(h, i + 1, needed))), verdict(single, !!row.scores.single.exact));
+  $("multi").replaceChildren(el("h2", { textContent: "Multi-hop RAG" }), evidence(multi, needed),
+    el("ol", { className: "hops" }, ...multi.hops.map((h, i) => hopItem(h, i + 1, needed))), verdict(multi, !!row.scores.multi.exact));
+}
+$("pick").onchange = compare;
+const start = demo.rows.findIndex((r) => r.hops > 2 && r.scores.multi.exact && r.scores.multi.all_evidence && !r.scores.single.exact);
+$("pick").value = Math.max(start, 0);
+compare();
+
+// By hand
+let found = new Set();
+function handReset() { found = new Set(); $("handout").hidden = true; $("handq").value = ""; handState(); }
+function handState() {
+  const steps = demo.rows[$("handpick").value].gold_steps, need = new Set(steps.map((s) => s.passage));
+  const have = [...need].filter((i) => found.has(i)).length;
+  $("handstate").textContent = have === need.size
+    ? `You found all ${need.size}. The answer is ${demo.rows[$("handpick").value].answers[0]}.`
+    : `Found ${have} of ${need.size} needed passages.`;
+}
+$("handpick").onchange = handReset;
+$("handform").onsubmit = (e) => {
+  e.preventDefault();
+  const need = new Set(demo.rows[$("handpick").value].gold_steps.map((s) => s.passage));
+  const hits = index.search($("handq").value, 5);
+  hits.forEach((p) => found.add(p.id));
+  $("handout").hidden = false;
+  $("handout").replaceChildren(...(hits.length ? hits.map((p) => passage(p.id, need.has(p.id) ? "Needed" : "")) : ["No passage contains those words."]));
+  handState();
+};
+handReset();
+
+// Ask
+$("askq").value = demo.rows[$("pick").value].question;
+$("askform").onsubmit = async (e) => {
+  e.preventDefault();
+  const list = el("ol", { className: "hops" }), status = el("p", { textContent: "Planning the hops…" });
+  status.setAttribute("role", "status");
+  $("askout").hidden = false;
+  $("askout").replaceChildren(status, list);
+  $("askgo").disabled = true;
+  try {
+    const run = await multiHop($("askq").value.trim(), index, claude($("key").value.trim(), $("model").value.trim()), demo.prompts,
+      (hop, n, total) => { list.append(hopItem(hop, n)); status.textContent = n < total ? `Hop ${n} of ${total} done…` : `Done in ${n} ${n === 1 ? "hop" : "hops"}.`; });
+    if (!run.answer) status.textContent = "Stopped, because a hop found no supporting passage.";
+    $("askout").append(verdict(run));
+  } catch (error) {
+    status.textContent = `That did not work: ${error.message}`;
+  } finally { $("askgo").disabled = false; }
+};
+
+// Results
+const { overall, by_hops, config } = demo.summary;
+const NAMES = { single: `Ordinary RAG, ${config.k} passages`, single_same_budget: "Ordinary RAG, same number of passages as multi-hop", multi: "Multi-hop RAG" };
+const table = (head, rows) => el("div", { className: "scroll" }, el("table", {},
+  el("thead", {}, el("tr", {}, ...head.map((h) => el("th", { scope: "col", textContent: h })))),
+  el("tbody", {}, ...rows.map(([cls, ...cells]) => el("tr", { className: cls }, ...cells.map((c) => el("td", { textContent: c })))))));
+$("results").append(
+  el("p", { textContent: `${overall.questions} held-out questions over ${corpus.length.toLocaleString("en")} passages, answered by ${config.model}.` }),
+  el("h2", { textContent: "Overall" }),
+  table(["Method", "Found all evidence", "Exact answer", "Word overlap (F1)", "Passages read"], Object.keys(NAMES).map((m) => [m === "multi" ? "us" : "", NAMES[m],
+    pct(overall[m].all_evidence), pct(overall[m].exact), pct(overall[m].f1), overall[m].passages.toFixed(1)])),
+  el("h2", { textContent: "Found all evidence, by number of hops" }),
+  table(["Method", ...Object.entries(by_hops).map(([h, b]) => `${h} hops (${b.questions})`)], Object.keys(NAMES).map((m) => [m === "multi" ? "us" : "", NAMES[m],
+    ...Object.values(by_hops).map((b) => pct(b[m].all_evidence))])),
+  el("p", { className: "soft", textContent: `With a perfect plan and correct answers at every hop, the same search finds all the evidence ${pct(overall.perfect_plan_all_evidence)} of the time. The gap between that and multi-hop comes from planning and reading mistakes.` }));
+</script>
+</body>
+</html>

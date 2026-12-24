@@ -1,0 +1,30 @@
+{
+ "note": "Small hand-made set for the NZ collection. English wording and Maori wording were both written by Claude and have not been checked by a fluent speaker of te reo Maori. 'where' is the language(s) of the articles that hold the answer.",
+ "items": [
+  {"en":"When was the Treaty of Waitangi signed?","mi":"Nōnahea te Tiriti o Waitangi i hainatia ai?","titles":["Tiriti o Waitangi","Treaty of Waitangi","Waitangi Day"],"answer":["1840"],"where":["en","mi"]},
+  {"en":"Which march did Whina Cooper lead in 1975?","mi":"He aha te hīkoi i ārahina e Whina Cooper i te tau 1975?","titles":["Whina Cooper"],"answer":["hīkoi"],"where":["mi"]},
+  {"en":"How old can the oldest kauri trees be?","mi":"E hia ngā tau o ngā rākau kauri tino koroua?","titles":["Kauri"],"answer":["2,000"],"where":["mi"]},
+  {"en":"Which stars are Matariki?","mi":"Ko ēhea whetū a Matariki?","titles":["Matariki"],"answer":["Pleiades"],"where":["mi"]},
+  {"en":"What did chiefs wear huia feathers for?","mi":"He aha te take i mau ai ngā rangatira i ngā rau o te huia?","titles":["Huia"],"answer":["rangatira"],"where":["mi"]},
+  {"en":"When did Māori Language Week begin?","mi":"Nōnahea i tīmata ai Te Wiki o te Reo Māori?","titles":["Te Wiki o te Reo Māori"],"answer":["1975","1973"],"where":["mi"]},
+  {"en":"What does the Māori Language Act 1987 do?","mi":"He aha ngā kaupapa o te Ture Reo Māori 1987?","titles":["Ture Reo Māori 1987","Te Taura Whiri i te Reo Māori"],"answer":["Ture Reo Māori"],"where":["mi"]},
+  {"en":"How deep can the little blue penguin dive?","mi":"Pēhea te hōhonu o te ruku a te kororā?","titles":["Kororā","Little penguin"],"answer":["whitu tekau mita","metres","meters"],"where":["mi","en"]},
+  {"en":"Who was the Māori Queen from 1966 to 2006?","mi":"Ko wai te Kuīni Māori mai i te tau 1966 ki te tau 2006?","titles":["Te Atairangikaahu"],"answer":["Te Atairangikaahu"],"where":["mi"]},
+  {"en":"Which mountain did Tongariro love?","mi":"Ko tēhea maunga i arohaina e Tongariro?","titles":["Tongariro"],"answer":["Pihanga"],"where":["mi"]},
+  {"en":"Which two woods did Māori rub together to make fire?","mi":"Ko ēhea rākau e rua hei hika i te ahi?","titles":["Māhoe"],"answer":["Kaikōmako"],"where":["mi"]},
+  {"en":"How high is Aoraki Mount Cook?","mi":"E hia mita te teitei o Aoraki?","titles":["Aoraki","Mount Cook"],"answer":["3724","3,7"],"where":["mi","en"]},
+  {"en":"Who was the first person to climb Mount Everest?","mi":"Ko wai te tangata tuatahi i piki i a Maunga Everest?","titles":["Edmund Hillary"],"answer":["Hillary"],"where":["en"]},
+  {"en":"What colour are the eyes and head of the yellow-eyed penguin?","mi":"He aha te tae o ngā karu o te hoiho?","titles":["Hoiho","Yellow-eyed penguin"],"answer":["kōwhai","yellow"],"where":["mi","en"]},
+  {"en":"How many eyes does a tuatara have?","mi":"E hia ngā karu o te tuatara?","titles":["Tuatara"],"answer":["third"],"where":["en"]},
+  {"en":"Which university is New Zealand's oldest?","mi":"Ko tēhea te whare wānanga tawhito rawa o Aotearoa?","titles":["University of Otago"],"answer":["Otago"],"where":["en"]},
+  {"en":"Who won the Nobel Prize in Chemistry in 1908?","mi":"Ko wai i whiwhi i te Paraihe Nobel mō te Matū i te tau 1908?","titles":["Ernest Rutherford"],"answer":["Rutherford"],"where":["en"]},
+  {"en":"When did New Zealand adopt its flag?","mi":"Nōnahea i whakamanahia ai te haki o Aotearoa?","titles":["Flag of New Zealand"],"answer":["1907"],"where":["en"]},
+  {"en":"What dessert was named after a Russian dancer?","mi":"He aha te purini i tapaina ki te ingoa o tētahi kaikanikani nō Rūhia?","titles":["Pavlova (food)"],"answer":["Pavlova"],"where":["en"]},
+  {"en":"Who helped New Zealand women get the right to vote?","mi":"Ko wai i āwhina i ngā wāhine o Aotearoa kia whai mana pōti?","titles":["Kate Wilson Sheppard"],"answer":["Sheppard"],"where":["en"]},
+  {"en":"How big was the 2010 Canterbury earthquake?","mi":"Pēhea te kaha o te rū whenua o Waitaha i te tau 2010?","titles":["2010 Canterbury earthquake"],"answer":["7.1"],"where":["en"]},
+  {"en":"What is the capital city of New Zealand?","mi":"He aha te tāone matua o Aotearoa?","titles":["Wellington","New Zealand","Te Whanga-nui-a-Tara","Auckland"],"answer":["Wellington","Whanga-nui-a-Tara"],"where":["en","mi"]},
+  {"en":"Who was the first woman in New Zealand to get a university degree?","mi":"Ko wai te wahine tuatahi o Aotearoa i whiwhi tohu whare wānanga?","titles":["Kate Edger"],"answer":["Edger"],"where":["en"]},
+  {"en":"What do kiwi eat?","mi":"He aha ngā kai a te kiwi?","titles":["Kiwi"],"answer":["worms"],"where":["en"]},
+  {"en":"Why is the kākāpō so rare?","mi":"He aha i tino iti ai ngā kākāpō?","titles":["Kākāpō","Kakapo"],"answer":["konihi","stoats"],"where":["mi","en"]}
+ ]
+}

@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fine-tuned reranker</title>
+<meta name="claude:search" content="A comparison page for a reranker fine-tuned on personal finance questions. A table shows keyword search, the off-the-shelf model and two fine-tuned versions; below it, pick a test question and compare the three rankings side by side with accepted answers in green.">
+<style>
+:root{--bg:#f6f7f5;--card:#fff;--ink:#1c2321;--dim:#5c6763;--line:#dce1dd;--ok:#12694a;--okbg:#e3f3ea;--accent:#1f5f8b}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#141817;--card:#1d2321;--ink:#e8edea;--dim:#9eaaa5;--line:#343d39;--ok:#7fd6ae;--okbg:#183a2c;--accent:#84bde6}}
+[data-theme=dark]{--bg:#141817;--card:#1d2321;--ink:#e8edea;--dim:#9eaaa5;--line:#343d39;--ok:#7fd6ae;--okbg:#183a2c;--accent:#84bde6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:1.7rem;margin:0 0 8px;line-height:1.2}
+h2{font-size:1.15rem;margin:36px 0 8px}
+p{max-width:70ch;margin:0 0 12px}
+.dim{color:var(--dim)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;min-width:520px}
+th,td{padding:7px 18px 7px 0;border-bottom:1px solid var(--line);text-align:right;font-variant-numeric:tabular-nums}
+th:first-child,td:first-child{text-align:left}
+th{font-weight:600;color:var(--dim);font-size:.88rem}
+tr.ft td{font-weight:650}
+.controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}
+select,button{font:inherit;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:8px 12px;max-width:100%}
+#pick{flex:1 1 320px;min-width:0}
+button{cursor:pointer}
+select:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:16px}
+.cols h3{font-size:1rem;margin:0}
+.cols .s{font-size:.88rem;color:var(--dim);margin-bottom:8px}
+.a{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:10px 12px;margin-bottom:10px;font-size:.92rem;overflow-wrap:anywhere}
+.a.ok{background:var(--okbg);border-color:var(--ok)}
+.m{font-size:.82rem;color:var(--dim);margin-bottom:4px}
+.a.ok .m b{color:var(--ok)}
+@media (max-width:800px){.cols{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main>
+<h1>Does fine-tuning a reranker on finance questions help?</h1>
+<p id="lead"></p>
+<div class="scroll"><table id="scores"></table></div>
+<p class="dim" id="note" style="margin-top:12px"></p>
+<h2>Compare the rankings</h2>
+<p class="dim" id="sample"></p>
+<div class="controls">
+<select id="filter" aria-label="Filter questions"></select>
+<select id="pick" aria-label="Question"></select>
+<button id="next">Next question</button>
+</div>
+<div class="cols" id="cols"></div>
+<p class="dim" style="margin-top:28px">Questions and answers come from <a href="https://huggingface.co/datasets/BeIR/fiqa" style="color:var(--accent)">FiQA (BEIR)</a>, CC BY-SA 4.0, shortened for display. They are public forum posts, not financial advice.</p>
+</main>
+<script src="demo-data.js"></script>
+<script>
+const D=window.DEMO,R=D.results,N=D.names,$=i=>document.getElementById(i),f=x=>x.toFixed(3);
+const el=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const V="v2",O="off-the-shelf",d=R.minus_off_the_shelf[V]["ndcg@10"],b=R.per_question_ndcg[V];
+$("lead").textContent=`On ${R.questions} test questions, the better fine-tuned model (v2) has an nDCG@10 of ${f(R.systems[V]["ndcg@10"])}, against ${f(R.systems[O]["ndcg@10"])} for the same model off the shelf. The difference is ${d.diff>=0?"+":""}${f(d.diff)} (95% interval ${f(d.low)} to ${f(d.high)}).`;
+const M=["ndcg@10","mrr@10","hit@1","hit@5"],T=["nDCG@10","MRR@10","Hit@1","Hit@5"];
+const row=(cells,tag,c)=>{const r=el("tr",c);cells.forEach(x=>r.append(el(tag,"",x)));$("scores").append(r)};
+row(["System",...T],"th");
+for(const n in N)row([N[n],...M.map(m=>f(R.systems[n][m]))],"td",n==V?"ft":"");
+row(["Best possible with these candidates",...M.map(m=>f(R.ceiling[m]))],"td");
+$("note").textContent=`BM25 keyword search picks ${R.depth} candidates per question and each reranker reorders them. No reranker can recover an answer BM25 missed, so the last row is the ceiling. Per question, v2 ranked better on ${b.better}, the same on ${b.same} and worse on ${b.worse}.`;
+$("sample").textContent=`${D.items.length} test questions picked at random. Green answers are the ones FiQA marks as accepted; an unmarked answer can still be a good one that nobody labelled.`;
+const gap=i=>i.ndcg[V]-i.ndcg[O];
+const F={"All questions":()=>true,"v2 better than off-the-shelf":i=>gap(i)>0,"No change":i=>gap(i)==0,"v2 worse than off-the-shelf":i=>gap(i)<0};
+for(const k in F){const o=el("option","",`${k} (${D.items.filter(F[k]).length})`);o.value=k;$("filter").append(o)}
+function fill(){$("pick").replaceChildren();D.items.forEach((it,i)=>{if(F[$("filter").value](it)){const o=el("option","",it.q);o.value=i;$("pick").append(o)}});show()}
+function show(){const c=$("cols");c.replaceChildren();const it=D.items[$("pick").value];if(!it){c.append(el("p","dim","No questions in this group."));return}
+for(const n in it.lists){const s=el("section");s.append(el("h3","",N[n]),el("div","s","nDCG@10 for this question: "+f(it.ndcg[n])));
+it.lists[n].forEach((a,i)=>{const k=el("div","a"+(a.ok?" ok":"")),m=el("div","m",`${i+1}. BM25 rank ${a.bm25}`);if(a.ok){m.append(" · ",el("b","","accepted answer"))}k.append(m,el("div","",D.texts[a.id]));s.append(k)});c.append(s)}}
+$("filter").onchange=fill;$("pick").onchange=show;
+$("next").onclick=()=>{const p=$("pick");if(p.options.length){p.selectedIndex=(p.selectedIndex+1)%p.options.length;show()}};
+fill();
+</script></body></html>

@@ -1,0 +1,7 @@
+numpy
+bm25s
+PyStemmer
+model2vec
+requests
+anthropic
+pytest

@@ -1,0 +1,93 @@
+{
+  "dev": {
+    "bm25": {
+      "hit@1": 0.5,
+      "hit@5": 0.7380952380952381,
+      "mrr@10": 0.6006235827664399
+    },
+    "dense": {
+      "hit@1": 0.6428571428571429,
+      "hit@5": 0.9523809523809523,
+      "mrr@10": 0.7575396825396825
+    },
+    "hybrid": {
+      "hit@1": 0.6666666666666666,
+      "hit@5": 0.9285714285714286,
+      "mrr@10": 0.7728174603174603
+    },
+    "hybrid, named only": {
+      "hit@1": 1.0,
+      "hit@5": 1.0,
+      "mrr@10": 1.0
+    },
+    "hybrid, described only": {
+      "hit@1": 0.5,
+      "hit@5": 0.8928571428571429,
+      "mrr@10": 0.6592261904761905
+    },
+    "hybrid misses": [
+      "How does the command line find my application if I don't tell it which file?",
+      "Which code prints the list of URLs an app responds to?",
+      "How does it search for a template across the app and its blueprints?"
+    ],
+    "right code among the sources given to Claude": "39/42",
+    "real questions answered": "42/42",
+    "off-topic questions refused": "17/18",
+    "chunking, dense search only": {
+      "fixed windows": {
+        "found start of the right code": "35/42",
+        "found all of it in one piece": "18/42"
+      },
+      "one chunk per function": {
+        "found start of the right code": "40/42",
+        "found all of it in one piece": "40/42"
+      }
+    }
+  },
+  "test": {
+    "bm25": {
+      "hit@1": 0.38461538461538464,
+      "hit@5": 0.6153846153846154,
+      "mrr@10": 0.5032051282051282
+    },
+    "dense": {
+      "hit@1": 0.6538461538461539,
+      "hit@5": 0.8461538461538461,
+      "mrr@10": 0.7275641025641026
+    },
+    "hybrid": {
+      "hit@1": 0.6538461538461539,
+      "hit@5": 0.8461538461538461,
+      "mrr@10": 0.7256410256410256
+    },
+    "hybrid, named only": {
+      "hit@1": 1.0,
+      "hit@5": 1.0,
+      "mrr@10": 1.0
+    },
+    "hybrid, described only": {
+      "hit@1": 0.55,
+      "hit@5": 0.8,
+      "mrr@10": 0.6433333333333333
+    },
+    "hybrid misses": [
+      "How do I stop a view early with a 404?",
+      "Store data that lasts only for one request",
+      "How are Python tuples kept as tuples when saved in the session cookie?",
+      "Send the visitor to a different page"
+    ],
+    "right code among the sources given to Claude": "22/26",
+    "real questions answered": "24/26",
+    "off-topic questions refused": "11/12",
+    "chunking, dense search only": {
+      "fixed windows": {
+        "found start of the right code": "21/26",
+        "found all of it in one piece": "9/26"
+      },
+      "one chunk per function": {
+        "found start of the right code": "22/26",
+        "found all of it in one piece": "22/26"
+      }
+    }
+  }
+}

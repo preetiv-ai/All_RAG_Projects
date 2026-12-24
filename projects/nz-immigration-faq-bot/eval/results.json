@@ -1,0 +1,207 @@
+{
+ "questions": 27,
+ "methods": {
+  "BM25": {
+   "hit@1": 0.333,
+   "hit@6": 0.704,
+   "mrr": 0.469
+  },
+  "ChromaDB": {
+   "hit@1": 0.556,
+   "hit@6": 0.741,
+   "mrr": 0.647
+  },
+  "Hybrid": {
+   "hit@1": 0.481,
+   "hit@6": 0.889,
+   "mrr": 0.642
+  },
+  "Hybrid + reranker": {
+   "hit@1": 0.778,
+   "hit@6": 0.889,
+   "mrr": 0.844
+  }
+ },
+ "detail": [
+  {
+   "q": "Which countries don't need a visa to visit New Zealand?",
+   "answerable": true,
+   "top": "Schedule 2: People to whom waiver to travel to New Zealand applies (continued)",
+   "score": 6.4
+  },
+  {
+   "q": "How long does an NZeTA last?",
+   "answerable": true,
+   "top": "Regulation 23M: Period of validity of ETA",
+   "score": 4.4
+  },
+  {
+   "q": "Can I use the same electronic travel authority for several trips?",
+   "answerable": true,
+   "top": "Regulation 23F: Same ETA valid for more than 1 trip",
+   "score": -5.03
+  },
+  {
+   "q": "What information do I give when I request an ETA?",
+   "answerable": true,
+   "top": "Regulation 23I: Requirements for ETA request",
+   "score": 6.01
+  },
+  {
+   "q": "When does an ETA stop being valid?",
+   "answerable": true,
+   "top": "Regulation 23N: When ETA ceases to be valid",
+   "score": 7.34
+  },
+  {
+   "q": "Do Australian citizens need a visa?",
+   "answerable": true,
+   "top": "Regulation 8: Applications at immigration control area or port by Australian citizens and permanent residents for resident visa",
+   "score": 5.65
+  },
+  {
+   "q": "What do I need to include with a residence application?",
+   "answerable": true,
+   "top": "Regulation 5: Application requirements",
+   "score": -0.4
+  },
+  {
+   "q": "What documents go with a visitor or work visa application?",
+   "answerable": true,
+   "top": "Regulation 21: Applications made without using approved form (continued)",
+   "score": -0.32
+  },
+  {
+   "q": "Can my partner and children be on the same visa application?",
+   "answerable": true,
+   "top": "Regulation 21: Applications made without using approved form (continued)",
+   "score": 4.09
+  },
+  {
+   "q": "How do I ask for my declined visa to be looked at again?",
+   "answerable": true,
+   "top": "Section 185: Right of reconsideration if onshore application for further temporary visa declined (continued)",
+   "score": -0.17
+  },
+  {
+   "q": "How do I send an expression of interest for residence?",
+   "answerable": true,
+   "top": "Regulation 9: Notification of expression of interest in applying for residence class visa",
+   "score": 5.23
+  },
+  {
+   "q": "What does it mean to be in the country unlawfully?",
+   "answerable": true,
+   "top": "Section 9: Meaning of unlawfully in New Zealand (in relation to person who is not New Zealand citizen) (continued)",
+   "score": 4.54
+  },
+  {
+   "q": "What must I do if I am here unlawfully?",
+   "answerable": true,
+   "top": "Section 9: Meaning of unlawfully in New Zealand (in relation to person who is not New Zealand citizen)",
+   "score": 0.75
+  },
+  {
+   "q": "Can the Minister give a visa to someone who has overstayed?",
+   "answerable": true,
+   "top": "Section 61: Grant of visa in special case",
+   "score": 7.78
+  },
+  {
+   "q": "Is there a right to apply for a visa if I am unlawfully in New Zealand?",
+   "answerable": true,
+   "top": "Section 20: No right for person unlawfully in New Zealand to apply for visa",
+   "score": 10.59
+  },
+  {
+   "q": "Who is not allowed to get a visa because of criminal convictions?",
+   "answerable": true,
+   "top": "Section 15: Certain convicted or deported persons not eligible for visa or entry permission to enter or be in New Zealand",
+   "score": 0.57
+  },
+  {
+   "q": "Can the conditions on my temporary visa be changed?",
+   "answerable": true,
+   "top": "Section 53: Conditions on temporary entry class visas subject to restricted temporary entry instructions (continued)",
+   "score": 5.05
+  },
+  {
+   "q": "What is an interim visa?",
+   "answerable": true,
+   "top": "Section 80: Interim visa",
+   "score": 6.2
+  },
+  {
+   "q": "What is the difference between a resident visa and a permanent resident visa?",
+   "answerable": true,
+   "top": "Regulation 6: Application requirements for holder or former holder of resident visa",
+   "score": 4.32
+  },
+  {
+   "q": "Can a resident visa holder be deported for a crime?",
+   "answerable": true,
+   "top": "Section 161: Deportation liability of residence class visa holder convicted or guilty of criminal offence (continued)",
+   "score": 6.47
+  },
+  {
+   "q": "How long after being told I am liable for deportation can I appeal?",
+   "answerable": true,
+   "top": "Section 159: Deportation liability of resident if visa conditions breached",
+   "score": 5.66
+  },
+  {
+   "q": "For how long is a deported person banned from returning?",
+   "answerable": true,
+   "top": "Section 167: Period of deportation liability",
+   "score": 3.12
+  },
+  {
+   "q": "What are my employer's penalties for hiring someone who has no right to work?",
+   "answerable": true,
+   "top": "Section 350: Offences by employers (continued)",
+   "score": 1.41
+  },
+  {
+   "q": "Who can sponsor a visa applicant?",
+   "answerable": true,
+   "top": "Section 48: Grant of visa may be conditional on sponsorship",
+   "score": 6.02
+  },
+  {
+   "q": "Can airport officers search my phone?",
+   "answerable": true,
+   "top": "Section 285A: Search of persons",
+   "score": -6.39
+  },
+  {
+   "q": "Who counts as a refugee?",
+   "answerable": true,
+   "top": "Section 129: Recognition as refugee",
+   "score": 3.82
+  },
+  {
+   "q": "Can I be fined for giving false information on a visa form?",
+   "answerable": true,
+   "top": "Section 342: Provision of false or misleading information",
+   "score": 2.02
+  },
+  {
+   "q": "What is the best pizza in Auckland?",
+   "answerable": false,
+   "top": "Regulation 33: Application for endorsement of New Zealand citizenship in foreign passport",
+   "score": -11.12
+  },
+  {
+   "q": "How do I renew my driver licence?",
+   "answerable": false,
+   "top": "Section 4: Interpretation (continued)",
+   "score": -10.09
+  },
+  {
+   "q": "What is the capital of France?",
+   "answerable": false,
+   "top": "Schedule 2: People to whom waiver to travel to New Zealand applies (continued)",
+   "score": -10.92
+  }
+ ]
+}

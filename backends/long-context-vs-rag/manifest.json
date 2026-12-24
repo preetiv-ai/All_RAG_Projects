@@ -1,0 +1,48 @@
+{
+ "order": 11,
+ "project": "long-context-vs-rag",
+ "number": 29,
+ "title": "Long context vs RAG",
+ "category": "Improve and test RAG",
+ "summary": "Compare reading a whole Act with reading only the five best passages.",
+ "teaches": "When retrieval is worth it",
+ "how": [
+  "Ask the same 30 questions both ways.",
+  "Mark every answer with fixed rules.",
+  "Compare accuracy, speed and amount read."
+ ],
+ "result": "A tie on accuracy: 25 and 23 of 30 with one Act. RAG read 19 times less.",
+ "button": "Compare",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": ""
+  }
+ ],
+ "examples": [
+  {
+   "label": "How many days' sick leave is an employee entitled to for each 12-month period?",
+   "inputs": {
+    "question": "How many days' sick leave is an employee entitled to for each 12-month period?"
+   }
+  },
+  {
+   "label": "Boxing Day falls on a Sunday and Mia never works Sundays. On which day is her Boxing Day public holiday treated as falling?",
+   "inputs": {
+    "question": "Boxing Day falls on a Sunday and Mia never works Sundays. On which day is her Boxing Day public holiday treated as falling?"
+   }
+  },
+  {
+   "label": "What is the current adult minimum wage per hour?",
+   "inputs": {
+    "question": "What is the current adult minimum wage per hour?"
+   }
+  }
+ ]
+}

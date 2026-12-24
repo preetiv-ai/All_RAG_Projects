@@ -1,0 +1,7 @@
+networkx>=3.4
+numpy>=2.0
+onnxruntime>=1.20
+tokenizers>=1.0
+pytest>=8
+# Only for --claude
+anthropic>=2.0

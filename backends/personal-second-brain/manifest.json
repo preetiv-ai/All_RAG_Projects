@@ -1,0 +1,53 @@
+{
+ "order": 3,
+ "project": "personal-second-brain",
+ "number": 45,
+ "title": "Personal second brain",
+ "category": "Ask questions",
+ "summary": "Ask your own notes or a PDF a question and get the sentence that answers it.",
+ "teaches": "Search by meaning over private files",
+ "how": [
+  "Cut notes at their headings and PDFs at their pages.",
+  "Turn each passage into numbers that capture its meaning.",
+  "Quote the sentence closest to the question."
+ ],
+ "result": "Right passage first for 22 of 24 test questions, and in the top 3 for all 24.",
+ "button": "Ask",
+ "writers": [
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "What does the team plan cost per seat?"
+  },
+  {
+   "name": "file",
+   "label": "Your own file (optional)",
+   "type": "file",
+   "accept": ".pdf,.md,.txt"
+  }
+ ],
+ "examples": [
+  {
+   "label": "What does the team plan cost per seat?",
+   "inputs": {
+    "question": "What does the team plan cost per seat?"
+   }
+  },
+  {
+   "label": "What tyre pressure does the Leaf need?",
+   "inputs": {
+    "question": "What tyre pressure does the Leaf need?"
+   }
+  },
+  {
+   "label": "Why was my bread heavy and tight inside?",
+   "inputs": {
+    "question": "Why was my bread heavy and tight inside?"
+   }
+  }
+ ]
+}

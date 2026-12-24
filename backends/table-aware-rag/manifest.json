@@ -1,0 +1,48 @@
+{
+ "order": 2,
+ "project": "table-aware-rag",
+ "number": 32,
+ "title": "Table-aware RAG",
+ "category": "Ask questions",
+ "summary": "Ask about numbers in PDF tables and see the exact cell the answer came from.",
+ "teaches": "Reading tables without losing their headers",
+ "how": [
+  "Find each table and work out which headers sit over each number.",
+  "Store every row together with its own headers.",
+  "Pick the best row and column, then read the cell."
+ ],
+ "result": "The built-in library is 67 US and EU government PDFs.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "What was the age-adjusted disability rate for males in 2005?"
+  },
+  {
+   "name": "pdf",
+   "label": "Your own PDF (optional)",
+   "type": "file",
+   "accept": ".pdf"
+  }
+ ],
+ "examples": [
+  {
+   "label": "What was the age-adjusted disability rate for males in 2005?",
+   "inputs": {
+    "question": "What was the age-adjusted disability rate for males in 2005?"
+   }
+  },
+  {
+   "label": "How many people aged 65 and older had a disability in 2010, in thousands?",
+   "inputs": {
+    "question": "How many people aged 65 and older had a disability in 2010, in thousands?"
+   }
+  }
+ ]
+}

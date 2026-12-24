@@ -1,0 +1,39 @@
+{
+ "order": 12,
+ "project": "fine-tuned-reranker",
+ "number": 35,
+ "title": "Fine-tuned reranker",
+ "category": "Improve and test RAG",
+ "summary": "See how a model trained on finance questions reorders search results.",
+ "teaches": "Fine-tuning a small model",
+ "how": [
+  "Keyword search picks 50 of 57,000 answers.",
+  "An off-the-shelf model and a fine-tuned one each reorder them.",
+  "Compare the three top fives."
+ ],
+ "result": "Ranking score (nDCG@10) rose from 0.344 off the shelf to 0.369 after training, on 648 test questions.",
+ "button": "Rank answers",
+ "writers": [],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": ""
+  }
+ ],
+ "examples": [
+  {
+   "label": "Should I pay off my mortgage early or invest?",
+   "inputs": {
+    "question": "Should I pay off my mortgage early or invest?"
+   }
+  },
+  {
+   "label": "Why can low volume move a stock price drastically?",
+   "inputs": {
+    "question": "Why can low volume move a stock price drastically?"
+   }
+  }
+ ]
+}

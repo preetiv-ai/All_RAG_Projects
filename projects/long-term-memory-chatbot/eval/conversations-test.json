@@ -1,0 +1,761 @@
+[
+ {
+  "name": "Hemi",
+  "sessions": [
+   {
+    "day": "2026-01-15",
+    "messages": [
+     "Hey, I'm Hemi. I teach maths at Rotorua Intermediate.",
+     "My daughter Kaia is nine and she loves netball.",
+     "I'm allergic to bee stings."
+    ]
+   },
+   {
+    "day": "2026-02-10",
+    "messages": [
+     "I'm saving for a kayak, my budget is $900.",
+     "My mechanic is Steve from Lake Motors.",
+     "My physio appointment is on 24 February."
+    ]
+   },
+   {
+    "day": "2026-03-08",
+    "messages": [
+     "I bought the kayak yesterday, a red Barracuda.",
+     "My physio appointment has been pushed back to 10 March.",
+     "I've swum 12 km this month."
+    ]
+   },
+   {
+    "day": "2026-04-19",
+    "messages": [
+     "We've moved to Tauranga for my wife's work.",
+     "I started at Otumoetai College last Monday.",
+     "Kaia broke her wrist two days ago, so no netball for a while."
+    ]
+   },
+   {
+    "day": "2026-05-27",
+    "messages": [
+     "My mechanic is Lani now, Steve is too far away.",
+     "I've swum 30 km this month.",
+     "I sold my kayak, no storage at the new house."
+    ]
+   }
+  ],
+  "ask": [
+   "2026-05-28",
+   "2026-08-30"
+  ],
+  "questions": [
+   {
+    "ability": "recall",
+    "ask": [
+     "What does my daughter like doing?",
+     "What sport does Kaia love?",
+     "What is my daughter's favourite sport?"
+    ],
+    "want": [
+     "netball"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "What am I allergic to?",
+     "What insect is dangerous for me?",
+     "Do I have an allergy?"
+    ],
+    "want": [
+     "bee sting"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "What subject do I teach?",
+     "What do I teach?",
+     "Which subject am I a teacher of?"
+    ],
+    "want": [
+     "maths"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "What colour was my kayak?",
+     "Which kayak did I buy?",
+     "What brand of kayak did I get?"
+    ],
+    "want": [
+     "red Barracuda"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Where do I live?",
+     "Which city do I live in now?",
+     "Where am I based?"
+    ],
+    "want": [
+     "Tauranga"
+    ],
+    "avoid": [
+     "Rotorua"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Where do I work?",
+     "Which school do I work at?",
+     "What school am I teaching at?"
+    ],
+    "want": [
+     "Otumoetai"
+    ],
+    "avoid": [
+     "Rotorua Intermediate"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Who's my mechanic?",
+     "Who fixes my car?",
+     "What's my mechanic's name?"
+    ],
+    "want": [
+     "Lani"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "When was my physio appointment?",
+     "What date was my physio booked for?",
+     "What day was the physio?"
+    ],
+    "want": [
+     "10 March"
+    ],
+    "avoid": [
+     "24 February"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "How far have I swum this month?",
+     "How many km have I swum?",
+     "What's my swimming distance this month?"
+    ],
+    "want": [
+     "30 km"
+    ],
+    "avoid": [
+     "12 km"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Do I still have a kayak?",
+     "What did I sell?",
+     "What happened to my kayak?"
+    ],
+    "want": [
+     "sold your kayak"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When did Kaia break her wrist?",
+     "What day did my daughter break her wrist?",
+     "How long ago did Kaia break her wrist?"
+    ],
+    "want": [
+     "17 April 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When did I start at Otumoetai College?",
+     "What date did I begin my new job?",
+     "How long ago did I start at the college?"
+    ],
+    "want": [
+     "13 April 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "combine",
+    "ask": [
+     "What do you know about Kaia?",
+     "Tell me about my daughter Kaia.",
+     "What have I said about Kaia?"
+    ],
+    "want": [
+     "nine",
+     "wrist"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my son's name?",
+     "What is my son called?",
+     "How old is my son?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my favourite beer?",
+     "Which beer do I like?",
+     "What do I like to drink?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "When is my optometrist appointment?",
+     "What day do I see the optometrist?",
+     "What date is my eye test?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What motorbike do I have?",
+     "Which motorbike do I ride?",
+     "Do I own a motorbike?"
+    ],
+    "want": null,
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "name": "Sofia",
+  "sessions": [
+   {
+    "day": "2026-03-05",
+    "messages": [
+     "My name's Sofia and I'm a freelance illustrator.",
+     "I live in Nelson with two rabbits, Dot and Clove.",
+     "I hate phone calls, email is better."
+    ]
+   },
+   {
+    "day": "2026-03-29",
+    "messages": [
+     "I'm working on a picture book about a lonely octopus.",
+     "The book deadline is 15 June.",
+     "I'm reading The Bone People."
+    ]
+   },
+   {
+    "day": "2026-04-25",
+    "messages": [
+     "My publisher moved things, the book deadline is now 6 July.",
+     "Dot has to eat special pellets for her teeth.",
+     "I met my editor Grace in person last Thursday."
+    ]
+   },
+   {
+    "day": "2026-06-02",
+    "messages": [
+     "I'm living in Motueka now, cheaper and quieter.",
+     "I'm reading Kāwai at the moment.",
+     "My favourite pen used to be a Micron but now it's a Pilot."
+    ]
+   },
+   {
+    "day": "2026-07-20",
+    "messages": [
+     "I finished the octopus book three weeks ago, what a relief!",
+     "I stopped freelancing. I work as an art director at Lantern Studio.",
+     "My exhibition opens on 12 September."
+    ]
+   }
+  ],
+  "ask": [
+   "2026-07-21",
+   "2026-10-10"
+  ],
+  "questions": [
+   {
+    "ability": "recall",
+    "ask": [
+     "What are my rabbits called?",
+     "What are the names of my pets?",
+     "Do I have any pets?"
+    ],
+    "want": [
+     "Dot",
+     "Clove"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "What is my picture book about?",
+     "What animal is in my book?",
+     "What was the book I illustrated about?"
+    ],
+    "want": [
+     "octopus"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "Who is my editor?",
+     "What's my editor's name?",
+     "Which editor did I meet?"
+    ],
+    "want": [
+     "Grace"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "How do I like to be contacted?",
+     "Should you call me or email me?",
+     "What do I hate about phones?"
+    ],
+    "want": [
+     "email"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Where do I live?",
+     "What town do I live in?",
+     "Where am I living now?"
+    ],
+    "want": [
+     "Motueka"
+    ],
+    "avoid": [
+     "Nelson"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "When was the book deadline?",
+     "What was the deadline for my book?",
+     "What date was my picture book due?"
+    ],
+    "want": [
+     "6 July"
+    ],
+    "avoid": [
+     "15 June"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "What am I reading?",
+     "Which book am I reading right now?",
+     "What novel have I got on the go?"
+    ],
+    "want": [
+     "Kāwai"
+    ],
+    "avoid": [
+     "Bone People"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "What's my job?",
+     "What do I do for a living?",
+     "What do I work as?"
+    ],
+    "want": [
+     "art director"
+    ],
+    "avoid": [
+     "you're a freelance"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Where did I live before Motueka?",
+     "Where did I live previously?",
+     "What town did I use to live in?"
+    ],
+    "want": [
+     "Nelson"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When did I finish the octopus book?",
+     "What day did I finish my book?",
+     "How long ago did I finish the octopus book?"
+    ],
+    "want": [
+     "29 June 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When did I meet Grace?",
+     "What day did I meet my editor?",
+     "How long ago did I meet Grace?"
+    ],
+    "want": [
+     "23 April 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When does my exhibition open?",
+     "What date is my exhibition?",
+     "How long until my exhibition?"
+    ],
+    "want": [
+     "12 September 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "combine",
+    "ask": [
+     "What do you know about Dot?",
+     "Tell me about Dot.",
+     "What have I told you about Dot?"
+    ],
+    "want": [
+     "rabbits",
+     "pellets"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my dentist's name?",
+     "Who is my dentist?",
+     "Which dentist do I go to?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What car do I have?",
+     "What do I drive?",
+     "Which car is mine?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my favourite restaurant?",
+     "Which restaurant do I like best?",
+     "Where do I like to eat out?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "When is my trip to Japan?",
+     "What date do I leave for Japan?",
+     "When am I going to Japan?"
+    ],
+    "want": null,
+    "avoid": []
+   }
+  ]
+ },
+ {
+  "name": "Wei",
+  "sessions": [
+   {
+    "day": "2026-02-01",
+    "messages": [
+     "I'm Wei, I drive buses for Metlink.",
+     "My mum lives in Lower Hutt, her birthday is 8 August.",
+     "I play table tennis every Wednesday."
+    ]
+   },
+   {
+    "day": "2026-02-22",
+    "messages": [
+     "I'm renting a unit in Karori.",
+     "My rent is $480 a week.",
+     "My knee has been sore since the tournament yesterday."
+    ]
+   },
+   {
+    "day": "2026-04-10",
+    "messages": [
+     "My rent is going up, it's $510 a week from May.",
+     "I play table tennis on Fridays now instead of Wednesdays.",
+     "I passed my forklift test on Tuesday."
+    ]
+   },
+   {
+    "day": "2026-05-16",
+    "messages": [
+     "I've changed my phone plan to Skinny.",
+     "I'm vegetarian these days.",
+     "I have a job interview at KiwiRail next Thursday."
+    ]
+   },
+   {
+    "day": "2026-06-21",
+    "messages": [
+     "I got the job! I work for KiwiRail now.",
+     "I bought a flat in Johnsonville and I moved to Johnsonville last weekend.",
+     "My knee is finally better."
+    ]
+   }
+  ],
+  "ask": [
+   "2026-06-22",
+   "2026-09-30"
+  ],
+  "questions": [
+   {
+    "ability": "recall",
+    "ask": [
+     "When is my mum's birthday?",
+     "What date is Mum's birthday?",
+     "What day was my mother born?"
+    ],
+    "want": [
+     "8 August"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "Where does my mum live?",
+     "What city is my mum in?",
+     "Where is Mum's house?"
+    ],
+    "want": [
+     "Lower Hutt"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "What sport do I play?",
+     "What do I play every week?",
+     "Which game do I play regularly?"
+    ],
+    "want": [
+     "table tennis"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "recall",
+    "ask": [
+     "Am I vegetarian?",
+     "Do I eat meat?",
+     "What's my diet?"
+    ],
+    "want": [
+     "vegetarian"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Where do I live?",
+     "Which suburb am I in?",
+     "Where's home for me?"
+    ],
+    "want": [
+     "Johnsonville"
+    ],
+    "avoid": [
+     "Karori"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "Who do I work for?",
+     "Where do I work?",
+     "Who's my employer?"
+    ],
+    "want": [
+     "KiwiRail now"
+    ],
+    "avoid": [
+     "Metlink"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "What day do I play table tennis?",
+     "When is table tennis?",
+     "Which day is table tennis on?"
+    ],
+    "want": [
+     "Fridays"
+    ],
+    "avoid": [
+     "every Wednesday"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "How is my knee?",
+     "Is my knee still sore?",
+     "What's happening with my knee?"
+    ],
+    "want": [
+     "better"
+    ],
+    "avoid": [
+     "has been sore"
+    ]
+   },
+   {
+    "ability": "update",
+    "ask": [
+     "What was my rent?",
+     "How much was I paying in rent?",
+     "What's my rent each week?"
+    ],
+    "want": [
+     "510"
+    ],
+    "avoid": [
+     "480"
+    ]
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When did I pass my forklift test?",
+     "What day was my forklift test?",
+     "How long ago did I pass the forklift test?"
+    ],
+    "want": [
+     "7 April 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "time",
+    "ask": [
+     "When was my KiwiRail interview?",
+     "What date was the job interview?",
+     "How long ago was my interview at KiwiRail?"
+    ],
+    "want": [
+     "21 May 2026"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "combine",
+    "ask": [
+     "What have I told you about my mum?",
+     "Tell me about my mum.",
+     "What do you know about my mum?"
+    ],
+    "want": [
+     "Lower Hutt",
+     "8 August"
+    ],
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my dad's name?",
+     "What is my father called?",
+     "When is my dad's birthday?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my cat's name?",
+     "What is my cat called?",
+     "Do I have a cat?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What's my favourite colour?",
+     "Which colour do I like best?",
+     "What colour is my favourite?"
+    ],
+    "want": null,
+    "avoid": []
+   },
+   {
+    "ability": "unknown",
+    "ask": [
+     "What instrument do I play?",
+     "Which musical instrument do I play?",
+     "Do I play the guitar?"
+    ],
+    "want": null,
+    "avoid": []
+   }
+  ]
+ }
+]

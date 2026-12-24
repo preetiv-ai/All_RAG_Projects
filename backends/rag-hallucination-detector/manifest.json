@@ -1,0 +1,61 @@
+{
+ "order": 13,
+ "project": "rag-hallucination-detector",
+ "number": 34,
+ "title": "Hallucination detector",
+ "category": "Improve and test RAG",
+ "summary": "Paste an answer and its sources to see which sentences the sources do not support.",
+ "teaches": "Checking answers after they are written",
+ "how": [
+  "Split the answer into sentences.",
+  "Find the closest source text for each one.",
+  "Compare the wording and the meaning."
+ ],
+ "result": "Caught 81% of bad answers in a public test of 900, but only 39% of its flags were right.",
+ "button": "Check answer",
+ "writers": [],
+ "fields": [
+  {
+   "name": "passages",
+   "label": "Source passages, with a blank line between them",
+   "type": "textarea",
+   "rows": 8
+  },
+  {
+   "name": "answer",
+   "label": "Answer to check",
+   "type": "textarea",
+   "rows": 5
+  }
+ ],
+ "examples": [
+  {
+   "label": "Added a detail",
+   "inputs": {
+    "passages": "The Tui Valley community hall can be booked online or at the library front desk. Bookings open 90 days in advance. A refundable bond of $150 is required for every booking.\n\nThe hall seats 120 people and has a full kitchen. Groups that finish after 10 pm must arrange their own security.\n\nBookings cancelled at least 14 days before the event receive a full refund. Later cancellations lose the bond.",
+    "answer": "You can book the community hall online or at the library front desk, up to 90 days in advance. Every booking needs a refundable bond of $150. The hall has a full kitchen and seats 120 people. Free parking for 60 cars is available behind the building."
+   }
+  },
+  {
+   "label": "Reversed facts: one caught, one missed",
+   "inputs": {
+    "passages": "Bookings cancelled at least 14 days before the event receive a full refund. Later cancellations lose the bond.\n\nThe hall is closed on public holidays. It is open every other day from 8 am.",
+    "answer": "If you cancel at least 14 days before the event, you receive a full refund. Later cancellations keep the bond. The hall is open on public holidays."
+   }
+  },
+  {
+   "label": "Fully supported",
+   "inputs": {
+    "passages": "Tui Valley's e-bike library lends electric bikes to residents for up to four weeks. Loans are free, but borrowers must be 16 or older and wear a helmet.\n\nEach bike comes with a charger, a lock and two pannier bags. Batteries last about 60 km on a full charge.",
+    "answer": "Residents can borrow an electric bike for up to four weeks. Loans are free, but you must be 16 or older. Each bike comes with a charger, a lock and two pannier bags."
+   }
+  },
+  {
+   "label": "Wrong price",
+   "inputs": {
+    "passages": "The weekly compost collection costs $85 a year for a 25 litre bin. Households can add a second bin for $40 a year.\n\nCompost bins are collected on the same day as recycling. Meat, dairy and garden waste are accepted, but nappies are not.",
+    "answer": "The weekly compost collection costs $95 a year for a 25 litre bin. You can add a second bin for $40 a year. Bins are collected on the same day as recycling."
+   }
+  }
+ ]
+}

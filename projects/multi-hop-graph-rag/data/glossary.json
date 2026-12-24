@@ -1,0 +1,870 @@
+{
+"terms": [
+{
+"id": "addons",
+"title": "Add-ons",
+"aka": []
+},
+{
+"id": "admission-controller",
+"title": "Admission Controller",
+"aka": []
+},
+{
+"id": "affinity",
+"title": "Affinity",
+"aka": []
+},
+{
+"id": "aggregation-layer",
+"title": "Aggregation Layer",
+"aka": []
+},
+{
+"id": "annotation",
+"title": "Annotation",
+"aka": []
+},
+{
+"id": "api-eviction",
+"title": "API-initiated eviction",
+"aka": []
+},
+{
+"id": "api-group",
+"title": "API Group",
+"aka": []
+},
+{
+"id": "api-resource",
+"title": "API resource",
+"aka": [
+"Resource"
+]
+},
+{
+"id": "app-container",
+"title": "App Container",
+"aka": []
+},
+{
+"id": "application-architect",
+"title": "Application Architect",
+"aka": []
+},
+{
+"id": "application-developer",
+"title": "Application Developer",
+"aka": []
+},
+{
+"id": "applications",
+"title": "Applications",
+"aka": []
+},
+{
+"id": "approver",
+"title": "Approver",
+"aka": []
+},
+{
+"id": "cadvisor",
+"title": "cAdvisor",
+"aka": []
+},
+{
+"id": "cdi",
+"title": "Container Device Interface (CDI)",
+"aka": []
+},
+{
+"id": "cel",
+"title": "Common Expression Language",
+"aka": [
+"CEL"
+]
+},
+{
+"id": "certificate",
+"title": "Certificate",
+"aka": []
+},
+{
+"id": "cgroup",
+"title": "cgroup (control group)",
+"aka": []
+},
+{
+"id": "cidr",
+"title": "CIDR",
+"aka": []
+},
+{
+"id": "cla",
+"title": "CLA (Contributor License Agreement)",
+"aka": []
+},
+{
+"id": "cloud-controller-manager",
+"title": "Cloud Controller Manager",
+"aka": []
+},
+{
+"id": "cloud-provider",
+"title": "Cloud Provider",
+"aka": [
+"Cloud Service Provider"
+]
+},
+{
+"id": "cluster-architect",
+"title": "Cluster Architect",
+"aka": []
+},
+{
+"id": "cluster-infrastructure",
+"title": "Cluster Infrastructure",
+"aka": []
+},
+{
+"id": "cluster-operations",
+"title": "Cluster Operations",
+"aka": []
+},
+{
+"id": "cluster-operator",
+"title": "Cluster Operator",
+"aka": []
+},
+{
+"id": "cluster",
+"title": "Cluster",
+"aka": []
+},
+{
+"id": "cncf",
+"title": "Cloud Native Computing Foundation (CNCF)",
+"aka": []
+},
+{
+"id": "cni",
+"title": "Container network interface (CNI)",
+"aka": []
+},
+{
+"id": "code-contributor",
+"title": "Code Contributor",
+"aka": []
+},
+{
+"id": "condition",
+"title": "Condition",
+"aka": []
+},
+{
+"id": "configmap",
+"title": "ConfigMap",
+"aka": []
+},
+{
+"id": "container-env-variables",
+"title": "Container Environment Variables",
+"aka": []
+},
+{
+"id": "container-lifecycle-hooks",
+"title": "Container Lifecycle Hooks",
+"aka": []
+},
+{
+"id": "container-runtime",
+"title": "Container Runtime",
+"aka": []
+},
+{
+"id": "container",
+"title": "Container",
+"aka": []
+},
+{
+"id": "containerd",
+"title": "containerd",
+"aka": []
+},
+{
+"id": "contributor",
+"title": "Contributor",
+"aka": []
+},
+{
+"id": "control-plane",
+"title": "Control Plane",
+"aka": []
+},
+{
+"id": "controller",
+"title": "Controller",
+"aka": []
+},
+{
+"id": "cri-o",
+"title": "CRI-O",
+"aka": []
+},
+{
+"id": "cri",
+"title": "Container Runtime Interface (CRI)",
+"aka": []
+},
+{
+"id": "cronjob",
+"title": "CronJob",
+"aka": []
+},
+{
+"id": "csi",
+"title": "Container Storage Interface (CSI)",
+"aka": []
+},
+{
+"id": "CustomResourceDefinition",
+"title": "CustomResourceDefinition",
+"aka": []
+},
+{
+"id": "daemonset",
+"title": "DaemonSet",
+"aka": []
+},
+{
+"id": "data-plane",
+"title": "Data Plane",
+"aka": []
+},
+{
+"id": "deployment",
+"title": "Deployment",
+"aka": []
+},
+{
+"id": "developer",
+"title": "Developer (disambiguation)",
+"aka": []
+},
+{
+"id": "device-plugin",
+"title": "Device Plugin",
+"aka": []
+},
+{
+"id": "device",
+"title": "Device",
+"aka": []
+},
+{
+"id": "deviceclass",
+"title": "DeviceClass",
+"aka": []
+},
+{
+"id": "disruption",
+"title": "Disruption",
+"aka": []
+},
+{
+"id": "docker",
+"title": "Docker",
+"aka": []
+},
+{
+"id": "dockershim",
+"title": "Dockershim",
+"aka": []
+},
+{
+"id": "downstream",
+"title": "Downstream (disambiguation)",
+"aka": []
+},
+{
+"id": "downward-api",
+"title": "Downward API",
+"aka": []
+},
+{
+"id": "dra",
+"title": "Dynamic Resource Allocation",
+"aka": [
+"DRA"
+]
+},
+{
+"id": "drain",
+"title": "Drain",
+"aka": []
+},
+{
+"id": "duration",
+"title": "Duration",
+"aka": []
+},
+{
+"id": "dynamicvolumeprovisioning",
+"title": "Dynamic Volume Provisioning",
+"aka": []
+},
+{
+"id": "endpoint-slice",
+"title": "EndpointSlice",
+"aka": []
+},
+{
+"id": "endpoints",
+"title": "Endpoints",
+"aka": []
+},
+{
+"id": "ephemeral-container",
+"title": "Ephemeral Container",
+"aka": []
+},
+{
+"id": "etcd",
+"title": "etcd",
+"aka": []
+},
+{
+"id": "event",
+"title": "Event",
+"aka": []
+},
+{
+"id": "eviction",
+"title": "Eviction",
+"aka": []
+},
+{
+"id": "Extensions",
+"title": "Extensions",
+"aka": []
+},
+{
+"id": "feature-gate",
+"title": "Feature gate",
+"aka": []
+},
+{
+"id": "finalizer",
+"title": "Finalizer",
+"aka": []
+},
+{
+"id": "flexvolume",
+"title": "FlexVolume",
+"aka": []
+},
+{
+"id": "garbage-collection",
+"title": "Garbage Collection",
+"aka": []
+},
+{
+"id": "gateway-api",
+"title": "Gateway API",
+"aka": []
+},
+{
+"id": "gvr",
+"title": "Group Version Resource",
+"aka": []
+},
+{
+"id": "helm-chart",
+"title": "Helm Chart",
+"aka": []
+},
+{
+"id": "horizontal-pod-autoscaler",
+"title": "Horizontal Pod Autoscaler",
+"aka": [
+"HPA"
+]
+},
+{
+"id": "HostAliases",
+"title": "HostAliases",
+"aka": []
+},
+{
+"id": "image",
+"title": "Image",
+"aka": []
+},
+{
+"id": "immutable-infrastructure",
+"title": "Immutable Infrastructure",
+"aka": []
+},
+{
+"id": "infrastructure-resource",
+"title": "Resource (infrastructure)",
+"aka": []
+},
+{
+"id": "ingress",
+"title": "Ingress",
+"aka": []
+},
+{
+"id": "init-container",
+"title": "Init Container",
+"aka": []
+},
+{
+"id": "istio",
+"title": "Istio",
+"aka": []
+},
+{
+"id": "job",
+"title": "Job",
+"aka": []
+},
+{
+"id": "jwt",
+"title": "JSON Web Token (JWT)",
+"aka": []
+},
+{
+"id": "kops",
+"title": "kOps (Kubernetes Operations)",
+"aka": []
+},
+{
+"id": "kube-apiserver",
+"title": "API server",
+"aka": [
+"kube-apiserver"
+]
+},
+{
+"id": "kube-controller-manager",
+"title": "kube-controller-manager",
+"aka": []
+},
+{
+"id": "kube-proxy",
+"title": "kube-proxy",
+"aka": []
+},
+{
+"id": "kube-scheduler",
+"title": "kube-scheduler",
+"aka": []
+},
+{
+"id": "kubeadm",
+"title": "Kubeadm",
+"aka": []
+},
+{
+"id": "kubectl",
+"title": "Kubectl",
+"aka": [
+"kubectl"
+]
+},
+{
+"id": "kubelet",
+"title": "Kubelet",
+"aka": []
+},
+{
+"id": "kubernetes-api",
+"title": "Kubernetes API",
+"aka": []
+},
+{
+"id": "label",
+"title": "Label",
+"aka": []
+},
+{
+"id": "limitrange",
+"title": "LimitRange",
+"aka": []
+},
+{
+"id": "logging",
+"title": "Logging",
+"aka": []
+},
+{
+"id": "managed-service",
+"title": "Managed Service",
+"aka": []
+},
+{
+"id": "manifest",
+"title": "Manifest",
+"aka": []
+},
+{
+"id": "master",
+"title": "Master",
+"aka": []
+},
+{
+"id": "member",
+"title": "Member",
+"aka": []
+},
+{
+"id": "minikube",
+"title": "Minikube",
+"aka": []
+},
+{
+"id": "mirror-pod",
+"title": "Mirror Pod",
+"aka": []
+},
+{
+"id": "mvp",
+"title": "Mixed Version Proxy (MVP)",
+"aka": []
+},
+{
+"id": "name",
+"title": "Name",
+"aka": []
+},
+{
+"id": "namespace",
+"title": "Namespace",
+"aka": []
+},
+{
+"id": "network-policy",
+"title": "Network Policy",
+"aka": []
+},
+{
+"id": "node-pressure-eviction",
+"title": "Node-pressure eviction",
+"aka": [
+"kubelet eviction"
+]
+},
+{
+"id": "node",
+"title": "Node",
+"aka": []
+},
+{
+"id": "object",
+"title": "Object",
+"aka": []
+},
+{
+"id": "operator-pattern",
+"title": "Operator pattern",
+"aka": []
+},
+{
+"id": "persistent-volume-claim",
+"title": "Persistent Volume Claim",
+"aka": []
+},
+{
+"id": "persistent-volume",
+"title": "Persistent Volume",
+"aka": []
+},
+{
+"id": "platform-developer",
+"title": "Platform Developer",
+"aka": []
+},
+{
+"id": "pod-disruption-budget",
+"title": "Pod Disruption Budget",
+"aka": [
+"PDB"
+]
+},
+{
+"id": "pod-disruption",
+"title": "Pod Disruption",
+"aka": []
+},
+{
+"id": "pod-lifecycle",
+"title": "Pod Lifecycle",
+"aka": []
+},
+{
+"id": "pod-priority",
+"title": "Pod Priority",
+"aka": []
+},
+{
+"id": "pod-security-policy",
+"title": "Pod Security Policy",
+"aka": []
+},
+{
+"id": "pod-template",
+"title": "PodTemplate",
+"aka": [
+"pod template"
+]
+},
+{
+"id": "pod",
+"title": "Pod",
+"aka": []
+},
+{
+"id": "podgroup",
+"title": "PodGroup",
+"aka": []
+},
+{
+"id": "preemption",
+"title": "Preemption",
+"aka": []
+},
+{
+"id": "priority-class",
+"title": "PriorityClass",
+"aka": []
+},
+{
+"id": "probe",
+"title": "Probe",
+"aka": []
+},
+{
+"id": "proxy",
+"title": "Proxy",
+"aka": []
+},
+{
+"id": "qos-class",
+"title": "QoS Class",
+"aka": []
+},
+{
+"id": "quantity",
+"title": "Quantity",
+"aka": []
+},
+{
+"id": "rbac",
+"title": "RBAC (Role-Based Access Control)",
+"aka": []
+},
+{
+"id": "replica-set",
+"title": "ReplicaSet",
+"aka": []
+},
+{
+"id": "replica",
+"title": "Replica",
+"aka": []
+},
+{
+"id": "replication-controller",
+"title": "ReplicationController",
+"aka": []
+},
+{
+"id": "resource-quota",
+"title": "ResourceQuota",
+"aka": []
+},
+{
+"id": "resourceclaim",
+"title": "ResourceClaim",
+"aka": []
+},
+{
+"id": "resourceclaimtemplate",
+"title": "ResourceClaimTemplate",
+"aka": []
+},
+{
+"id": "resourceslice",
+"title": "ResourceSlice",
+"aka": []
+},
+{
+"id": "reviewer",
+"title": "Reviewer",
+"aka": []
+},
+{
+"id": "san",
+"title": "Subject Alternative Name",
+"aka": []
+},
+{
+"id": "secret",
+"title": "Secret",
+"aka": []
+},
+{
+"id": "security-context",
+"title": "Security Context",
+"aka": []
+},
+{
+"id": "selector",
+"title": "Selector",
+"aka": []
+},
+{
+"id": "service-account",
+"title": "ServiceAccount",
+"aka": []
+},
+{
+"id": "service-catalog",
+"title": "Service Catalog",
+"aka": []
+},
+{
+"id": "service",
+"title": "Service",
+"aka": []
+},
+{
+"id": "shuffle-sharding",
+"title": "Shuffle-sharding",
+"aka": []
+},
+{
+"id": "sidecar-container",
+"title": "Sidecar Container",
+"aka": []
+},
+{
+"id": "sig",
+"title": "SIG (special interest group)",
+"aka": []
+},
+{
+"id": "spec",
+"title": "Spec",
+"aka": []
+},
+{
+"id": "statefulset",
+"title": "StatefulSet",
+"aka": []
+},
+{
+"id": "static-pod",
+"title": "Static Pod",
+"aka": []
+},
+{
+"id": "storageclass",
+"title": "Storage Class",
+"aka": []
+},
+{
+"id": "sysctl",
+"title": "sysctl",
+"aka": []
+},
+{
+"id": "taint",
+"title": "Taint",
+"aka": []
+},
+{
+"id": "toleration",
+"title": "Toleration",
+"aka": []
+},
+{
+"id": "uid",
+"title": "UID",
+"aka": []
+},
+{
+"id": "upstream",
+"title": "Upstream (disambiguation)",
+"aka": []
+},
+{
+"id": "userns",
+"title": "user namespace",
+"aka": []
+},
+{
+"id": "volumeplugin",
+"title": "Volume Plugin",
+"aka": []
+},
+{
+"id": "volume",
+"title": "Volume",
+"aka": []
+},
+{
+"id": "watch",
+"title": "Watch",
+"aka": []
+},
+{
+"id": "wg",
+"title": "WG (working group)",
+"aka": []
+},
+{
+"id": "workload",
+"title": "Workload",
+"aka": []
+}
+],
+"kinds": [
+"ConfigMap",
+"CronJob",
+"CustomResourceDefinition",
+"DaemonSet",
+"Deployment",
+"DeviceClass",
+"DeviceTaintRule",
+"EndpointSlice",
+"Ingress",
+"IngressClass",
+"Job",
+"Lease",
+"LimitRange",
+"Namespace",
+"NetworkPolicy",
+"Node",
+"NodeMetrics",
+"PersistentVolume",
+"PersistentVolumeClaim",
+"Pod",
+"PodMetrics",
+"ReplicaSet",
+"ReplicationController",
+"ResourceClaim",
+"ResourceClaimTemplate",
+"ResourcePoolStatusRequest",
+"ResourceQuota",
+"ResourceSlice",
+"Secret",
+"Service",
+"ServiceAccount",
+"StatefulSet",
+"StorageClass",
+"Volume"
+]
+}

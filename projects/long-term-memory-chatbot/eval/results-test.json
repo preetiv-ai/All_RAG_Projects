@@ -1,0 +1,116 @@
+{
+ "No memory": {
+  "recall": {
+   "right": 0,
+   "asked": 72,
+   "steady": 0,
+   "questions": 12
+  },
+  "all": {
+   "right": 72,
+   "asked": 300,
+   "steady": 12,
+   "questions": 50
+  },
+  "update": {
+   "right": 0,
+   "asked": 96,
+   "steady": 0,
+   "questions": 16
+  },
+  "time": {
+   "right": 0,
+   "asked": 42,
+   "steady": 0,
+   "questions": 7
+  },
+  "combine": {
+   "right": 0,
+   "asked": 18,
+   "steady": 0,
+   "questions": 3
+  },
+  "unknown": {
+   "right": 72,
+   "asked": 72,
+   "steady": 12,
+   "questions": 12
+  }
+ },
+ "Memory, never updated": {
+  "recall": {
+   "right": 72,
+   "asked": 72,
+   "steady": 12,
+   "questions": 12
+  },
+  "all": {
+   "right": 218,
+   "asked": 300,
+   "steady": 32,
+   "questions": 50
+  },
+  "update": {
+   "right": 36,
+   "asked": 96,
+   "steady": 4,
+   "questions": 16
+  },
+  "time": {
+   "right": 42,
+   "asked": 42,
+   "steady": 7,
+   "questions": 7
+  },
+  "combine": {
+   "right": 18,
+   "asked": 18,
+   "steady": 3,
+   "questions": 3
+  },
+  "unknown": {
+   "right": 50,
+   "asked": 72,
+   "steady": 6,
+   "questions": 12
+  }
+ },
+ "Long-term memory": {
+  "recall": {
+   "right": 62,
+   "asked": 72,
+   "steady": 10,
+   "questions": 12
+  },
+  "all": {
+   "right": 252,
+   "asked": 300,
+   "steady": 36,
+   "questions": 50
+  },
+  "update": {
+   "right": 78,
+   "asked": 96,
+   "steady": 10,
+   "questions": 16
+  },
+  "time": {
+   "right": 42,
+   "asked": 42,
+   "steady": 7,
+   "questions": 7
+  },
+  "combine": {
+   "right": 12,
+   "asked": 18,
+   "steady": 2,
+   "questions": 3
+  },
+  "unknown": {
+   "right": 58,
+   "asked": 72,
+   "steady": 7,
+   "questions": 12
+  }
+ }
+}

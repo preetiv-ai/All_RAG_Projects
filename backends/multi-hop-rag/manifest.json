@@ -1,0 +1,49 @@
+{
+ "order": 9,
+ "project": "multi-hop-graph-rag",
+ "number": 26,
+ "title": "Multi-hop RAG",
+ "category": "Improve and test RAG",
+ "summary": "Answer a question that needs two or more facts, one search per step.",
+ "teaches": "Planning a chain of searches",
+ "how": [
+  "Split the question into single-fact steps.",
+  "Put each answer into the next step.",
+  "Record which passage proved each step."
+ ],
+ "result": "Found all the evidence for 68% of 40 test questions, against 43% for ordinary RAG reading as many passages.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": ""
+  }
+ ],
+ "examples": [
+  {
+   "label": "Where did the wrestler who has held the intercontinental championship the most times win in 2008?",
+   "inputs": {
+    "question": "Where did the wrestler who has held the intercontinental championship the most times win in 2008?"
+   }
+  },
+  {
+   "label": "What other district is found in the same county as Gmina Stężyca?",
+   "inputs": {
+    "question": "What other district is found in the same county as Gmina Stężyca?"
+   }
+  },
+  {
+   "label": "What is the movie starring Preity Zinta, Madhuri Dixit and the spouse of Kajol?",
+   "inputs": {
+    "question": "What is the movie starring Preity Zinta, Madhuri Dixit and the spouse of Kajol?"
+   }
+  }
+ ],
+ "replay": true
+}

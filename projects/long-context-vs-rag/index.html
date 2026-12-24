@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Long context vs RAG benchmark</title>
+<meta name="claude:search" content="Benchmark results comparing retrieval (RAG) with reading a whole document (full context) on 30 questions about the New Zealand Holidays Act 2003. Shows bar charts of correct answers, a timing table, a cost calculator, and every question with both answers side by side.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#191919);--panel:light-dark(#f4f6f8,#242424);--ink:light-dark(#191919,#efefef);--soft:light-dark(#5c5c5c,#a8a8a8);--line:light-dark(#dcdfe3,#3a3a3a);--rag:light-dark(#257de0,#338ced);--full:light-dark(#f47230,#e76624);--off:light-dark(#e6e9ed,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1080px;margin:auto;padding:clamp(24px,4vw,48px) 16px 64px}
+h1{font-size:clamp(28px,4.4vw,44px);line-height:1.1;margin:0 0 14px;max-width:24ch;text-wrap:balance}
+h2{font-size:22px;line-height:1.2;margin:0 0 6px}
+h3{font-size:16px;margin:0 0 10px}
+p{margin:0 0 12px;max-width:70ch}.soft{color:var(--soft)}.small{font-size:14px}
+section{padding:32px 0 0;margin-top:32px;border-top:1px solid var(--line)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:14px;margin:12px 0}
+.legend span,.name{display:inline-flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:3px;flex:none;display:inline-block}
+.rag{background:var(--rag)}.full{background:var(--full)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px}
+.bar{display:grid;grid-template-columns:104px minmax(0,1fr) 56px;gap:10px;align-items:center;font-size:14px;padding:3px 0}
+.group{margin-bottom:12px}.group b{font-size:14px;font-weight:600}
+.track{height:14px;background:var(--off);border-radius:0 4px 4px 0}
+.track i{display:block;height:14px;border-radius:0 4px 4px 0;min-width:0}
+.num{font-variant-numeric:tabular-nums;text-align:right}
+table{width:100%;border-collapse:collapse;font-size:15px}
+.scroll{overflow-x:auto}
+th{text-align:left;font-size:14px;font-weight:600;vertical-align:bottom}
+th,td{padding:9px 12px 9px 0;border-bottom:1px solid var(--line)}
+th.num,td.num{text-align:right}
+.controls{display:flex;flex-wrap:wrap;gap:12px 20px;margin:14px 0;align-items:end}
+label{font-size:14px;color:var(--soft)}
+input,select{display:block;font:inherit;color:var(--ink);background:var(--bg);border:1px solid light-dark(#8a8f96,#777);border-radius:6px;height:44px;padding:0 10px;margin-top:4px;max-width:100%}
+input{width:120px}
+:focus-visible{outline:3px solid var(--rag);outline-offset:2px}
+details{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:12px 0;display:grid;grid-template-columns:minmax(0,1fr) 92px 92px;gap:12px;list-style:none;align-items:center}
+summary::-webkit-details-marker{display:none}
+summary:hover>span:first-child{text-decoration:underline}
+.mark{font-size:14px;white-space:nowrap}
+.mark.wrong,.mark.missed{font-weight:700}
+.head{display:grid;grid-template-columns:minmax(0,1fr) 92px 92px;gap:12px;font-size:14px;font-weight:600;border-bottom:1px solid var(--line);padding-bottom:8px}
+.answers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;padding:4px 0 18px}
+.answers>div{background:var(--panel);border-radius:8px;padding:14px}
+.answers .gold{grid-column:1/-1;background:none;padding:0}
+.answers p{overflow-wrap:anywhere;margin-bottom:8px}
+@media(max-width:720px){.two,.answers{grid-template-columns:minmax(0,1fr)}summary,.head{grid-template-columns:minmax(0,1fr) 64px 64px;gap:8px}.bar{grid-template-columns:92px minmax(0,1fr) 48px}}
+</style>
+</head>
+<body>
+<main>
+<h1>RAG matched reading the whole document, with far less reading</h1>
+<p>A small open model, Qwen3.5 2B, answered 30 questions about the New Zealand Holidays Act 2003 in two ways. Then a second, similar Act was added and it answered them again. The accuracy was too close to separate: RAG got 25 and 22 right, and full context got 23 both times.</p>
+<p>RAG read about 1,250 tokens per question. Full context read 24,000 for one Act and 60,000 for two. On a 4-core CPU that meant waiting 4.5 minutes and 20 minutes for the first answer, against 13 seconds.</p>
+<div class="legend"><span><i class="dot rag"></i>RAG: read the 5 best-matching passages</span><span><i class="dot full"></i>Full context: read everything</span></div>
+
+<section>
+<h2>Correct answers by question type</h2>
+<p class="soft">Full context found every single fact, while RAG missed one because the search did not return the right section. With two Acts to read, full context invented answers to two questions the text does not cover. For example, it gave the weekly parental leave payment of $811.05 as the hourly minimum wage.</p>
+<div class="two" id="accuracy"></div>
+</section>
+
+<section>
+<h2>What each answer took</h2>
+<p class="soft">Timings are from a 4-core CPU with no GPU, so compare them with each other rather than with a hosted model.</p>
+<div class="scroll"><table id="effort"></table></div>
+</section>
+
+<section>
+<h2>What it would cost with a hosted model</h2>
+<p class="soft">Uses the token counts measured here and the prices you enter, in US dollars per million tokens. The starting prices are Claude Opus 5.6 list prices from December 2026. Another model's tokenizer will count differently, so treat this as an estimate.</p>
+<div class="controls">
+<label>Document<select id="c-corpus"><option value="one_act">One Act</option><option value="two_acts">Two Acts</option></select></label>
+<label>Input<input id="c-in" type="number" min="0" step="0.01" value="4"></label>
+<label>Output<input id="c-out" type="number" min="0" step="0.01" value="20"></label>
+<label>Cache write<input id="c-write" type="number" min="0" step="0.01" value="5"></label>
+<label>Cache read<input id="c-read" type="number" min="0" step="0.01" value="0.2"></label>
+<label>Questions in a row<input id="c-n" type="number" min="1" step="1" value="30"></label>
+</div>
+<div id="cost" aria-live="polite"></div>
+</section>
+
+<section>
+<h2>Every question and answer</h2>
+<div class="controls">
+<label>Document<select id="q-corpus"><option value="one_act">One Act</option><option value="two_acts">Two Acts</option></select></label>
+<label>Show<select id="q-show"><option value="all">All questions</option><option value="differ">Where the two methods differ</option><option value="fail">Where either one failed</option></select></label>
+</div>
+<div class="head"><span>Question</span><span>RAG</span><span>Full</span></div>
+<div id="questions"></div>
+</section>
+
+<section>
+<h2>How to read these results</h2>
+<p>With 30 questions, a gap of one to three answers can be chance. The difference in reading and waiting is large enough to trust.</p>
+<p>This is a small model that runs on a laptop. A larger one would probably apply rules to cases better, and its results could favour either method. The code can run the same test on Claude, but that has not been done.</p>
+<p>Fixed rules mark the answers. Claude also read all 120 and tightened the marking for three questions where a wrong or unfinished answer had passed. The question about working on a public holiday is marked strictly: an answer has to give the pay rate, not only point to section 50. Marking it loosely would add one correct answer to each setup except full context with one Act.</p>
+<p>The questions and expected answers were written by Claude from the Act's wording. This is a benchmark, not legal advice.</p>
+</section>
+</main>
+<script src="results/page-data.js"></script>
+<script>
+const B=window.BENCH,$=s=>document.querySelector(s);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const CORPUS={one_act:'One Act',two_acts:'Two Acts'},METHOD={rag:'RAG',full:'Full context'};
+const KIND={lookup:'Single fact',multi:'Two or more facts',scenario:'Apply a rule to a case',unanswerable:'Answer is not in the Act'};
+const MARK={correct:'✓ Correct',wrong:'✗ Wrong',missed:'– Missed'};
+const S=(c,m)=>B.summary[c+'/'+m];
+const tokens=s=>s.context_tokens+s.question_tokens;
+const thousands=n=>Math.round(n).toLocaleString('en-NZ');
+const secs=s=>s>=90?`${(s/60).toFixed(1)} min`:`${s.toFixed(0)} s`;
+
+$('#accuracy').innerHTML=Object.keys(CORPUS).map(c=>`<div><h3>${CORPUS[c]}, about ${thousands(S(c,'full').context_tokens/1000)},000 tokens</h3>`+
+ [['all','All questions'],...Object.entries(KIND)].map(([k,label])=>`<div class="group"><b>${label}</b>`+['rag','full'].map(m=>{
+  const s=S(c,m),v=k==='all'?s:s.by_kind[k];
+  return `<div class="bar" title="${METHOD[m]}: ${v.correct} of ${v.n} correct"><span>${METHOD[m]}</span><div class="track"><i class="${m}" style="width:${100*v.correct/v.n}%"></i></div><span class="num">${v.correct}/${v.n}</span></div>`}).join('')+'</div>').join('')+'</div>').join('');
+
+$('#effort').innerHTML='<thead><tr><th>Setup</th><th class="num">Tokens read per question</th><th class="num">First answer</th><th class="num">Typical answer</th><th class="num">Confidently wrong</th><th class="num">Said "not there" when it was</th></tr></thead><tbody>'+
+ Object.keys(CORPUS).flatMap(c=>['rag','full'].map(m=>{const s=S(c,m);return `<tr><td><span class="name"><i class="dot ${m}"></i>${METHOD[m]}, ${CORPUS[c].replace(/^./,x=>x.toLowerCase())}</span></td><td class="num">${thousands(tokens(s))}</td><td class="num">${secs(s.first_answer_seconds)}</td><td class="num">${secs(s.typical_answer_seconds)}</td><td class="num">${s.wrong}</td><td class="num">${s.missed}</td></tr>`})).join('')+'</tbody>';
+
+function cost(){
+ const v=id=>Math.max(0,+$('#c-'+id).value||0),n=Math.max(1,Math.round(v('n'))),c=$('#c-corpus').value;
+ const r=S(c,'rag'),f=S(c,'full'),M=1e6;
+ const out=s=>s.output_tokens*v('out')/M;
+ const rows=[['rag','RAG',tokens(r)*v('in')/M+out(r)],
+  ['full','Full, cached',(f.context_tokens*(v('write')+(n-1)*v('read'))/n+f.question_tokens*v('in'))/M+out(f)],
+  ['full','Full, no cache',tokens(f)*v('in')/M+out(f)]];
+ const max=Math.max(...rows.map(x=>x[2]))||1;
+ const cents=x=>x>=1?'$'+x.toFixed(2):(x*100).toFixed(2)+'¢';
+ $('#cost').innerHTML=rows.map(([m,l,x])=>`<div class="bar" title="${l}: ${cents(x)} per question"><span>${l}</span><div class="track"><i class="${m}" style="width:${100*x/max}%"></i></div><span class="num">${cents(x)}</span></div>`).join('')+
+ `<p class="soft small" style="margin-top:10px">Average per question. Caching assumes the questions arrive before the cache expires, which is 5 minutes after the last use by default.</p>`;
+}
+document.querySelectorAll('[id^=c-]').forEach(e=>e.addEventListener('input',cost));cost();
+
+const find=(c,m,id)=>B.rows.find(r=>r.corpus===c&&r.method===m&&r.id===id);
+function questions(){
+ const c=$('#q-corpus').value,show=$('#q-show').value;
+ const list=B.questions.map(q=>({q,rag:find(c,'rag',q.id),full:find(c,'full',q.id)})).filter(({rag,full})=>
+  show==='differ'?(rag.outcome==='correct')!==(full.outcome==='correct'):show==='fail'?rag.outcome!=='correct'||full.outcome!=='correct':true);
+ $('#questions').innerHTML=list.map(({q,rag,full})=>`<details><summary><span>${esc(q.question)}</span>${[rag,full].map(r=>`<span class="mark ${r.outcome}">${MARK[r.outcome]}</span>`).join('')}</summary><div class="answers"><div class="gold"><p><b>Expected:</b> ${esc(q.answer)} ${q.sections.length?`<span class="soft">(section ${q.sections.map(esc).join(', ')})</span>`:''}</p></div>${[['rag',rag],['full',full]].map(([m,r])=>`<div><h3 class="name"><i class="dot ${m}"></i>${METHOD[m]}</h3><p>${esc(r.answer.replace(/\*\*?/g,''))}</p><p class="soft small">${thousands(r.context_tokens+r.question_tokens)} tokens read, ${secs(r.context_seconds+r.answer_seconds)}${r.retrieved?`. Passages from ${r.retrieved.map(x=>x.section?(x.act.startsWith('Holidays')?'s ':'Parental Leave Act s ')+esc(x.section):'an unnumbered part').join(', ')}`:''}</p></div>`).join('')}</div></details>`).join('')||'<p style="padding:16px 0">No questions match this filter.</p>';
+}
+['#q-corpus','#q-show'].forEach(s=>$(s).addEventListener('input',questions));questions();
+</script>
+</body>
+</html>

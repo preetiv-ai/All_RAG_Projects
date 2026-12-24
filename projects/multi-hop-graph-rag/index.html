@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi-hop and graph RAG</title>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f6f7f5,#141917);--card:light-dark(#fff,#1c2320);--ink:light-dark(#1c2521,#e8edea);--soft:light-dark(#5b6862,#a0ada6);--line:light-dark(#d9dfdb,#333d38);--accent:light-dark(#17614a,#7bcdaf)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+main{max-width:760px;margin:auto;padding:48px 20px}
+h1{font-size:1.9rem;line-height:1.2;letter-spacing:-.02em;margin:0 0 8px}
+h2{font-size:1.15rem;margin:0 0 4px}
+p{margin:0;color:var(--soft)}
+a{display:block;margin-top:20px;padding:20px;background:var(--card);border:1px solid var(--line);border-radius:8px;color:inherit;text-decoration:none}
+a:hover,a:focus-visible{border-color:var(--accent);outline:1px solid var(--accent)}
+a h2{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<h1>Multi-hop and graph RAG</h1>
+<p>Two ways to answer questions whose facts sit in different passages.</p>
+<a href="multihop.html"><h2>Multi-Hop RAG</h2><p>Splits the question into steps and uses each answer to write the next search. Over Wikipedia passages.</p></a>
+<a href="graph.html"><h2>GraphRAG</h2><p>Builds a knowledge graph first, then follows its links to passages the question never names. Over the Kubernetes documentation.</p></a>
+</main>
+</body>
+</html>

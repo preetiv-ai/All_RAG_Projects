@@ -1,0 +1,10 @@
+{"n": 50,
+ "headline": "Reading tables properly nearly doubles the right answers",
+ "answers": [
+  {"name": "Small AI model, plain text", "right": 16},
+  {"name": "Same model, table-aware text", "right": 30},
+  {"name": "This page, reads the cell with no model", "right": 38, "ours": true}],
+ "extraction": [
+  {"name": "pdfplumber, text mode", "f1": 0.267},
+  {"name": "pdfplumber, default", "f1": 0.588},
+  {"name": "This project", "f1": 0.953, "ours": true}]}

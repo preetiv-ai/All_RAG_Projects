@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG hallucination detector</title>
+<meta name="claude:search" content="A checker that marks sentences in an AI-written answer that its source passages do not support. Paste passages and an answer, or open one of four examples, then select a sentence to see the closest source text. Includes accuracy results on the RAGTruth benchmark. Also called a groundedness or faithfulness checker.">
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>RAG hallucination detector</h1>
+    <p>Paste an answer and the passages it was meant to come from. Sentences the passages don't support get marked.</p>
+  </header>
+
+  <div class="examples" role="group" aria-label="Examples" id="examples"></div>
+
+  <section class="workspace">
+    <form id="form">
+      <label for="passages">Source passages <span>separate them with a blank line</span></label>
+      <textarea id="passages" rows="11" required></textarea>
+      <label for="answer">Answer to check</label>
+      <textarea id="answer" rows="6" required></textarea>
+      <button type="submit" id="check">Check answer</button>
+      <p id="status" role="status"></p>
+    </form>
+
+    <section class="result" aria-labelledby="summary">
+      <h2 id="summary"></h2>
+      <div id="marked"></div>
+      <label class="slider" for="threshold">
+        <span>Flag sentences scoring at or above <output id="threshold-value"></output></span>
+        <input type="range" id="threshold" min="0.02" max="0.9" step="0.01">
+      </label>
+      <p class="hint">Lower catches more mistakes and raises more false alarms.</p>
+      <div id="detail" aria-live="polite"></div>
+    </section>
+  </section>
+
+  <section>
+    <h2>How often is it right?</h2>
+    <p id="results-intro"></p>
+    <div class="scroll"><table>
+      <thead><tr><th>Method</th><th>Flags that were right</th><th>Mistakes caught</th><th>F1</th></tr></thead>
+      <tbody id="results"></tbody>
+    </table></div>
+    <p class="hint" id="results-note"></p>
+  </section>
+</main>
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

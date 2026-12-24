@@ -1,0 +1,560 @@
+{
+ "dev": [
+  [
+   "named",
+   "Explain what url_for does",
+   [
+    "app.py::Flask.url_for",
+    "helpers.py::url_for"
+   ]
+  ],
+  [
+   "named",
+   "What does Flask.full_dispatch_request do?",
+   [
+    "app.py::Flask.full_dispatch_request"
+   ]
+  ],
+  [
+   "named",
+   "Explain the load_dotenv function",
+   [
+    "cli.py::load_dotenv"
+   ]
+  ],
+  [
+   "named",
+   "how does Config.from_prefixed_env work",
+   [
+    "config.py::Config.from_prefixed_env"
+   ]
+  ],
+  [
+   "named",
+   "explain stream_with_context",
+   [
+    "helpers.py::stream_with_context"
+   ]
+  ],
+  [
+   "named",
+   "What is _split_blueprint_path for?",
+   [
+    "helpers.py::_split_blueprint_path"
+   ]
+  ],
+  [
+   "described",
+   "How is the session cookie signed?",
+   [
+    "sessions.py::SecureCookieSessionInterface.get_signing_serializer",
+    "sessions.py::SecureCookieSessionInterface"
+   ]
+  ],
+  [
+   "described",
+   "Where does the framework turn a view's return value such as a tuple or dict into a response object?",
+   [
+    "app.py::Flask.make_response"
+   ]
+  ],
+  [
+   "described",
+   "How are uncaught exceptions turned into a 500 page?",
+   [
+    "app.py::Flask.handle_exception"
+   ]
+  ],
+  [
+   "described",
+   "How does the command line find my application if I don't tell it which file?",
+   [
+    "cli.py::ScriptInfo.load_app",
+    "cli.py::find_best_app",
+    "cli.py::locate_app"
+   ]
+  ],
+  [
+   "described",
+   "What stops me from adding routes after the app has handled its first request?",
+   [
+    "sansio/app.py::App._check_setup_finished",
+    "sansio/scaffold.py::setupmethod"
+   ]
+  ],
+  [
+   "described",
+   "Which code prints the list of URLs an app responds to?",
+   [
+    "cli.py::routes_command"
+   ]
+  ],
+  [
+   "described",
+   "How do dates and UUIDs get converted to JSON?",
+   [
+    "json/provider.py::_default",
+    "json/provider.py::DefaultJSONProvider"
+   ]
+  ],
+  [
+   "described",
+   "How long do browsers cache static files?",
+   [
+    "app.py::Flask.get_send_file_max_age",
+    "blueprints.py::Blueprint.get_send_file_max_age"
+   ]
+  ],
+  [
+   "described",
+   "Show a one-time message to the user on the next page",
+   [
+    "helpers.py::flash",
+    "helpers.py::get_flashed_messages"
+   ]
+  ],
+  [
+   "described",
+   "Is async view support implemented by running the coroutine in a thread?",
+   [
+    "app.py::Flask.async_to_sync",
+    "app.py::Flask.ensure_sync"
+   ]
+  ],
+  [
+   "named",
+   "Explain the function send_from_directory",
+   [
+    "helpers.py::send_from_directory"
+   ]
+  ],
+  [
+   "named",
+   "what does preprocess_request do",
+   [
+    "app.py::Flask.preprocess_request"
+   ]
+  ],
+  [
+   "named",
+   "Explain SessionInterface.should_set_cookie",
+   [
+    "sessions.py::SessionInterface.should_set_cookie"
+   ]
+  ],
+  [
+   "named",
+   "What does find_app_by_string do?",
+   [
+    "cli.py::find_app_by_string"
+   ]
+  ],
+  [
+   "named",
+   "explain copy_current_request_context",
+   [
+    "ctx.py::copy_current_request_context"
+   ]
+  ],
+  [
+   "named",
+   "how does TaggedJSONSerializer work",
+   [
+    "json/tag.py::TaggedJSONSerializer"
+   ]
+  ],
+  [
+   "named",
+   "Explain Blueprint.register",
+   [
+    "sansio/blueprints.py::Blueprint.register"
+   ]
+  ],
+  [
+   "named",
+   "What does wsgi_app do?",
+   [
+    "app.py::Flask.wsgi_app"
+   ]
+  ],
+  [
+   "described",
+   "How does it decide which error handler to run for an exception?",
+   [
+    "sansio/app.py::App._find_error_handler"
+   ]
+  ],
+  [
+   "described",
+   "How can I load settings from a TOML or JSON file?",
+   [
+    "config.py::Config.from_file"
+   ]
+  ],
+  [
+   "described",
+   "Where are the before-request callbacks executed?",
+   [
+    "app.py::Flask.preprocess_request"
+   ]
+  ],
+  [
+   "described",
+   "Which code runs cleanup functions once a request is finished?",
+   [
+    "app.py::Flask.do_teardown_request",
+    "ctx.py::RequestContext.pop"
+   ]
+  ],
+  [
+   "described",
+   "How is the development server started from the terminal?",
+   [
+    "cli.py::run_command"
+   ]
+  ],
+  [
+   "described",
+   "What happens when someone posts a form to a URL that redirects because of a missing trailing slash in debug mode?",
+   [
+    "app.py::Flask.raise_routing_exception",
+    "debughelpers.py::FormDataRoutingRedirect",
+    "debughelpers.py::FormDataRoutingRedirect.__init__"
+   ]
+  ],
+  [
+   "described",
+   "How does it work out the folder an app or package lives in?",
+   [
+    "helpers.py::get_root_path",
+    "sansio/scaffold.py::find_package",
+    "sansio/scaffold.py::_find_package_path"
+   ]
+  ],
+  [
+   "described",
+   "How are HTML templates rendered piece by piece instead of all at once?",
+   [
+    "templating.py::stream_template",
+    "templating.py::_stream",
+    "templating.py::stream_template_string"
+   ]
+  ],
+  [
+   "described",
+   "Why do I get an error when I change the session without a secret key?",
+   [
+    "sessions.py::NullSession",
+    "sessions.py::NullSession._fail",
+    "sessions.py::SessionInterface.make_null_session"
+   ]
+  ],
+  [
+   "described",
+   "How do class based views pick the function for GET or POST?",
+   [
+    "views.py::MethodView.dispatch_request",
+    "views.py::MethodView"
+   ]
+  ],
+  [
+   "described",
+   "How can I send a fake request to my app in unit tests?",
+   [
+    "app.py::Flask.test_client",
+    "testing.py::FlaskClient",
+    "testing.py::FlaskClient.open",
+    "app.py::Flask.test_request_context"
+   ]
+  ],
+  [
+   "described",
+   "Which variables are automatically available inside every template?",
+   [
+    "templating.py::_default_template_ctx_processor",
+    "app.py::Flask.update_template_context"
+   ]
+  ],
+  [
+   "described",
+   "How does the login session expire after some days?",
+   [
+    "sessions.py::SessionInterface.get_expiration_time",
+    "sessions.py::SessionMixin.permanent"
+   ]
+  ],
+  [
+   "described",
+   "Limit on the size of an upload",
+   [
+    "wrappers.py::Request.max_content_length"
+   ]
+  ],
+  [
+   "described",
+   "How is the body of a request parsed as JSON and what if it is invalid?",
+   [
+    "wrappers.py::Request.on_json_loading_failed"
+   ]
+  ],
+  [
+   "described",
+   "What answers an OPTIONS request automatically?",
+   [
+    "app.py::Flask.make_default_options_response"
+   ]
+  ],
+  [
+   "described",
+   "How do I add my own filter for use in Jinja?",
+   [
+    "sansio/app.py::App.template_filter",
+    "sansio/app.py::App.add_template_filter",
+    "sansio/blueprints.py::Blueprint.app_template_filter",
+    "sansio/blueprints.py::Blueprint.add_app_template_filter"
+   ]
+  ],
+  [
+   "described",
+   "How does it search for a template across the app and its blueprints?",
+   [
+    "templating.py::DispatchingJinjaLoader",
+    "templating.py::DispatchingJinjaLoader._get_source_fast",
+    "templating.py::DispatchingJinjaLoader._iter_loaders",
+    "templating.py::DispatchingJinjaLoader.get_source",
+    "templating.py::DispatchingJinjaLoader._get_source_explained"
+   ]
+  ]
+ ],
+ "test": [
+  [
+   "named",
+   "Explain get_flashed_messages",
+   [
+    "helpers.py::get_flashed_messages"
+   ]
+  ],
+  [
+   "named",
+   "What does View.as_view do?",
+   [
+    "views.py::View.as_view"
+   ]
+  ],
+  [
+   "named",
+   "how does ScriptInfo.load_app work?",
+   [
+    "cli.py::ScriptInfo.load_app"
+   ]
+  ],
+  [
+   "named",
+   "explain jsonify",
+   [
+    "json/__init__.py::jsonify"
+   ]
+  ],
+  [
+   "named",
+   "What is after_this_request for",
+   [
+    "ctx.py::after_this_request"
+   ]
+  ],
+  [
+   "named",
+   "Explain _validate_key",
+   [
+    "cli.py::_validate_key"
+   ]
+  ],
+  [
+   "described",
+   "How do I stop a view early with a 404?",
+   [
+    "helpers.py::abort"
+   ]
+  ],
+  [
+   "described",
+   "Where is the application's log handler set up?",
+   [
+    "logging.py::create_logger"
+   ]
+  ],
+  [
+   "described",
+   "How can one blueprint be placed inside another blueprint?",
+   [
+    "sansio/blueprints.py::Blueprint.register_blueprint",
+    "sansio/blueprints.py::Blueprint.register"
+   ]
+  ],
+  [
+   "described",
+   "How do I find out whether I am currently inside a request?",
+   [
+    "ctx.py::has_request_context"
+   ]
+  ],
+  [
+   "described",
+   "What makes the server use HTTPS with a certificate?",
+   [
+    "cli.py::CertParamType",
+    "cli.py::CertParamType.convert",
+    "cli.py::_validate_key"
+   ]
+  ],
+  [
+   "described",
+   "How does it choose the instance folder path?",
+   [
+    "sansio/app.py::App.auto_find_instance_path"
+   ]
+  ],
+  [
+   "described",
+   "Send a file to the user as a download",
+   [
+    "helpers.py::send_file",
+    "helpers.py::send_from_directory"
+   ]
+  ],
+  [
+   "described",
+   "How is the interactive Python shell opened with my app loaded?",
+   [
+    "cli.py::shell_command"
+   ]
+  ],
+  [
+   "described",
+   "Store data that lasts only for one request",
+   [
+    "ctx.py::_AppCtxGlobals"
+   ]
+  ],
+  [
+   "described",
+   "What happens if a URL cannot be built because the endpoint does not exist?",
+   [
+    "sansio/app.py::App.handle_url_build_error"
+   ]
+  ],
+  [
+   "described",
+   "How are Python tuples kept as tuples when saved in the session cookie?",
+   [
+    "json/tag.py::TagTuple",
+    "json/tag.py::TagTuple.check",
+    "json/tag.py::TagTuple.to_json",
+    "json/tag.py::TagTuple.to_python",
+    "json/tag.py::TaggedJSONSerializer"
+   ]
+  ],
+  [
+   "described",
+   "Can JavaScript read the session cookie?",
+   [
+    "sessions.py::SessionInterface.get_cookie_httponly"
+   ]
+  ],
+  [
+   "described",
+   "How is debug mode switched on from an environment variable?",
+   [
+    "helpers.py::get_debug_flag"
+   ]
+  ],
+  [
+   "described",
+   "Why does turning autoescape on depend on the template file name?",
+   [
+    "sansio/app.py::App.select_jinja_autoescape"
+   ]
+  ],
+  [
+   "described",
+   "Read configuration out of a Python file",
+   [
+    "config.py::Config.from_pyfile"
+   ]
+  ],
+  [
+   "described",
+   "How do I run a CLI command from a test?",
+   [
+    "app.py::Flask.test_cli_runner",
+    "testing.py::FlaskCliRunner",
+    "testing.py::FlaskCliRunner.invoke"
+   ]
+  ],
+  [
+   "described",
+   "Send the visitor to a different page",
+   [
+    "helpers.py::redirect",
+    "sansio/app.py::App.redirect"
+   ]
+  ],
+  [
+   "described",
+   "What happens to the response right before it is sent back, such as saving the session?",
+   [
+    "app.py::Flask.process_response",
+    "app.py::Flask.finalize_request",
+    "sessions.py::SecureCookieSessionInterface.save_session"
+   ]
+  ],
+  [
+   "described",
+   "How does a template from a string get rendered?",
+   [
+    "templating.py::render_template_string"
+   ]
+  ],
+  [
+   "described",
+   "How is a decorator used to attach a function to a web address?",
+   [
+    "sansio/scaffold.py::Scaffold.route"
+   ]
+  ]
+ ],
+ "off_topic_dev": [
+  "How do I bake sourdough bread?",
+  "What is the capital of New Zealand?",
+  "How does the transformer attention mechanism work?",
+  "Explain the numpy broadcasting rules",
+  "Write a poem about the sea",
+  "How do I resize an image with Pillow?",
+  "Who won the 2023 Rugby World Cup?",
+  "What are the symptoms of the flu?",
+  "How do I train a random forest in scikit-learn?",
+  "What is the best way to learn guitar?",
+  "Explain the quicksort_partition function",
+  "How do I merge two pandas dataframes?",
+  "What time does the supermarket close?",
+  "How does photosynthesis work?",
+  "Explain how Kubernetes schedules pods",
+  "What does the Adam optimizer do?",
+  "How do I change a bike tyre?",
+  "Convert 10 miles to kilometres"
+ ],
+ "off_topic_test": [
+  "How do I plot a line chart in matplotlib?",
+  "What is the tallest mountain in the world?",
+  "Explain the train_test_split function",
+  "How do I renew my passport?",
+  "How does a diesel engine work?",
+  "What is the difference between TCP and UDP?",
+  "How do I declare a variable in Rust?",
+  "Recommend a good movie for tonight",
+  "How do I write a SQL join?",
+  "How does gradient descent converge?",
+  "What should I cook for dinner?",
+  "How do I connect to a PostgreSQL database?"
+ ]
+}

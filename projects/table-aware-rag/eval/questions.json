@@ -1,0 +1,690 @@
+[
+ {
+  "id": "q01",
+  "doc": "us-001",
+  "kind": "lookup",
+  "question": "How many people aged 65 and older had a disability in 2010, in thousands?",
+  "answers": [
+   "19,234"
+  ]
+ },
+ {
+  "id": "q02",
+  "doc": "us-001",
+  "kind": "lookup",
+  "question": "What was the age-adjusted disability rate for males in 2005?",
+  "answers": [
+   "17.9"
+  ]
+ },
+ {
+  "id": "q03",
+  "doc": "us-007",
+  "kind": "lookup",
+  "question": "What was the cognitive impact on color identification for 4-year-olds in the Head Start year?",
+  "answers": [
+   "0.16"
+  ]
+ },
+ {
+  "id": "q04",
+  "doc": "us-009",
+  "kind": "lookup",
+  "question": "In the sample non-profit indirect cost rate proposal, what are the indirect costs for staff travel?",
+  "answers": [
+   "20,000"
+  ]
+ },
+ {
+  "id": "q05",
+  "doc": "us-011a",
+  "kind": "lookup",
+  "question": "What is the budget for the IT Dashboard?",
+  "answers": [
+   "$1.06M",
+   "1.06"
+  ]
+ },
+ {
+  "id": "q06",
+  "doc": "us-011a",
+  "kind": "lookup",
+  "question": "How much is budgeted for Contact Center Services?",
+  "answers": [
+   "$8.6M",
+   "8.6"
+  ]
+ },
+ {
+  "id": "q07",
+  "doc": "us-017",
+  "kind": "lookup",
+  "question": "How many Hispanic students were enrolled in public schools in 1996, in thousands?",
+  "answers": [
+   "6,429"
+  ]
+ },
+ {
+  "id": "q08",
+  "doc": "us-017",
+  "kind": "lookup",
+  "question": "What is the projected private school PK-12 enrollment for 2021, in thousands?",
+  "answers": [
+   "5,331"
+  ]
+ },
+ {
+  "id": "q09",
+  "doc": "us-023",
+  "kind": "lookup",
+  "question": "What was median household income in 2004?",
+  "answers": [
+   "$50,535",
+   "50,535"
+  ]
+ },
+ {
+  "id": "q10",
+  "doc": "us-025",
+  "kind": "lookup",
+  "question": "What was the coronary heart disease death rate in Oklahoma?",
+  "answers": [
+   "177.4"
+  ]
+ },
+ {
+  "id": "q11",
+  "doc": "us-025",
+  "kind": "lookup",
+  "question": "What was the stroke death rate for males?",
+  "answers": [
+   "43.9"
+  ]
+ },
+ {
+  "id": "q12",
+  "doc": "us-027",
+  "kind": "lookup",
+  "question": "How many robberies on campus were reported in 2006?",
+  "answers": [
+   "4,921"
+  ]
+ },
+ {
+  "id": "q13",
+  "doc": "us-033",
+  "kind": "lookup",
+  "question": "What is the total population aged 40-49 in the NHANES III combined 6-year sample?",
+  "answers": [
+   "33,187,483"
+  ]
+ },
+ {
+  "id": "q14",
+  "doc": "us-035a",
+  "kind": "lookup",
+  "question": "What percent of the NHANES III sample was MEC examined?",
+  "answers": [
+   "77.6"
+  ]
+ },
+ {
+  "id": "q15",
+  "doc": "eu-001",
+  "kind": "lookup",
+  "question": "What is the E-PRTR threshold for releases of ammonia to air, in kg/year?",
+  "answers": [
+   "10 000",
+   "10,000"
+  ]
+ },
+ {
+  "id": "q16",
+  "doc": "eu-015",
+  "kind": "lookup",
+  "question": "How many enquiries were there about air passengers rights?",
+  "answers": [
+   "1.726",
+   "1726"
+  ]
+ },
+ {
+  "id": "q17",
+  "doc": "eu-019",
+  "kind": "lookup",
+  "question": "What percentage of confirmed brucellosis cases in Austria were imported?",
+  "answers": [
+   "100"
+  ]
+ },
+ {
+  "id": "q18",
+  "doc": "us-027",
+  "kind": "extreme",
+  "question": "Which age group had the highest student enrollment in fall 2006?",
+  "answers": [
+   "18-19"
+  ]
+ },
+ {
+  "id": "q19",
+  "doc": "us-023",
+  "kind": "extreme",
+  "question": "In which year was median household income highest?",
+  "answers": [
+   "1999"
+  ]
+ },
+ {
+  "id": "q20",
+  "doc": "us-029",
+  "kind": "extreme",
+  "question": "What was the most common category of factor behind campus directed assaults?",
+  "answers": [
+   "Related to an Intimate Relationship",
+   "intimate relationship"
+  ]
+ },
+ {
+  "id": "q21",
+  "doc": "us-009",
+  "kind": "extreme",
+  "question": "Which cost category has the largest federal program amount in the non-profit indirect cost proposal, excluding totals?",
+  "answers": [
+   "Salaries"
+  ]
+ },
+ {
+  "id": "q22",
+  "doc": "us-025",
+  "kind": "difference",
+  "question": "How many more coronary heart disease deaths were there among males than females?",
+  "answers": [
+   "23,595"
+  ]
+ },
+ {
+  "id": "q23",
+  "doc": "us-027",
+  "kind": "difference",
+  "question": "By how much did campus robberies fall between 2005 and 2008?",
+  "answers": [
+   "870"
+  ]
+ },
+ {
+  "id": "q24",
+  "doc": "us-011a",
+  "kind": "difference",
+  "question": "What is the difference between the budgets for Contact Center Services and Printed Publications Services, in $M?",
+  "answers": [
+   "4.7"
+  ]
+ },
+ {
+  "id": "q25",
+  "doc": "us-002",
+  "kind": "lookup",
+  "question": "What average amount did doctoral degree students borrow?",
+  "answers": [
+   "$44,100",
+   "44,100"
+  ]
+ },
+ {
+  "id": "q26",
+  "doc": "us-002",
+  "kind": "lookup",
+  "question": "What percent of first-professional degree students borrowed?",
+  "answers": [
+   "78.8"
+  ]
+ },
+ {
+  "id": "q27",
+  "doc": "us-004",
+  "kind": "lookup",
+  "question": "What was the value of commercial mortgage loans at 12/31/2010, in thousands of dollars?",
+  "answers": [
+   "331,000"
+  ]
+ },
+ {
+  "id": "q28",
+  "doc": "us-006",
+  "kind": "lookup",
+  "question": "What share of the 4-year-old cohort was Hispanic?",
+  "answers": [
+   "51.6%",
+   "51.6"
+  ]
+ },
+ {
+  "id": "q29",
+  "doc": "us-008",
+  "kind": "lookup",
+  "question": "How many 3-year-olds were assigned to the control group?",
+  "answers": [
+   "1,029"
+  ]
+ },
+ {
+  "id": "q30",
+  "doc": "us-008",
+  "kind": "lookup",
+  "question": "What percentage of the 4-year-old control group had some Year 1 Head Start participation?",
+  "answers": [
+   "13.9%",
+   "13.9"
+  ]
+ },
+ {
+  "id": "q31",
+  "doc": "us-010",
+  "kind": "lookup",
+  "question": "How many total data sets were available on Data.gov at 1 year, May 21, 2010?",
+  "answers": [
+   "272,768"
+  ]
+ },
+ {
+  "id": "q32",
+  "doc": "us-010",
+  "kind": "lookup",
+  "question": "How many cities in North America had open data sites in FY 2010?",
+  "answers": [
+   "11"
+  ]
+ },
+ {
+  "id": "q33",
+  "doc": "us-014",
+  "kind": "lookup",
+  "question": "What percent of districts agreed that having two accountability systems reduces community support for public schools?",
+  "answers": [
+   "23%",
+   "23"
+  ]
+ },
+ {
+  "id": "q34",
+  "doc": "us-018",
+  "kind": "lookup",
+  "question": "How many public high school graduates did Utah have in 2005-06?",
+  "answers": [
+   "29,050"
+  ]
+ },
+ {
+  "id": "q35",
+  "doc": "us-018",
+  "kind": "lookup",
+  "question": "How many public high school graduates are projected for Maine in 2021-22?",
+  "answers": [
+   "12,200"
+  ]
+ },
+ {
+  "id": "q36",
+  "doc": "us-018",
+  "kind": "lookup",
+  "question": "What is the projected pupil/teacher ratio in private schools in 2020?",
+  "answers": [
+   "11.7"
+  ]
+ },
+ {
+  "id": "q37",
+  "doc": "us-020",
+  "kind": "lookup",
+  "question": "How many eligible schools were in the original PIRLS sample for Austria?",
+  "answers": [
+   "158"
+  ]
+ },
+ {
+  "id": "q38",
+  "doc": "us-020",
+  "kind": "lookup",
+  "question": "What was the weighted student response rate for Bulgaria?",
+  "answers": [
+   "95"
+  ]
+ },
+ {
+  "id": "q39",
+  "doc": "us-022",
+  "kind": "lookup",
+  "question": "How many defendants were charged in intellectual property cases in FY 2009?",
+  "answers": [
+   "235"
+  ]
+ },
+ {
+  "id": "q40",
+  "doc": "us-024",
+  "kind": "lookup",
+  "question": "What percentage of occupied housing units with a female householder were inadequate in 2009?",
+  "answers": [
+   "5.5"
+  ]
+ },
+ {
+  "id": "q41",
+  "doc": "us-026",
+  "kind": "lookup",
+  "question": "What is Venezuela's silicon carbide production capacity in 2010?",
+  "answers": [
+   "30,000"
+  ]
+ },
+ {
+  "id": "q42",
+  "doc": "us-028",
+  "kind": "lookup",
+  "question": "How many campus incidents happened in an IHE residence?",
+  "answers": [
+   "60"
+  ]
+ },
+ {
+  "id": "q43",
+  "doc": "us-028",
+  "kind": "lookup",
+  "question": "What percent of incidents took place in an instructional area?",
+  "answers": [
+   "12.6"
+  ]
+ },
+ {
+  "id": "q44",
+  "doc": "us-030",
+  "kind": "lookup",
+  "question": "What fuel savings come from eliminating stops for cycle 2012_2?",
+  "answers": [
+   "29.2%",
+   "29.2"
+  ]
+ },
+ {
+  "id": "q45",
+  "doc": "us-034",
+  "kind": "lookup",
+  "question": "What sample size is recommended for a proportion of 0.95 with a design effect of 1.4?",
+  "answers": [
+   "224"
+  ]
+ },
+ {
+  "id": "q46",
+  "doc": "us-040",
+  "kind": "lookup",
+  "question": "What is the GLWQI wildlife criterion for mink, in pg/L?",
+  "answers": [
+   "2880",
+   "2,880"
+  ]
+ },
+ {
+  "id": "q47",
+  "doc": "eu-002",
+  "kind": "lookup",
+  "question": "What was European ABCP issuance in Q3 2006?",
+  "answers": [
+   "96.5"
+  ]
+ },
+ {
+  "id": "q48",
+  "doc": "eu-004",
+  "kind": "lookup",
+  "question": "How many food outlets did Italy have in 1996/7, in thousands?",
+  "answers": [
+   "114.6"
+  ]
+ },
+ {
+  "id": "q49",
+  "doc": "eu-004",
+  "kind": "lookup",
+  "question": "How many franchisees were there in the UK in 1994?",
+  "answers": [
+   "24900",
+   "24,900"
+  ]
+ },
+ {
+  "id": "q50",
+  "doc": "eu-006",
+  "kind": "lookup",
+  "question": "What own brand market share did Franprix have in 1996?",
+  "answers": [
+   "28.0",
+   "28"
+  ]
+ },
+ {
+  "id": "q51",
+  "doc": "eu-006",
+  "kind": "lookup",
+  "question": "What was Promodès' foreign turnover, in FFr bn?",
+  "answers": [
+   "37.0",
+   "37"
+  ]
+ },
+ {
+  "id": "q52",
+  "doc": "eu-008",
+  "kind": "lookup",
+  "question": "How much Cohesion Fund money was allocated to Hungary, in EUR bn?",
+  "answers": [
+   "8.6"
+  ]
+ },
+ {
+  "id": "q53",
+  "doc": "eu-010",
+  "kind": "lookup",
+  "question": "How much FEMIP technical assistance was signed for Tunisia?",
+  "answers": [
+   "14.50",
+   "14.5"
+  ]
+ },
+ {
+  "id": "q54",
+  "doc": "eu-012",
+  "kind": "lookup",
+  "question": "What was the female unemployment rate in Finland in 1995?",
+  "answers": [
+   "15.1"
+  ]
+ },
+ {
+  "id": "q55",
+  "doc": "eu-012",
+  "kind": "lookup",
+  "question": "What share of men in Finland worked in industry in 1996?",
+  "answers": [
+   "39.4"
+  ]
+ },
+ {
+  "id": "q56",
+  "doc": "eu-014",
+  "kind": "lookup",
+  "question": "What was the weight of the dropping out indicator in 2006?",
+  "answers": [
+   "15"
+  ]
+ },
+ {
+  "id": "q57",
+  "doc": "eu-016",
+  "kind": "lookup",
+  "question": "How many confirmed salmonellosis cases did the Czech Republic report in 2007?",
+  "answers": [
+   "17,655"
+  ]
+ },
+ {
+  "id": "q58",
+  "doc": "eu-018",
+  "kind": "lookup",
+  "question": "What percentage of fresh pig meat samples in Germany were positive for Campylobacter in 2004?",
+  "answers": [
+   "2.0"
+  ]
+ },
+ {
+  "id": "q59",
+  "doc": "eu-020",
+  "kind": "lookup",
+  "question": "How many social sciences students were in the sample?",
+  "answers": [
+   "247"
+  ]
+ },
+ {
+  "id": "q60",
+  "doc": "eu-022",
+  "kind": "lookup",
+  "question": "What percentage of students had never used ecstasy?",
+  "answers": [
+   "94.0%",
+   "94.0",
+   "94"
+  ]
+ },
+ {
+  "id": "q61",
+  "doc": "eu-024",
+  "kind": "lookup",
+  "question": "What percentage of students occasionally felt discriminated against because of language?",
+  "answers": [
+   "10.6%",
+   "10.6"
+  ]
+ },
+ {
+  "id": "q62",
+  "doc": "eu-026",
+  "kind": "lookup",
+  "question": "What was the mean loss for households that sold some of the assets?",
+  "answers": [
+   "23518",
+   "23,518"
+  ]
+ },
+ {
+  "id": "q63",
+  "doc": "us-004",
+  "kind": "extreme",
+  "question": "Which loan type made up the largest share of gross loans at 6/30/2011?",
+  "answers": [
+   "Loans to nondepository Fin.Inst.",
+   "nondepository"
+  ]
+ },
+ {
+  "id": "q64",
+  "doc": "us-030",
+  "kind": "extreme",
+  "question": "Which drive cycle gets the largest percent fuel savings from improved speed?",
+  "answers": [
+   "4171_1"
+  ]
+ },
+ {
+  "id": "q65",
+  "doc": "us-040",
+  "kind": "extreme",
+  "question": "Which species has the highest wildlife criterion in the Mercury Study Report to Congress?",
+  "answers": [
+   "Eagle"
+  ]
+ },
+ {
+  "id": "q66",
+  "doc": "eu-004",
+  "kind": "extreme",
+  "question": "Which food manufacturer had the largest world food sales?",
+  "answers": [
+   "Nestle"
+  ]
+ },
+ {
+  "id": "q67",
+  "doc": "eu-006",
+  "kind": "extreme",
+  "question": "Which French retail group had the highest foreign turnover?",
+  "answers": [
+   "Carrefour"
+  ]
+ },
+ {
+  "id": "q68",
+  "doc": "eu-010",
+  "kind": "extreme",
+  "question": "Which FEMIP country received the most signed technical assistance?",
+  "answers": [
+   "Syria"
+  ]
+ },
+ {
+  "id": "q69",
+  "doc": "eu-022",
+  "kind": "extreme",
+  "question": "Which substance had the highest share of students using it in the last month?",
+  "answers": [
+   "Cannabis"
+  ]
+ },
+ {
+  "id": "q70",
+  "doc": "us-008",
+  "kind": "difference",
+  "question": "How many more 3-year-olds were in the Head Start group than in the control group?",
+  "answers": [
+   "501"
+  ]
+ },
+ {
+  "id": "q71",
+  "doc": "us-022",
+  "kind": "difference",
+  "question": "By how much did the number of defendants sentenced fall from FY 2007 to FY 2011?",
+  "answers": [
+   "79"
+  ]
+ },
+ {
+  "id": "q72",
+  "doc": "us-010",
+  "kind": "difference",
+  "question": "How many more data set downloads were there in FY 2010 than at the 1 year mark?",
+  "answers": [
+   "1,696,516"
+  ]
+ },
+ {
+  "id": "q73",
+  "doc": "eu-008",
+  "kind": "difference",
+  "question": "What is the difference between ERDF Convergence and Cohesion Fund allocations for the Czech Republic, in EUR bn?",
+  "answers": [
+   "4.6"
+  ]
+ },
+ {
+  "id": "q74",
+  "doc": "eu-012",
+  "kind": "difference",
+  "question": "How many percentage points did the total unemployment rate in Finland fall between 1995 and 2005?",
+  "answers": [
+   "7.0",
+   "7"
+  ]
+ }
+]

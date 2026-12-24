@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask in English or te reo Māori</title>
+<meta name="description" content="A question-answering demo that searches English and te reo Māori documents together, in your browser.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='12' cy='16' r='10' fill='%230b6e63'/><circle cx='20' cy='16' r='10' fill='%23c4622d' fill-opacity='.8'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <p class="where">Multilingual RAG, a learning project</p>
+  <h1>Ask in English or te reo Māori</h1>
+  <p class="lede">One question searches documents in both languages. The answer is a quote from the documents, with a link to where it came from.</p>
+</header>
+
+<main>
+  <form id="ask">
+    <label for="q">Your question</label>
+    <div class="row">
+      <input id="q" name="q" type="text" autocomplete="off" spellcheck="false" placeholder="When was the Treaty of Waitangi signed?" required>
+      <button id="go" type="submit" disabled>Search</button>
+    </div>
+    <div class="under">
+      <fieldset>
+        <legend>Search in</legend>
+        <label><input type="radio" name="langs" value="both" checked> Both languages</label>
+        <label><input type="radio" name="langs" value="en"> English</label>
+        <label><input type="radio" name="langs" value="mi"> Māori</label>
+      </fieldset>
+      <p id="status" role="status">Loading the search model…</p>
+    </div>
+    <progress id="bar" max="1" value="0" aria-label="Model download"></progress>
+  </form>
+
+  <section id="examples" aria-label="Example questions">
+    <div><h2>Try in English</h2><ul id="ex-en"></ul></div>
+    <div lang="mi"><h2>Try in te reo Māori</h2><ul id="ex-mi"></ul></div>
+  </section>
+
+  <section id="out" hidden aria-live="polite">
+    <p id="heard"></p>
+    <div id="quotes"></div>
+
+    <details id="claude">
+      <summary>Write a full answer with Claude</summary>
+      <p>Claude reads the passages below and answers in the language you choose. You need your own Anthropic API key. It is sent only to Anthropic, is not saved, and is cleared when you close this page. Each answer is billed to your account.</p>
+      <div class="row">
+        <label class="grow">API key <input id="key" type="password" autocomplete="off" placeholder="sk-ant-…"></label>
+        <label>Answer in <select id="alang"><option value="auto">Same as question</option><option value="en">English</option><option value="mi">te reo Māori</option></select></label>
+        <button id="gen" type="button">Write answer</button>
+      </div>
+      <div id="gen-out"></div>
+    </details>
+
+    <h2>Passages found</h2>
+    <ol id="hits"></ol>
+  </section>
+
+  <section id="results">
+    <h2>How well the search works</h2>
+    <p id="res-intro"></p>
+    <div class="scroll"><table id="res"></table></div>
+    <p class="fine" id="res-note"></p>
+  </section>
+
+  <section id="how">
+    <h2>What happens when you search</h2>
+    <ol>
+      <li><strong>Your question becomes numbers.</strong> A small model turns it into 384 numbers that stand for its meaning. It runs in this page, so the question never leaves your device.</li>
+      <li><strong>The same meaning lands close together in both languages.</strong> “Kororā” and “little penguin” get similar numbers, so an English question can find a Māori passage.</li>
+      <li><strong>Matching words count too.</strong> Names, dates and exact words are scored separately and added. Macrons are ignored, so “Maori” finds “Māori”.</li>
+      <li><strong>The best sentence is quoted.</strong> Nothing is translated or rewritten unless you use the Claude option.</li>
+    </ol>
+  </section>
+</main>
+
+<footer>
+  <p>Documents: <span id="counts"></span> from Māori Wikipedia and Simple English Wikipedia, 1 November 2023, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Wikipedia can be wrong and some facts are out of date. For tikanga, iwi history or Treaty matters, go to iwi and official sources.</p>
+  <p>The Māori example questions were written by an AI and have not been checked by a fluent speaker.</p>
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

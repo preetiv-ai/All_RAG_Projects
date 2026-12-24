@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Second brain: ask your own notes</title>
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header>
+  <h1>Ask your own notes</h1>
+  <p id="intro">Add notes and PDFs, then ask in your own words. You get the passage that answers, with its file and page.</p>
+</header>
+
+<form id="ask">
+  <label for="q">Your question</label>
+  <div class="row">
+    <input id="q" autocomplete="off" required maxlength="2000">
+    <button>Ask</button>
+  </div>
+  <div id="examples" aria-label="Example questions"></div>
+</form>
+<p id="status" role="status"></p>
+
+<main id="out" hidden>
+  <section aria-labelledby="answer-title">
+    <h2 id="answer-title">Answer</h2>
+    <p id="notice" hidden></p>
+    <div id="answer" aria-live="polite"></div>
+    <ul id="warnings" hidden></ul>
+  </section>
+  <section id="sources" aria-labelledby="sources-title">
+    <h2 id="sources-title">Passages</h2>
+    <ol id="hits"></ol>
+  </section>
+</main>
+
+<section id="library" hidden aria-labelledby="library-title">
+  <h2 id="library-title">Files</h2>
+  <div id="drop">
+    <p>Drop notes or PDFs here. They are read inside this tab and never uploaded. Closing the tab forgets them.</p>
+    <label class="button">Choose files<input id="files" type="file" multiple accept=".md,.markdown,.txt,.pdf"></label>
+    <button type="button" id="clear" class="quiet">Remove the sample notes</button>
+  </div>
+  <ul id="problems" hidden></ul>
+  <details><summary id="count"></summary><ul id="filelist"></ul></details>
+</section>
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

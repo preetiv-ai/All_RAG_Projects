@@ -1,0 +1,35 @@
+# Copy to config.toml and change `roots` to your own folders.
+# config.toml and data/ are git-ignored, so your paths and notes stay out of GitHub.
+
+[library]
+# Folders to search. They are READ-ONLY: nothing here ever writes into them.
+# Example: roots = ["~/Documents/Notes", "~/Documents/Papers"]
+roots = ["sample_notes"]
+
+# Directory names skipped everywhere.
+skip_dirs = [".git", "node_modules", ".venv", "venv", "env", "__pycache__", "site-packages",
+             ".ipynb_checkpoints", ".claude", ".idea", ".vscode", ".DS_Store", "dist", "build", ".next"]
+
+# Each direct child of these folders (relative to a root) is treated as one project.
+project_dirs = []
+
+# Folders with these names and at least dataset_min_files files become one entry.
+dataset_dirs = ["dataset", "datasets", "data", "_data", "processed", "raw", "images", "imgs"]
+dataset_min_files = 200
+
+[extract]
+max_pdf_pages = 600        # stop reading a PDF after this many pages
+max_file_mb = 200          # skip text extraction for files larger than this
+chunk_chars = 1500         # target passage size
+
+[bookmarks]
+exclude_folders = []       # bookmark folders to leave out
+
+[models]
+# Both run on your machine through Ollama.
+ollama_url = "http://127.0.0.1:11434"
+embed = "nomic-embed-text"
+chat = "qwen3:8b"          # "qwen3:4b" is lighter and faster
+
+[data]
+dir = "data"               # relative to this folder

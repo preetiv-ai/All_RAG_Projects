@@ -1,0 +1,36 @@
+{
+ "order": 8,
+ "project": "multi-hop-graph-rag",
+ "number": 27,
+ "title": "GraphRAG",
+ "category": "Improve and test RAG",
+ "summary": "Ask about Kubernetes and see passages that plain search cannot reach.",
+ "teaches": "Knowledge graphs in retrieval",
+ "how": [
+  "Link 569 concepts by how the documentation relates them.",
+  "Start at the concepts in the question and walk outwards.",
+  "Bring back pages about concepts you never named."
+ ],
+ "result": "Found both needed facts for 57% of two-fact questions in the top 10, against 39% for keyword search. It does worse on simple questions.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": ""
+  }
+ ],
+ "examples": [
+  {
+   "label": "How many times are the objects that a CronJob creates retried before they are considered failed?",
+   "inputs": {
+    "question": "How many times are the objects that a CronJob creates retried before they are considered failed?"
+   }
+  }
+ ]
+}

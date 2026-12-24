@@ -1,0 +1,48 @@
+{
+ "order": 4,
+ "project": "code-rag",
+ "number": 33,
+ "title": "Code RAG",
+ "category": "Ask questions",
+ "summary": "Ask how Flask's source code does something and get the function that does it.",
+ "teaches": "Splitting code by function and following its calls",
+ "how": [
+  "Split the code so that each function is one piece.",
+  "Search by name, keyword and meaning, then merge.",
+  "Add the functions the best match calls."
+ ],
+ "result": "Right function first for 17 of 26 test questions, and in the top 5 for 22.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "How is the session cookie signed?"
+  }
+ ],
+ "examples": [
+  {
+   "label": "How is the session cookie signed?",
+   "inputs": {
+    "question": "How is the session cookie signed?"
+   }
+  },
+  {
+   "label": "Explain url_for",
+   "inputs": {
+    "question": "Explain url_for"
+   }
+  },
+  {
+   "label": "What happens when a view returns a dict?",
+   "inputs": {
+    "question": "What happens when a view returns a dict?"
+   }
+  }
+ ]
+}

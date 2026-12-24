@@ -1,0 +1,27 @@
+{
+ "args": {
+  "base": "cross-encoder/ms-marco-MiniLM-L6-v2",
+  "out": "model-retrieved",
+  "epochs": 1,
+  "lr": 2e-05,
+  "negatives": 3,
+  "positives": "retrieved",
+  "groups_per_batch": 8,
+  "evals_per_epoch": 1,
+  "max_groups": null,
+  "dev_depth": 100,
+  "seed": 0
+ },
+ "seconds": 2734,
+ "best_dev_ndcg@10": 0.36201427298132366,
+ "history": [
+  {
+   "step": 0,
+   "dev_ndcg@10": 0.34220435925053144
+  },
+  {
+   "step": 808,
+   "dev_ndcg@10": 0.36201427298132366
+  }
+ ]
+}

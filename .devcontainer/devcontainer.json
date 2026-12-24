@@ -1,0 +1,9 @@
+{
+  "name": "RAG projects",
+  "image": "mcr.microsoft.com/devcontainers/python:3.13",
+  "features": { "ghcr.io/devcontainers/features/node:1": { "version": "24" } },
+  "postCreateCommand": "python start.py --install-only",
+  "postAttachCommand": "python start.py --no-browser",
+  "forwardPorts": [8000],
+  "portsAttributes": { "8000": { "label": "RAG projects", "onAutoForward": "openBrowser" } }
+}

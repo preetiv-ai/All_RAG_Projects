@@ -1,0 +1,16 @@
+{
+ "en": {
+  "questions": 25,
+  "language_ok": 25,
+  "top1": 17,
+  "top6": 22,
+  "quote": 16
+ },
+ "mi": {
+  "questions": 25,
+  "language_ok": 25,
+  "top1": 15,
+  "top6": 20,
+  "quote": 13
+ }
+}

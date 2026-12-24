@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Streaming RAG chat</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' rx='4' fill='%230b6e4f'/><path d='M4 5h8M4 8h6M4 11h3' stroke='white' stroke-width='1.6' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>Streaming RAG chat</h1>
+  <p id="mode" class="mode">Connecting…</p>
+  <button id="clear" type="button" class="quiet" hidden>New chat</button>
+</header>
+
+<main>
+  <section class="chat" aria-label="Chat">
+    <div id="log" class="log" tabindex="0" aria-label="Messages">
+      <div id="intro" class="intro">
+        <h2>Ask about RAG and streaming</h2>
+        <p>Answers come from a small set of notes on how apps like this one work. Each answer appears word by word, with the passages it used.</p>
+        <div id="examples" class="examples"></div>
+      </div>
+    </div>
+    <form id="form">
+      <label for="question" class="hidden">Your question</label>
+      <textarea id="question" rows="1" maxlength="2000" placeholder="Ask a question" required></textarea>
+      <button id="send" type="submit">Send</button>
+      <button id="stop" type="button" hidden>Stop</button>
+      <label class="toggle"><input id="live" type="checkbox" checked> Stream the answer. Turn this off to feel the wait without it.</label>
+    </form>
+  </section>
+
+  <aside aria-label="How the latest answer was made">
+    <h2>Latest answer</h2>
+    <ol id="timeline" class="timeline">
+      <li data-step="sources"><span>Passages found</span><b>–</b></li>
+      <li data-step="first"><span>First words</span><b>–</b></li>
+      <li data-step="done"><span>Finished</span><b>–</b></li>
+      <li data-step="rate"><span>Speed</span><b>–</b></li>
+    </ol>
+    <h2>Passages</h2>
+    <div id="sources"><p class="empty">The passages used for an answer appear here.</p></div>
+    <details id="events">
+      <summary>Raw events <span id="count"></span></summary>
+      <pre id="raw" tabindex="0"></pre>
+    </details>
+  </aside>
+</main>
+<p id="status" class="hidden" role="status"></p>
+<script type="module" src="app.js"></script>
+</body>
+</html>

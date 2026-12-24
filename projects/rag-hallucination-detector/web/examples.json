@@ -1,0 +1,39 @@
+[
+  {
+    "title": "Added a detail",
+    "question": "How do I book the community hall?",
+    "passages": [
+      "The Tui Valley community hall can be booked online or at the library front desk. Bookings open 90 days in advance. A refundable bond of $150 is required for every booking.",
+      "The hall seats 120 people and has a full kitchen. Groups that finish after 10 pm must arrange their own security.",
+      "Bookings cancelled at least 14 days before the event receive a full refund. Later cancellations lose the bond."
+    ],
+    "answer": "You can book the community hall online or at the library front desk, up to 90 days in advance. Every booking needs a refundable bond of $150. The hall has a full kitchen and seats 120 people. Free parking for 60 cars is available behind the building."
+  },
+  {
+    "title": "Reversed facts: one caught, one missed",
+    "question": "When can I cancel, and what do I lose?",
+    "passages": [
+      "Bookings cancelled at least 14 days before the event receive a full refund. Later cancellations lose the bond.",
+      "The hall is closed on public holidays. It is open every other day from 8 am."
+    ],
+    "answer": "If you cancel at least 14 days before the event, you receive a full refund. Later cancellations keep the bond. The hall is open on public holidays."
+  },
+  {
+    "title": "Fully supported",
+    "question": "What does the e-bike library offer?",
+    "passages": [
+      "Tui Valley's e-bike library lends electric bikes to residents for up to four weeks. Loans are free, but borrowers must be 16 or older and wear a helmet.",
+      "Each bike comes with a charger, a lock and two pannier bags. Batteries last about 60 km on a full charge."
+    ],
+    "answer": "Residents can borrow an electric bike for up to four weeks. Loans are free, but you must be 16 or older. Each bike comes with a charger, a lock and two pannier bags."
+  },
+  {
+    "title": "Wrong price",
+    "question": "How much does composting collection cost?",
+    "passages": [
+      "The weekly compost collection costs $85 a year for a 25 litre bin. Households can add a second bin for $40 a year.",
+      "Compost bins are collected on the same day as recycling. Meat, dairy and garden waste are accepted, but nappies are not."
+    ],
+    "answer": "The weekly compost collection costs $95 a year for a 25 litre bin. You can add a second bin for $40 a year. Bins are collected on the same day as recycling."
+  }
+]

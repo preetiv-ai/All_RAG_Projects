@@ -1,0 +1,5 @@
+llama-cpp-python>=0.3.38
+fastembed>=0.10
+numpy>=2
+anthropic>=2.25  # only for --claude
+pytest>=8

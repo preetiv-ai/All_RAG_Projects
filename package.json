@@ -1,0 +1,11 @@
+{
+  "name": "all-rag-projects",
+  "private": true,
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.2",
+    "pdfjs-dist": "^5.7.284"
+  }
+}

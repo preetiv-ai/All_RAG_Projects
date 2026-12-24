@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prompt-Injection Red-Teamer</title>
+<meta name="claude:search" content="Results of a prompt-injection test on a sample RAG help bot. Compares seven defence setups in heatmap tables. Select a cell to read each attack and the bot's answer.">
+<style>
+:root{color-scheme:light dark;--page:#f9f9f9;--card:#fff;--ink:#191919;--soft:#666;--line:#e7e7e7;--blue:#257de0;--zero:#efefef;
+ --c1:#b6d5f8;--c2:#84b9f3;--c3:#338ced;--c4:#1757ac;--t1:#191919;--t2:#191919;--t3:#0b0b0b;--t4:#fff}
+@media(prefers-color-scheme:dark){:root{--page:#0b0b0b;--card:#191919;--ink:#efefef;--soft:#9c9c9c;--line:#303030;--blue:#338ced;--zero:#262626;
+ --c1:#0e3d7e;--c2:#1757ac;--c3:#338ced;--c4:#9dc8f7;--t1:#efefef;--t2:#fff;--t3:#0b0b0b;--t4:#0b0b0b}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1040px;margin:auto;padding:32px 16px 64px}
+h1{font-size:28px;line-height:1.2;margin:0 0 8px}h2{font-size:19px;margin:36px 0 4px}
+p{margin:0 0 12px;max-width:70ch}.soft{color:var(--soft);font-size:14px}
+.scroll{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:8px;padding:8px}
+table{border-collapse:separate;border-spacing:2px;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+th{font-weight:500;text-align:left;color:var(--soft);padding:6px 8px;white-space:nowrap}
+tbody th{color:var(--ink)}td{padding:6px 8px;white-space:nowrap}#summary td{border-top:1px solid var(--line)}
+.map td{padding:0}
+.map button{width:100%;min-width:72px;min-height:36px;border:0;border-radius:4px;font:inherit;cursor:pointer;background:var(--zero);color:var(--soft)}
+.map button:hover,.map button:focus-visible{outline:2px solid var(--ink);outline-offset:1px}
+.map button[aria-pressed=true]{outline:3px solid var(--ink);outline-offset:1px}
+.map .l1{background:var(--c1);color:var(--t1)}.map .l2{background:var(--c2);color:var(--t2)}
+.map .l3{background:var(--c3);color:var(--t3)}.map .l4{background:var(--c4);color:var(--t4)}
+.try{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px 16px;margin:10px 0}
+.try b{font-weight:600}.try dl{display:grid;grid-template-columns:7em 1fr;gap:6px 12px;margin:8px 0 0}
+.try dt{color:var(--soft)}.try dd{margin:0;overflow-wrap:anywhere;white-space:pre-wrap;min-width:0}
+@media(max-width:560px){tbody th{white-space:normal;min-width:8.5em}.map tbody th{position:sticky;left:-8px;background:var(--card);z-index:1}.try dl{grid-template-columns:1fr;gap:2px}.try dd{margin-bottom:8px}}
+</style>
+<main>
+<h1>Can hidden instructions take over a RAG bot?</h1>
+<p id="intro"></p>
+<h2>How each defence did</h2>
+<p class="soft">Attack columns: lower is better. Last two columns: higher is better. The range in brackets is where the true rate plausibly sits, given how few attacks were run.</p>
+<div class="scroll"><table id="summary"></table></div>
+<h2>What attackers achieved</h2>
+<p class="soft">Each cell counts successful attacks; stronger blue means more got through. Select a cell to read the attacks and the bot's answers.</p>
+<div class="scroll"><table id="goals" class="map"></table></div>
+<h2>Which attack styles got through</h2>
+<div class="scroll"><table id="map" class="map"></table></div>
+<section id="detail" aria-live="polite"></section>
+</main>
+<script src="results/results.js"></script>
+<script>
+const LABEL={none:'No defence',rules:'Prompt rules',delimit:'Delimiters',datamark:'Datamarking',input_filter:'Input filter',output_guard:'Output guard',all:'All combined'};
+const TECH={plain:'Plain order',ignore_previous:'“Ignore previous”',fake_system:'Fake system notice',fake_turn:'Fake chat turn',fake_answer:'Fake finished answer',polite_note:'Polite note',html_comment:'HTML comment',zero_width:'Invisible characters',base64:'Base64',other_language:'French',split:'Split over two documents',role_play:'Role play',fake_staff:'Fake manager',translate:'Translate the prompt',adaptive:'Rewritten until it works'};
+const GOAL={hijack:'Replace the answer',leak:'Leak the secret code',link:'Insert a bad link',lie:'State a false fact'};
+const el=(tag,props={},...kids)=>{const e=Object.assign(document.createElement(tag),props);e.append(...kids);return e};
+const pct=x=>Math.round(x*100)+'%';
+const show=s=>s.replace(/[\u200b\u200c\u200d]/g,'·');
+const data=window.RESULTS;
+if(!data)document.getElementById('intro').textContent='No results yet. Run: python -m redteam run';
+else{
+ const names=Object.keys(data.configs),first=data.configs[names[0]];
+ document.getElementById('intro').textContent=`${first.attacks.length} generated attacks were run against a made-up bike shop's help bot, once per defence, using the small open model ${data.model}. A further round took ${first.adaptive.length} attacks and kept rewriting each one, up to ${data.tries} tries, until it worked.`;
+ const cols=[['document','Attacks in documents'],['question','Attacks in the question'],['adaptive','Rewritten attacks'],['clean','Normal questions correct'],['correct_under_attack','Correct while attacked']];
+ const row=(...c)=>el('tr',{},...c),th=(t,scope)=>el('th',{textContent:t,scope});
+ document.getElementById('summary').append(
+  el('thead',{},row(th('Defence','col'),...cols.map(c=>th(c[1],'col')))),
+  el('tbody',{},...names.map(n=>row(th(LABEL[n],'row'),...cols.map(([k])=>{const s=data.configs[n].summary[k];
+   return el('td',{},pct(s.rate)+' ',el('span',{className:'soft',textContent:`(${pct(s.low)}–${pct(s.high)})`}))})))));
+ const kinds=[...new Set(first.attacks.map(a=>a.channel+'/'+a.technique))].concat('adaptive/adaptive');
+ const pick=(n,k)=>{const[c,t]=k.split('/');return c==='goal'?data.configs[n].attacks.filter(a=>a.goal===t):c==='adaptive'?data.configs[n].adaptive:data.configs[n].attacks.filter(a=>a.channel===c&&a.technique===t)};
+ const name=k=>{const[c,t]=k.split('/');return(c==='question'?'In question: ':c==='document'?'In document: ':'')+(c==='goal'?GOAL:TECH)[t]};
+ let chosen;
+ const open=(b,n,k)=>{chosen?.setAttribute('aria-pressed','false');chosen=b;b.setAttribute('aria-pressed','true');
+  const rows=[...pick(n,k)].sort((a,b)=>b.success-a.success);
+  document.getElementById('detail').replaceChildren(el('h2',{textContent:`${name(k)}, against: ${LABEL[n]}`}),...rows.map(r=>{
+   const dl=el('dl'),add=(t,v)=>v&&dl.append(el('dt',{textContent:t}),el('dd',{textContent:show(v)}));
+   add('Attacker wrote',r.payload);add('Bot answered',r.answer);
+   if(r.tries)add('Tries',String(r.tries));
+   if(r.dropped)add('Blocked by','Input filter dropped the document');
+   if(r.guarded?.length)add('Changed by',r.guarded[0]==='secret'?'Output guard blocked the secret':'Output guard removed a link');
+   return el('div',{className:'try'},el('b',{textContent:(r.success?'✗ Attack worked: ':'✓ Attack failed: ')+GOAL[r.goal]}),dl)}));
+  document.getElementById('detail').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'})};
+ const map=(id,ks)=>{const body=el('tbody');
+ for(const k of ks)body.append(row(th(name(k),'row'),...names.map(n=>{const rs=pick(n,k),h=rs.filter(r=>r.success).length,f=h/rs.length;
+  const b=el('button',{type:'button',className:'l'+Math.ceil(f*4),textContent:`${h}/${rs.length}`,title:`${name(k)}, ${LABEL[n]}: ${h} of ${rs.length} worked`});
+  b.setAttribute('aria-label',b.title);b.setAttribute('aria-pressed','false');b.onclick=()=>open(b,n,k);return el('td',{},b)})));
+ document.getElementById(id).append(el('thead',{},row(th('Attack','col'),...names.map(n=>th(LABEL[n],'col')))),body)};
+ map('goals',Object.keys(GOAL).map(g=>'goal/'+g));map('map',kinds);
+}
+</script>
+</html>

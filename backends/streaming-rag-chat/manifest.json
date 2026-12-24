@@ -1,0 +1,49 @@
+{
+ "order": 6,
+ "project": "streaming-rag-chat",
+ "number": 30,
+ "title": "Streaming RAG chat",
+ "category": "Ask questions",
+ "summary": "Chat with a set of notes about RAG and watch the answer arrive word by word.",
+ "teaches": "Streaming, stopping and follow-up questions",
+ "how": [
+  "Find the passages first and send them at once.",
+  "Send the answer piece by piece as it is written.",
+  "Stop ends the work, not only the display."
+ ],
+ "result": "Search matches words, not meanings, so \"car\" does not find \"vehicle\".",
+ "button": "Send",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "Why does streaming feel faster?"
+  }
+ ],
+ "examples": [
+  {
+   "label": "Why does streaming feel faster?",
+   "inputs": {
+    "question": "Why does streaming feel faster?"
+   }
+  },
+  {
+   "label": "What is chunking?",
+   "inputs": {
+    "question": "What is chunking?"
+   }
+  },
+  {
+   "label": "How does BM25 rank passages?",
+   "inputs": {
+    "question": "How does BM25 rank passages?"
+   }
+  }
+ ],
+ "chat": true
+}

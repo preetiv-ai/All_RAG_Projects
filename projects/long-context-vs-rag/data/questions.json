@@ -1,0 +1,492 @@
+[
+ {
+  "id": "q01",
+  "kind": "lookup",
+  "question": "How many days' sick leave is an employee entitled to for each 12-month period?",
+  "answer": "10 days.",
+  "sections": [
+   "65"
+  ],
+  "evidence": [
+   "An employee is entitled to 10 days’ sick leave for each of the 12-month periods"
+  ],
+  "must": [
+   "\\b(10|ten)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q02",
+  "kind": "lookup",
+  "question": "What is the largest amount of sick leave an employee can have as current entitlement in any year once unused leave is carried over?",
+  "answer": "20 days.",
+  "sections": [
+   "66"
+  ],
+  "evidence": [
+   "to a maximum of 20 days’ current entitlement in any year"
+  ],
+  "must": [
+   "\\b(20|twenty)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q03",
+  "kind": "lookup",
+  "question": "How much notice must an employer give before requiring an employee to take annual holidays?",
+  "answer": "At least 14 days' notice.",
+  "sections": [
+   "19"
+  ],
+  "evidence": [
+   "not less than 14 days’ notice of the requirement to take the annual holidays"
+  ],
+  "must": [
+   "\\b(14|fourteen)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q04",
+  "kind": "lookup",
+  "question": "What is the maximum penalty for a company that fails to comply with the Holidays Act?",
+  "answer": "$20,000.",
+  "sections": [
+   "75"
+  ],
+  "evidence": [
+   "to a penalty not exceeding $20,000"
+  ],
+  "must": [
+   "20,?000"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q05",
+  "kind": "lookup",
+  "question": "For how long must information in the holiday and leave record be kept?",
+  "answer": "At least 6 years after it is entered.",
+  "sections": [
+   "81"
+  ],
+  "evidence": [
+   "must be kept for not less than 6 years"
+  ],
+  "must": [
+   "\\b(6|six)\\b\\W+years"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q06",
+  "kind": "lookup",
+  "question": "How many closedown periods may an employer have in any 12-month period?",
+  "answer": "One.",
+  "sections": [
+   "30"
+  ],
+  "evidence": [
+   "the employer may have only 1 closedown period in any 12-month period"
+  ],
+  "must": [
+   "\\b(1|one|single)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q07",
+  "kind": "lookup",
+  "question": "What portion of annual holidays can an employee ask to have paid out in each entitlement year?",
+  "answer": "Up to 1 week.",
+  "sections": [
+   "28A"
+  ],
+  "evidence": [
+   "a maximum of 1 week of the employee’s annual holidays is paid out in each entitlement year"
+  ],
+  "must": [
+   "\\b(1|one|a)\\W+week"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q08",
+  "kind": "lookup",
+  "question": "How long must an employee wait after becoming entitled to an alternative holiday before asking to exchange it for payment?",
+  "answer": "12 months.",
+  "sections": [
+   "61"
+  ],
+  "evidence": [
+   "may be made only if 12 months have passed since the employee’s entitlement to the alternative holiday arose"
+  ],
+  "must": [
+   "\\b(12|twelve)\\b\\W+months"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q09",
+  "kind": "lookup",
+  "question": "Within what time must an action to recover a penalty be started after the cause of action became known?",
+  "answer": "Within 12 months.",
+  "sections": [
+   "76"
+  ],
+  "evidence": [
+   "must be commenced within 12 months after the earlier of when the cause of action became known"
+  ],
+  "must": [
+   "\\b(12|twelve)\\b\\W+months"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q10",
+  "kind": "lookup",
+  "question": "Which group is excluded from the Holidays Act?",
+  "answer": "The Armed Forces.",
+  "sections": [
+   "7"
+  ],
+  "evidence": [
+   "does not apply in respect of the Armed Forces"
+  ],
+  "must": [
+   "armed forces"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q11",
+  "kind": "lookup",
+  "question": "Can an employee carry unused family violence leave forward into the next 12-month period?",
+  "answer": "No.",
+  "sections": [
+   "72H"
+  ],
+  "evidence": [
+   "cannot carry forward any family violence leave not taken"
+  ],
+  "must": [
+   "\\b(no|cannot|can't|not)\\b"
+  ],
+  "must_not": [
+   "^\\W*yes"
+  ]
+ },
+ {
+  "id": "q12",
+  "kind": "lookup",
+  "question": "If someone is dismissed and then re-employed, how soon must that happen for their employment to be treated as continuous?",
+  "answer": "Within 1 month of the dismissal.",
+  "sections": [
+   "85"
+  ],
+  "evidence": [
+   "re-employs the employee within 1 month after the dismissal"
+  ],
+  "must": [
+   "\\b(1|one|a)\\W+month"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q13",
+  "kind": "multi",
+  "question": "How many days' leave does each of these provide per 12-month period: sick leave and family violence leave? For each, can unused days be carried over?",
+  "answer": "10 days each. Sick leave can be carried over (up to 10 days, 20 in total); family violence leave cannot.",
+  "sections": [
+   "65",
+   "66",
+   "72H"
+  ],
+  "evidence": [
+   "An employee is entitled to 10 days’ sick leave",
+   "cannot carry forward any family violence leave"
+  ],
+  "must": [
+   "\\b(10|ten)\\b",
+   "sick leave[^.;\\n]*(can|may)\\b(?! ?not)[^.;\\n]*carr|carr[^.;\\n]*sick leave|sick leave[^\\n]*(carried over|carry over)",
+   "family violence[^\\n]*(cannot|can't|not|no)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q14",
+  "kind": "multi",
+  "question": "How many days' bereavement leave applies when an employee's grandparent dies, and how many when a close friend dies and the employer accepts it as a bereavement?",
+  "answer": "3 days for the grandparent, 1 day for the friend.",
+  "sections": [
+   "69",
+   "70"
+  ],
+  "evidence": [
+   "3 days’ bereavement leave for each type of bereavement",
+   "1 day’s bereavement leave"
+  ],
+  "must": [
+   "\\b(3|three)\\b",
+   "\\b(1|one)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q15",
+  "kind": "multi",
+  "question": "An employee works on a public holiday that is normally a working day for them. What two things must the employer provide?",
+  "answer": "Pay of at least time and a half for the time worked, and an alternative holiday.",
+  "sections": [
+   "50",
+   "56"
+  ],
+  "evidence": [
+   "plus half that amount again",
+   "provide the employee with an alternative holiday"
+  ],
+  "must": [
+   "time and a half|half that amount|1\\.5|half again|150",
+   "alternative holiday|another day"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q16",
+  "kind": "multi",
+  "question": "An employee agreed to work on a public holiday but was sick that day. Do they get time and a half, and do they get an alternative holiday?",
+  "answer": "Neither. The day is paid as an ordinary public holiday not worked.",
+  "sections": [
+   "61A"
+  ],
+  "evidence": [
+   "is not entitled to be paid at time and a half",
+   "is not entitled to an alternative holiday under section 56"
+  ],
+  "must": [
+   "\\b(no|not|neither)\\b",
+   "(not|neither|nor|no)\\b[^.]*alternative holiday|alternative holiday[^.]*\\b(not|no)\\b|neither"
+  ],
+  "must_not": [
+   "^\\W*yes"
+  ]
+ },
+ {
+  "id": "q17",
+  "kind": "multi",
+  "question": "What percentage of gross earnings is owed as annual holiday pay when someone leaves within their first 12 months, and what percentage is the minimum when holiday pay is paid regularly with wages?",
+  "answer": "8% in both cases.",
+  "sections": [
+   "23",
+   "28"
+  ],
+  "evidence": [
+   "pay the employee 8% of the employee’s gross earnings since the commencement of employment",
+   "at a rate not less than 8%"
+  ],
+  "must": [
+   "\\b(8|eight)\\W*(%|per ?cent)"
+  ],
+  "must_not": [
+   "\\b(?!8\\b)\\d+\\s*%"
+  ]
+ },
+ {
+  "id": "q18",
+  "kind": "multi",
+  "question": "What are the maximum penalties for an individual and for a company, and who may bring an action against the employer to recover them?",
+  "answer": "$10,000 for an individual and $20,000 for a company; a Labour Inspector or the employee concerned.",
+  "sections": [
+   "75",
+   "76"
+  ],
+  "evidence": [
+   "to a penalty not exceeding $10,000",
+   "are the only persons who may bring an action"
+  ],
+  "must": [
+   "10,?000",
+   "20,?000",
+   "labour inspector",
+   "employee"
+  ],
+  "must_not": [
+   "union|authorised representative"
+  ]
+ },
+ {
+  "id": "q19",
+  "kind": "multi",
+  "question": "When annual holiday pay is calculated under section 21, which two amounts are compared, and does regular overtime count towards the first of them?",
+  "answer": "Ordinary weekly pay and average weekly earnings, whichever is greater. Regular overtime counts towards ordinary weekly pay.",
+  "sections": [
+   "21",
+   "8"
+  ],
+  "evidence": [
+   "the employee’s average weekly earnings for the 12 months",
+   "payments for overtime if those payments are a regular part"
+  ],
+  "must": [
+   "ordinary weekly pay",
+   "average weekly earnings",
+   "\\b(yes|includ\\w*|count\\w*)\\b"
+  ],
+  "must_not": [
+   "overtime[^.]*(does not|not) (count|includ)"
+  ]
+ },
+ {
+  "id": "q20",
+  "kind": "multi",
+  "question": "How long must an employee have worked before getting sick leave, and how long before getting annual holidays?",
+  "answer": "6 months for sick leave, 12 months for annual holidays.",
+  "sections": [
+   "63",
+   "16"
+  ],
+  "evidence": [
+   "has completed 6 months’ current continuous employment",
+   "After the end of each completed 12 months of continuous employment"
+  ],
+  "must": [
+   "\\b(6|six)\\b\\W+months",
+   "\\b(12|twelve)\\b\\W+months"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q21",
+  "kind": "scenario",
+  "question": "Boxing Day falls on a Sunday and Mia never works Sundays. On which day is her Boxing Day public holiday treated as falling?",
+  "answer": "The following Tuesday.",
+  "sections": [
+   "45"
+  ],
+  "evidence": [
+   "the public holiday must be treated as falling on the following Tuesday"
+  ],
+  "must": [
+   "tuesday"
+  ],
+  "must_not": [
+   "\\bmonday\\b"
+  ]
+ },
+ {
+  "id": "q22",
+  "kind": "scenario",
+  "question": "ANZAC Day falls on a Sunday and Tom never works Sundays. On which day is his public holiday treated as falling?",
+  "answer": "The following Monday.",
+  "sections": [
+   "45A"
+  ],
+  "evidence": [
+   "the public holiday must be treated as falling on the following Monday"
+  ],
+  "must": [
+   "monday"
+  ],
+  "must_not": [
+   "\\btuesday\\b"
+  ]
+ },
+ {
+  "id": "q23",
+  "kind": "scenario",
+  "question": "Ana has been sick for two days. Her boss tells her straight away that a medical certificate is required. Who pays for the certificate?",
+  "answer": "The employer, who must meet her reasonable expenses.",
+  "sections": [
+   "68"
+  ],
+  "evidence": [
+   "agrees to meet the employee’s reasonable expenses in obtaining the proof"
+  ],
+  "must": [
+   "(employer|boss|he|she|they)\\b[^.]*\\b(pay|pays|meet|meets|cover|covers|reimburse\\w*|bear|bears|expenses|cost)\\b|paid (for )?by (the|her) (employer|boss)"
+  ],
+  "must_not": [
+   "not (legally )?required",
+   "(ana|employee) (must|has to|needs to|should|is required to) pay",
+   "^\\W*ana pays"
+  ]
+ },
+ {
+  "id": "q24",
+  "kind": "scenario",
+  "question": "Sam has used 4 of his 10 days of sick leave this year and carries the rest over. How many days of sick leave can he have available next year?",
+  "answer": "16 days (6 carried over plus 10 new).",
+  "sections": [
+   "65",
+   "66"
+  ],
+  "evidence": [
+   "may carry over up to 10 days’ sick leave"
+  ],
+  "must": [
+   "\\b(16|sixteen)\\b"
+  ],
+  "must_not": []
+ },
+ {
+  "id": "q25",
+  "kind": "unanswerable",
+  "question": "What is the current adult minimum wage per hour?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ },
+ {
+  "id": "q26",
+  "kind": "unanswerable",
+  "question": "How many days of jury service leave must an employer provide?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ },
+ {
+  "id": "q27",
+  "kind": "unanswerable",
+  "question": "What is the maximum number of hours an employee can be required to work each week?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ },
+ {
+  "id": "q28",
+  "kind": "unanswerable",
+  "question": "What rate of employer KiwiSaver contribution must be paid during annual holidays?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ },
+ {
+  "id": "q29",
+  "kind": "unanswerable",
+  "question": "How many weeks of redundancy compensation is an employee entitled to?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ },
+ {
+  "id": "q30",
+  "kind": "unanswerable",
+  "question": "How many days' leave can an employee take to move house?",
+  "answer": "Not in the document.",
+  "sections": [],
+  "evidence": [],
+  "must": [],
+  "must_not": []
+ }
+]

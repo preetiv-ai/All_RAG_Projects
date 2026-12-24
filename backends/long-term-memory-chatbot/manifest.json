@@ -1,0 +1,68 @@
+{
+ "order": 7,
+ "project": "long-term-memory-chatbot",
+ "number": 36,
+ "title": "Long-term memory chatbot",
+ "category": "Ask questions",
+ "summary": "Tell it something, close the app, come back another day and ask.",
+ "teaches": "Memory across conversations",
+ "how": [
+  "Pick facts about you out of each message.",
+  "Replace old facts when they change.",
+  "Recall by meaning, and say so when it does not know."
+ ],
+ "result": "Memories are saved in a file on the computer running this app.",
+ "button": "Send",
+ "writers": [
+  "claude"
+ ],
+ "fields": [
+  {
+   "name": "message",
+   "label": "Message",
+   "type": "text"
+  }
+ ],
+ "examples": [
+  {
+   "label": "I live in Napier and my sister Moana is allergic to peanuts.",
+   "inputs": {
+    "message": "I live in Napier and my sister Moana is allergic to peanuts."
+   }
+  },
+  {
+   "label": "I moved to Wellington yesterday.",
+   "inputs": {
+    "message": "I moved to Wellington yesterday."
+   }
+  },
+  {
+   "label": "Where do I live?",
+   "inputs": {
+    "message": "Where do I live?"
+   }
+  }
+ ],
+ "chat": true,
+ "actions": [
+  {
+   "label": "Jump ahead a week",
+   "inputs": {
+    "action": "week"
+   }
+  },
+  {
+   "label": "Jump ahead six months",
+   "inputs": {
+    "action": "half-year"
+   }
+  },
+  {
+   "label": "Erase all memories",
+   "inputs": {
+    "action": "erase"
+   },
+   "confirm": "Erase everything the chatbot remembers?"
+  }
+ ]
+}

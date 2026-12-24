@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAG projects</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%2300463c'/%3E%3Cpath d='M3 5h10M3 8h10M3 11h6' stroke='%23e6f5c8' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the tool</a>
+<nav aria-label="Tools">
+  <div class="brand">
+    <a href="#/">RAG projects</a>
+    <button type="button" id="menu" aria-expanded="false" aria-controls="tools">Tools</button>
+  </div>
+  <div id="tools">
+    <label for="filter">Find a tool</label>
+    <input id="filter" type="search" autocomplete="off" placeholder="PDF, code, Māori">
+    <div id="list"></div>
+  </div>
+</nav>
+<main id="main" tabindex="-1"><p class="loading">Loading the tools</p></main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

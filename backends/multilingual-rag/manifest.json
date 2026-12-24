@@ -1,0 +1,87 @@
+{
+ "order": 5,
+ "project": "multilingual-rag",
+ "number": 31,
+ "title": "English and te reo Māori RAG",
+ "category": "Ask questions",
+ "summary": "Ask in English or te reo Māori and search documents in both.",
+ "teaches": "One meaning space for two languages",
+ "how": [
+  "Work out which language the question is in.",
+  "Search both languages with a small model trained on Māori.",
+  "Quote the closest sentence as it was written."
+ ],
+ "result": "Right article in the top six for 22 of 25 English questions and 20 of 25 Māori ones.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "Which stars are Matariki?"
+  },
+  {
+   "name": "documents",
+   "label": "Search in",
+   "type": "select",
+   "options": [
+    [
+     "both",
+     "Both languages"
+    ],
+    [
+     "en",
+     "English documents"
+    ],
+    [
+     "mi",
+     "Māori documents"
+    ]
+   ]
+  },
+  {
+   "name": "answer",
+   "label": "Written answer in",
+   "type": "select",
+   "options": [
+    [
+     "auto",
+     "The language of the question"
+    ],
+    [
+     "en",
+     "English"
+    ],
+    [
+     "mi",
+     "Te reo Māori"
+    ]
+   ],
+   "writer": true
+  }
+ ],
+ "examples": [
+  {
+   "label": "Which march did Whina Cooper lead in 1975?",
+   "inputs": {
+    "question": "Which march did Whina Cooper lead in 1975?"
+   }
+  },
+  {
+   "label": "Which stars are Matariki?",
+   "inputs": {
+    "question": "Which stars are Matariki?"
+   }
+  },
+  {
+   "label": "Ko wai te tangata tuatahi i piki i a Maunga Everest?",
+   "inputs": {
+    "question": "Ko wai te tangata tuatahi i piki i a Maunga Everest?"
+   }
+  }
+ ]
+}

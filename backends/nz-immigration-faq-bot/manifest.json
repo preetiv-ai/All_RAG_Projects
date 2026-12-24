@@ -1,0 +1,48 @@
+{
+ "order": 1,
+ "project": "nz-immigration-faq-bot",
+ "number": 17,
+ "title": "NZ visa rules bot",
+ "category": "Ask questions",
+ "summary": "Ask about New Zealand visa rules and get the official law that answers.",
+ "teaches": "Hybrid search with a reranker",
+ "how": [
+  "Keyword search and meaning search each pick 25 passages of law.",
+  "Their rankings are merged.",
+  "A second model rereads the best ones and puts the closest first."
+ ],
+ "result": "Three off-topic test questions were correctly left unanswered.",
+ "button": "Ask",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "question",
+   "label": "Your question",
+   "type": "text",
+   "placeholder": "How long is an NZeTA valid for?"
+  }
+ ],
+ "examples": [
+  {
+   "label": "Which countries don't need a visa to visit New Zealand?",
+   "inputs": {
+    "question": "Which countries don't need a visa to visit New Zealand?"
+   }
+  },
+  {
+   "label": "How long is an NZeTA valid for?",
+   "inputs": {
+    "question": "How long is an NZeTA valid for?"
+   }
+  },
+  {
+   "label": "Do children need their own visa application?",
+   "inputs": {
+    "question": "Do children need their own visa application?"
+   }
+  }
+ ]
+}

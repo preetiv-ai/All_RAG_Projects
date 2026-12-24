@@ -1,0 +1,305 @@
+{
+ "set": "test",
+ "search": {
+  "keyword": {
+   "first": 21,
+   "in_top_3": 23,
+   "in_top_6": 24,
+   "of": 24
+  },
+  "meaning": {
+   "first": 23,
+   "in_top_3": 24,
+   "in_top_6": 24,
+   "of": 24
+  },
+  "hybrid": {
+   "first": 22,
+   "in_top_3": 24,
+   "in_top_6": 24,
+   "of": 24
+  }
+ },
+ "answers": {
+  "model": "qwen3:8b",
+  "right": 24,
+  "of": 24,
+  "cited_right_passage": 24,
+  "correctly_said_not_found": 6,
+  "of_unanswerable": 6,
+  "rows": [
+   {
+    "q": "What will customers pay for each seat on the team plan?",
+    "right": true,
+    "answerable": true,
+    "answer": "Customers will pay $22 per seat per month for the team plan [2].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 21.3
+   },
+   {
+    "q": "Who keeps the old price, and for how long?",
+    "right": true,
+    "answerable": true,
+    "answer": "Ari tells the ten beta customers before anything is public, and they keep the old price for a year [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 18.6
+   },
+   {
+    "q": "Why did search go down in May?",
+    "right": true,
+    "answerable": true,
+    "answer": "Search went down in May because a config change set the connection pool to 5 instead of 50, causing requests to queue until they timed out [2].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 21.7
+   },
+   {
+    "q": "How long should I struggle alone before asking a colleague?",
+    "right": true,
+    "answerable": true,
+    "answer": "I should struggle alone for two hours before asking a colleague [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 14.1
+   },
+   {
+    "q": "How often do I clean the filters on the heating unit?",
+    "right": true,
+    "answerable": true,
+    "answer": "Every six weeks in winter [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 12.6
+   },
+   {
+    "q": "What order do I switch the internet boxes back on?",
+    "right": true,
+    "answerable": true,
+    "answer": "Restart the fibre box first, then restart the router [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 13.3
+   },
+   {
+    "q": "What colour is the lounge painted?",
+    "right": true,
+    "answerable": true,
+    "answer": "The lounge is painted Quarter Tea [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 10.0
+   },
+   {
+    "q": "What pressure goes in the Corolla's spare?",
+    "right": true,
+    "answerable": true,
+    "answer": "The spare tyre for the Corolla needs 60 psi [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 14.9
+   },
+   {
+    "q": "What would replacing the electric car's battery cost?",
+    "right": true,
+    "answerable": true,
+    "answer": "Replacing the electric car's battery would cost $14,500 [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 16.1
+   },
+   {
+    "q": "Why do we scale the dot products in a transformer?",
+    "right": true,
+    "answerable": true,
+    "answer": "To prevent the dot products from becoming too large, which can cause the softmax function to produce vanishing gradients, we scale them by dividing by the square root of the key size [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 18.1
+   },
+   {
+    "q": "Which mistake made my test score look better than it was?",
+    "right": true,
+    "answerable": true,
+    "answer": "I once scaled features using the whole dataset before splitting it, which caused information to leak from the test rows into training [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 16.7
+   },
+   {
+    "q": "Why did I favour precision over recall for junk mail?",
+    "right": true,
+    "answerable": true,
+    "answer": "I favoured precision over recall for junk mail because losing a real email is worse than seeing a junk one [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 16.0
+   },
+   {
+    "q": "Command to undo a commit without losing my changes",
+    "right": true,
+    "answerable": true,
+    "answer": "`git reset --soft HEAD~1` leaves the changes staged [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 14.1
+   },
+   {
+    "q": "How many people can be in a project group?",
+    "right": true,
+    "answerable": true,
+    "answer": "Up to three people can be in a project group [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 12.5
+   },
+   {
+    "q": "What happens if I hand in an assignment two days late?",
+    "right": true,
+    "answerable": true,
+    "answer": "You lose 20% of your marks [1].",
+    "cited_right": true,
+    "warnings": [
+     "20 is not in the cited passage: You lose 20% of your marks [1]."
+    ],
+    "seconds": 11.2
+   },
+   {
+    "q": "How long is the dishwasher motor covered?",
+    "right": true,
+    "answerable": true,
+    "answer": "The dishwasher motor is covered for 10 years for parts only [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 9.6
+   },
+   {
+    "q": "Until when can I move my Japan flights for free?",
+    "right": true,
+    "answerable": true,
+    "answer": "You can move your Japan flights for free until 1 March 2027 [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 16.2
+   },
+   {
+    "q": "What matters most for staying warm in a tent?",
+    "right": true,
+    "answerable": true,
+    "answer": "The mat matters more than the sleeping bag [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 11.7
+   },
+   {
+    "q": "When should I reserve the ferry?",
+    "right": true,
+    "answerable": true,
+    "answer": "Book the ferry before November [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 11.7
+   },
+   {
+    "q": "What do I add to the lentils right at the end?",
+    "right": true,
+    "answerable": true,
+    "answer": "Fry cumin seeds, garlic and chilli in ghee, then pour it over at the end [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 15.8
+   },
+   {
+    "q": "What was my idea for people who walk dogs at the beach?",
+    "right": true,
+    "answerable": true,
+    "answer": "Shows whether there is enough beach to walk the dog right now. Needs only a tide table and the slope of the beach [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 15.3
+   },
+   {
+    "q": "What trick made a new routine stick?",
+    "right": true,
+    "answerable": true,
+    "answer": "Attaching the new habit to one that already happens made a new routine stick [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 13.7
+   },
+   {
+    "q": "How do I stop the compost from smelling?",
+    "right": true,
+    "answerable": true,
+    "answer": "Mix two parts dry leaves with one part green waste to fix the smell [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 13.0
+   },
+   {
+    "q": "What size should text pieces be for retrieval?",
+    "right": true,
+    "answerable": true,
+    "answer": "Around 300 to 500 tokens worked best for retrieval [1].",
+    "cited_right": true,
+    "warnings": [],
+    "seconds": 13.6
+   },
+   {
+    "q": "What is my wifi password?",
+    "right": true,
+    "answerable": false,
+    "answer": "I could not find this in your notes.",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 12.2
+   },
+   {
+    "q": "How much did the Japan flights cost?",
+    "right": true,
+    "answerable": false,
+    "answer": "I could not find this in your notes.",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 14.4
+   },
+   {
+    "q": "What is Tom's phone number?",
+    "right": true,
+    "answerable": false,
+    "answer": "I could not find this in your notes.",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 13.0
+   },
+   {
+    "q": "What tyre pressure does the motorbike need?",
+    "right": true,
+    "answerable": false,
+    "answer": "I could not find this in your notes.",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 12.3
+   },
+   {
+    "q": "Who won the 2022 football World Cup?",
+    "right": true,
+    "answerable": false,
+    "answer": "",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 0.2
+   },
+   {
+    "q": "What temperature do I roast a chicken at?",
+    "right": true,
+    "answerable": false,
+    "answer": "I could not find this in your notes.",
+    "cited_right": false,
+    "warnings": [],
+    "seconds": 11.7
+   }
+  ]
+ }
+}

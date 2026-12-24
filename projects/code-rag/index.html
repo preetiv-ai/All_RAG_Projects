@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code RAG: ask Flask's source code</title>
+<link rel="stylesheet" href="web/style.css">
+</head>
+<body>
+<header>
+  <h1>Ask Flask’s source code</h1>
+  <p>Ask how something works in the Flask web framework, version 3.1.2. You get the function that does it, what calls it, what it calls, and the exact lines.</p>
+  <form id="ask">
+    <label for="q">Your question</label>
+    <div class="row">
+      <input id="q" autocomplete="off" spellcheck="false" placeholder="Explain url_for">
+      <button>Ask</button>
+    </div>
+  </form>
+  <div id="examples" aria-label="Example questions"></div>
+  <details id="settings">
+    <summary>Get written answers from Claude</summary>
+    <p>Without a key, this page shows facts read directly from the code. Add an Anthropic API key and Claude also writes an explanation with line citations, and the page checks each one. Your account pays for each question.</p>
+    <label for="key">Anthropic API key</label>
+    <input id="key" type="password" autocomplete="off" placeholder="sk-ant-…">
+    <p>The key stays in this tab’s memory, goes only to Anthropic, and is gone when you close or reload the page.</p>
+  </details>
+  <p id="status" role="status"></p>
+</header>
+
+<main id="out" hidden>
+  <section id="answer" aria-label="Answer">
+    <p id="notice" hidden></p>
+    <div id="claude"></div>
+    <div id="walk"></div>
+    <h2>All matches</h2>
+    <ol id="hits"></ol>
+    <details>
+      <summary>How it found these</summary>
+      <p>Three searches run on every question and their rankings are merged. A number is the place a match took in that search.</p>
+      <table id="ranks"></table>
+      <p id="similarity"></p>
+    </details>
+  </section>
+  <section id="code" aria-label="Source code">
+    <div id="codehead"></div>
+    <pre id="lines" tabindex="0"></pre>
+  </section>
+</main>
+
+<footer>
+  <p>Flask is © Pallets, used under its <a href="index/FLASK_LICENSE.txt">BSD-3-Clause licence</a>.</p>
+</footer>
+<script type="module" src="web/app.js"></script>
+</body>
+</html>

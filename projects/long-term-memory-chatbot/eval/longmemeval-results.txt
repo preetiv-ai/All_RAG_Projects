@@ -1,0 +1,30 @@
+single-session-user (40)
+  message/meaning      any right session in top 5 100.0%   every right session in top 5 100.0%
+  message/full         any right session in top 5 100.0%   every right session in top 5 100.0%
+  sentence/meaning     any right session in top 5 100.0%   every right session in top 5 100.0%
+  sentence/full        any right session in top 5 100.0%   every right session in top 5 100.0%
+multi-session (40)
+  message/meaning      any right session in top 5 100.0%   every right session in top 5  82.5%
+  message/full         any right session in top 5 100.0%   every right session in top 5  87.5%
+  sentence/meaning     any right session in top 5 100.0%   every right session in top 5  92.5%
+  sentence/full        any right session in top 5 100.0%   every right session in top 5  92.5%
+knowledge-update (40)
+  message/meaning      any right session in top 5  97.5%   every right session in top 5  97.5%
+  message/full         any right session in top 5 100.0%   every right session in top 5 100.0%
+  sentence/meaning     any right session in top 5 100.0%   every right session in top 5 100.0%
+  sentence/full        any right session in top 5 100.0%   every right session in top 5 100.0%
+temporal-reasoning (40)
+  message/meaning      any right session in top 5  92.5%   every right session in top 5  70.0%
+  message/full         any right session in top 5  97.5%   every right session in top 5  77.5%
+  sentence/meaning     any right session in top 5  95.0%   every right session in top 5  82.5%
+  sentence/full        any right session in top 5  95.0%   every right session in top 5  87.5%
+single-session-preference (30)
+  message/meaning      any right session in top 5  96.7%   every right session in top 5  96.7%
+  message/full         any right session in top 5  96.7%   every right session in top 5  96.7%
+  sentence/meaning     any right session in top 5  93.3%   every right session in top 5  93.3%
+  sentence/full        any right session in top 5  93.3%   every right session in top 5  93.3%
+all (190)
+  message/meaning      any right session in top 5  97.4%   every right session in top 5  88.9%
+  message/full         any right session in top 5  98.9%   every right session in top 5  92.1%
+  sentence/meaning     any right session in top 5  97.9%   every right session in top 5  93.7%
+  sentence/full        any right session in top 5  97.9%   every right session in top 5  94.7%

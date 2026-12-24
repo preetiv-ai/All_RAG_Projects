@@ -1,0 +1,34 @@
+{
+  "full": {
+    "bias": -5.898860299208222,
+    "weights": {
+      "missing_words": 1.1168605358865653,
+      "missing_pairs": 2.25753284623002,
+      "missing_numbers": 1.105337644846919,
+      "missing_names": 0.8066125442770177,
+      "log_length": 0.7488525120079926,
+      "log_entailment": -0.2442934042344283,
+      "log_contradiction": 0.1327271639767849
+    },
+    "threshold": 0.2797540091218042
+  },
+  "lexical": {
+    "bias": -5.987150109901284,
+    "weights": {
+      "missing_words": 2.1079308785890487,
+      "missing_pairs": 2.333870505291345,
+      "missing_numbers": 1.58928991460134,
+      "missing_names": 0.8857305732880367,
+      "log_length": 0.7076139216183247
+    },
+    "threshold": 0.2634266280317747
+  },
+  "nli": {
+    "bias": -3.224533768520195,
+    "weights": {
+      "log_entailment": -0.39912141591777606,
+      "log_contradiction": 0.0602326749083962
+    },
+    "threshold": 0.18107026889472394
+  }
+}

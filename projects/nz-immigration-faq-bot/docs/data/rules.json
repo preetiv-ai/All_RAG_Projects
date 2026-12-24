@@ -1,0 +1,40 @@
+{
+  "disclaimer": "Not legal or immigration advice. This is an independent student project, not Immigration New Zealand. Check the official source before you act.",
+  "min_score": -8,
+  "advice_patterns": [
+    "\\bshould i\\b",
+    "\\bwill (i|my|they|inz)\\b.*\\b(get|be|approve|approved|accept|accepted|decline|declined|reject|rejected|granted)\\b",
+    "\\b(my|our) (chance|chances|odds|likelihood)\\b",
+    "\\bam i (eligible|likely|allowed|able)\\b",
+    "\\bdo i (qualify|meet)\\b",
+    "\\bbest visa\\b",
+    "\\b(appeal|deport|deported|deportation|overstay|overstayed|overstaying|unlawful|unlawfully|section 61)\\b",
+    "\\b(criminal record|conviction|convicted)\\b",
+    "\\b(was|been|got|get) (declined|refused|rejected)\\b"
+  ],
+  "advice_notice": "This depends on your own situation, which this bot can't assess. For advice about your case, use a licensed immigration adviser or a lawyer. By law, most people who give New Zealand immigration advice must be licensed or exempt.",
+  "advice_link": {
+    "label": "Immigration Advisers Authority",
+    "url": "https://www.iaa.govt.nz/"
+  },
+  "not_found": "I couldn't find an answer to that in the immigration law I hold. I don't have current fees, processing times or the requirements for each visa. Try different words, or look on the official site.",
+  "not_found_link": {
+    "label": "Immigration New Zealand",
+    "url": "https://www.immigration.govt.nz/"
+  },
+  "weak_score": 0,
+  "weak_notice": "This is the closest text I found, but it may not answer your question.",
+  "gap_patterns": [
+    "\\bhow much\\b",
+    "\\b(cost|costs|price|fee|fees)\\b",
+    "\\bprocessing times?\\b",
+    "\\bhow long\\b.*\\b(process|processed|processing|decision|approve|approved|take|takes)\\b",
+    "\\b(latest|current|new) (rule|rules|policy|policies|changes)\\b"
+  ],
+  "gap_notice": "I don't have current fees, processing times or policy updates. Look those up on the official site.",
+  "expand": {
+    "nzeta": "ETA (electronic travel authority)",
+    "e-?visa": "online visa application",
+    "overstay(?:ed|ing|er|ers)?": "stay in New Zealand unlawfully after visa expiry"
+  }
+}

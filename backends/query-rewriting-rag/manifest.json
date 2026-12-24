@@ -1,0 +1,91 @@
+{
+ "order": 10,
+ "project": "query-rewriting-rag",
+ "number": 28,
+ "title": "Query-rewriting RAG",
+ "category": "Improve and test RAG",
+ "summary": "Turn a follow-up such as \"what about for kids?\" into a question a search can use.",
+ "teaches": "Conversation-aware search",
+ "how": [
+  "Give the model the last few messages.",
+  "Ask it for one question that stands on its own.",
+  "Search with that instead of what was typed."
+ ],
+ "result": "A relevant passage reached the top five for 44.7% of 436 follow-ups, up from 39.0%.",
+ "button": "Rewrite and search",
+ "writers": [
+  "claude",
+  "local"
+ ],
+ "fields": [
+  {
+   "name": "domain",
+   "label": "Topic",
+   "type": "select",
+   "options": [
+    [
+     "govt",
+     "US government sites"
+    ],
+    [
+     "cloud",
+     "IBM Cloud docs"
+    ],
+    [
+     "fiqa",
+     "Personal finance"
+    ],
+    [
+     "clapnq",
+     "Wikipedia"
+    ]
+   ]
+  },
+  {
+   "name": "previous",
+   "label": "Earlier question",
+   "type": "text"
+  },
+  {
+   "name": "reply",
+   "label": "Earlier answer",
+   "type": "textarea",
+   "rows": 3
+  },
+  {
+   "name": "question",
+   "label": "Follow-up question",
+   "type": "text"
+  }
+ ],
+ "examples": [
+  {
+   "label": "what did he do?",
+   "inputs": {
+    "domain": "clapnq",
+    "previous": "name the viceroy at the time of quit india movement",
+    "reply": "The Viceroy at the time of the Quit India Movement was Lord Linlithgow. ",
+    "question": "what did he do?"
+   }
+  },
+  {
+   "label": "opposition leader for the movement",
+   "inputs": {
+    "domain": "clapnq",
+    "previous": "what did he do?",
+    "reply": "He had a significant role in the suppression of the Quit India Movement, which brought India into World War II without consultation with Indian nationalists, which led to their anger. The British had the support of his council. He brought India into World War ",
+    "question": "opposition leader for the movement"
+   }
+  },
+  {
+   "label": "Celts",
+   "inputs": {
+    "domain": "clapnq",
+    "previous": "archaeological discoveries and colonialists",
+    "reply": "The archaeological discoveries helped to shaped the way European colonialists identified with the artifacts and the ancient people who made them . For instance, colonial Europe 's mission in Egypt was able to bring the glory and magnificence of ancient Egypt c",
+    "question": "Celts"
+   }
+  }
+ ],
+ "replay": true
+}

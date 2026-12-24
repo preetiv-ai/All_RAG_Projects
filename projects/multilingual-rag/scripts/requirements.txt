@@ -1,0 +1,8 @@
+numpy
+onnx
+onnxruntime
+pyarrow
+safetensors
+tokenizers
+torch
+transformers

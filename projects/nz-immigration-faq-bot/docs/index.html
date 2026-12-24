@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NZ visa rules: ask and check the source</title>
+<meta name="description" content="Ask about New Zealand visa rules and get answers cited to the official text. Not legal advice.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%230b5a4a'/><path d='M8 9h16v11H15l-5 4v-4H8z' fill='white'/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/app.js"></script>
+</head>
+<body>
+<p id="disclaimer" role="note">Not legal or immigration advice.</p>
+<main>
+  <header id="intro">
+    <h1>Ask about New Zealand visa rules</h1>
+    <p>Every answer links to the official text it came from, so you can check it.</p>
+    <div id="samples"></div>
+  </header>
+  <section id="log" aria-live="polite"></section>
+</main>
+<footer>
+  <form id="form">
+    <label for="q" class="sr">Your question</label>
+    <input id="q" autocomplete="off" maxlength="400" placeholder="Ask a question" required>
+    <button id="send" disabled>Ask</button>
+  </form>
+  <div class="bar">
+    <span id="status">Loading</span>
+    <details id="settings">
+      <summary>Answer settings: <span id="mode">Source text only</span></summary>
+      <div class="panel">
+        <label for="key">Claude API key (optional)</label>
+        <input id="key" type="password" autocomplete="off" placeholder="sk-ant-">
+        <p>With a key, Claude writes the answer in plain English and cites each fact. Your question and the matching passages go to Anthropic, and each answer is charged to your account. The key stays in this tab and is gone when you close it.</p>
+        <p id="corpus"></p>
+      </div>
+    </details>
+  </div>
+</footer>
+</body>
+</html>

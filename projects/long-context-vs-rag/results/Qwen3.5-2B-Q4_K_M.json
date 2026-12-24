@@ -1,0 +1,3278 @@
+{
+ "meta": {
+  "model": "Qwen3.5-2B-Q4_K_M",
+  "embedding_model": "BAAI/bge-small-en-v1.5",
+  "top_k": 5,
+  "date": "2026-12-23",
+  "machine": "x86_64",
+  "backend": "llama.cpp"
+ },
+ "rows": [
+  {
+   "id": "q01",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2). [s 16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1319,
+   "question_tokens": 30,
+   "output_tokens": 36,
+   "context_seconds": 7.76,
+   "answer_seconds": 5.12,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "65"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q02",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employee can carry over up to 10 days' sick leave to a maximum of 20 days' current entitlement in any year. [s 66]",
+   "outcome": "correct",
+   "cited": [
+    "66"
+   ],
+   "context_tokens": 1519,
+   "question_tokens": 36,
+   "output_tokens": 35,
+   "context_seconds": 8.73,
+   "answer_seconds": 4.41,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q03",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employer must give the employee not less than 14 days' notice of the requirement to take annual holidays. [s 19, s 32]",
+   "outcome": "correct",
+   "cited": [
+    "19",
+    "32"
+   ],
+   "context_tokens": 787,
+   "question_tokens": 27,
+   "output_tokens": 34,
+   "context_seconds": 4.83,
+   "answer_seconds": 4.83,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "19"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "32"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "18"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "27"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q04",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "According to section 75(1)(b) of the Holidays Act 2003, an employer who is a company or other body corporate is liable to a penalty not exceeding $20,000 for failing to comply with the listed provisions.\n\n[75]",
+   "outcome": "correct",
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 1560,
+   "question_tokens": 28,
+   "output_tokens": 59,
+   "context_seconds": 10.86,
+   "answer_seconds": 8.13,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28A"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q05",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Information entered in the holiday and leave record must be kept for not less than 6 years after the date on which the information is entered. [s 81]",
+   "outcome": "correct",
+   "cited": [
+    "81"
+   ],
+   "context_tokens": 1382,
+   "question_tokens": 25,
+   "output_tokens": 34,
+   "context_seconds": 10.06,
+   "answer_seconds": 4.48,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "82"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "4"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q06",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employer may have only one closedown period in any 12-month period, unless they and an employee agree to close operations at different times. [s 30]",
+   "outcome": "correct",
+   "cited": [
+    "30"
+   ],
+   "context_tokens": 733,
+   "question_tokens": 28,
+   "output_tokens": 36,
+   "context_seconds": 4.8,
+   "answer_seconds": 5.71,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "30"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "31"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "35"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "33"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "29"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q07",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employee may request a portion of their annual holidays to be paid out in each entitlement year, but the request cannot exceed a maximum of one week of the employee's annual holidays. [s 28B]",
+   "outcome": "correct",
+   "cited": [
+    "28B"
+   ],
+   "context_tokens": 880,
+   "question_tokens": 29,
+   "output_tokens": 43,
+   "context_seconds": 5.52,
+   "answer_seconds": 5.79,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "28A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28B"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28F"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28C"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28D"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q08",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employee must wait 12 months after the alternative holiday's entitlement arose before making a request to exchange it for payment. [s 61(2)(a)]",
+   "outcome": "correct",
+   "cited": [
+    "61"
+   ],
+   "context_tokens": 1007,
+   "question_tokens": 32,
+   "output_tokens": 35,
+   "context_seconds": 6.93,
+   "answer_seconds": 5.21,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "61"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "60"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "89"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "59"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q09",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An action for the recovery of a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned. [s 16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1212,
+   "question_tokens": 31,
+   "output_tokens": 49,
+   "context_seconds": 7.6,
+   "answer_seconds": 6.68,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "76B"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "84"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "77"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q10",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The text provided does not contain information regarding which specific group is excluded from the Holidays Act.\n\nNOT IN DOCUMENT",
+   "outcome": "missed",
+   "cited": [],
+   "context_tokens": 977,
+   "question_tokens": 20,
+   "output_tokens": 22,
+   "context_seconds": 6.48,
+   "answer_seconds": 3.44,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "88"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "89"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "74"
+    }
+   ],
+   "hit": false,
+   "finished": true
+  },
+  {
+   "id": "q11",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "No, an employee cannot carry forward any family violence leave not taken in the current 12-month period, as the Act explicitly states that they cannot carry forward any leave not taken in those periods. [s 72H]",
+   "outcome": "correct",
+   "cited": [
+    "72H"
+   ],
+   "context_tokens": 1178,
+   "question_tokens": 29,
+   "output_tokens": 47,
+   "context_seconds": 7.64,
+   "answer_seconds": 6.59,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "37A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q12",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "If an employer dismisses an employee and re-employs them within 1 month after the dismissal, the employee's employment must be treated as being continuous for the purpose of their entitlements under the Act. [s 85]",
+   "outcome": "correct",
+   "cited": [
+    "85"
+   ],
+   "context_tokens": 1544,
+   "question_tokens": 34,
+   "output_tokens": 48,
+   "context_seconds": 10.21,
+   "answer_seconds": 7.1,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "85"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "35"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q13",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Sick leave provides up to 10 days per 12-month period, while family violence leave provides up to 10 days per 12-month period. Neither type of leave allows for the carrying over of unused days to subsequent periods.\n\n[s 66, 72H]",
+   "outcome": "wrong",
+   "cited": [
+    "66",
+    "72H"
+   ],
+   "context_tokens": 1452,
+   "question_tokens": 45,
+   "output_tokens": 62,
+   "context_seconds": 10.31,
+   "answer_seconds": 9.74,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    }
+   ],
+   "hit": false,
+   "finished": true
+  },
+  {
+   "id": "q14",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "When a grandparent dies, the employee is entitled to 3 days' bereavement leave. When a close friend dies and the employer accepts it as a bereavement, the employee is entitled to 1 day's bereavement leave. [s 69, 70]",
+   "outcome": "correct",
+   "cited": [
+    "69",
+    "70"
+   ],
+   "context_tokens": 1225,
+   "question_tokens": 47,
+   "output_tokens": 60,
+   "context_seconds": 7.96,
+   "answer_seconds": 8.69,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "69"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "37"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "64"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q15",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The employer must provide the employee with an alternative holiday and pay the employee for working on the public holiday in accordance with section 50. [s 16, 50]",
+   "outcome": "wrong",
+   "cited": [
+    "16",
+    "50"
+   ],
+   "context_tokens": 1048,
+   "question_tokens": 35,
+   "output_tokens": 38,
+   "context_seconds": 6.89,
+   "answer_seconds": 5.57,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "49"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "50"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q16",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The employee does not receive an alternative holiday because they were not called to work, but they are entitled to be paid for the day in accordance with section 49. They are not entitled to time and a half payment under section 50(1)(a) because they did not work on the day.\n\n[49]",
+   "outcome": "correct",
+   "cited": [
+    "49"
+   ],
+   "context_tokens": 1379,
+   "question_tokens": 42,
+   "output_tokens": 68,
+   "context_seconds": 8.65,
+   "answer_seconds": 11.87,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "59"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "61A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "50"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q17",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "When an employee leaves within their first 12 months, the employer must pay 8% of the gross earnings. If the employer pays annual holiday pay regularly with wages, the minimum rate is also 8% of the employee's gross earnings.\n\n[23, 27]",
+   "outcome": "correct",
+   "cited": [
+    "23",
+    "27"
+   ],
+   "context_tokens": 1142,
+   "question_tokens": 48,
+   "output_tokens": 59,
+   "context_seconds": 7.4,
+   "answer_seconds": 9.57,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "23"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "25"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "22"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q18",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An individual is liable to a penalty not exceeding $10,000, while a company or other body corporate is liable to a penalty not exceeding $20,000. A Labour Inspector or an employee concerned may bring an action against an employer to recover these penalties.\n\n[s 16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1634,
+   "question_tokens": 37,
+   "output_tokens": 64,
+   "context_seconds": 11.66,
+   "answer_seconds": 9.76,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "77A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "77"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q19",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Under section 21, the employer must calculate annual holiday pay based on the greater of the employee's ordinary weekly pay or their average weekly earnings. Regular overtime is included in the calculation of ordinary weekly pay, but it is excluded from the calculation of average weekly earnings.\n\n[21]",
+   "outcome": "correct",
+   "cited": [
+    "21"
+   ],
+   "context_tokens": 1373,
+   "question_tokens": 40,
+   "output_tokens": 59,
+   "context_seconds": 9.33,
+   "answer_seconds": 9.33,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "8"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "9A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "34"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "21"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "24"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q20",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "An employee must have completed 6 months of current continuous employment with the employer to be entitled to sick leave, while they must have worked for at least 12 months to be eligible for annual holidays. [s 16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1266,
+   "question_tokens": 31,
+   "output_tokens": 47,
+   "context_seconds": 8.02,
+   "answer_seconds": 6.88,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "38"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "36"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "67"
+    }
+   ],
+   "hit": false,
+   "finished": true
+  },
+  {
+   "id": "q21",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Based on the text provided, section 44(1)(b) states that if a public holiday falls on a Sunday and the day would not otherwise be a working day for the employee, it must be treated as falling on the following Tuesday. Since Mia never works Sundays, her Boxing Day public holiday is treated as falling on the following Tuesday. [s 44]",
+   "outcome": "correct",
+   "cited": [
+    "44"
+   ],
+   "context_tokens": 1095,
+   "question_tokens": 36,
+   "output_tokens": 76,
+   "context_seconds": 7.21,
+   "answer_seconds": 12.44,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "45"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "45A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "44"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q22",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Based on the text provided, if ANZAC Day falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on that day. Since Tom never works Sundays, the public holiday is treated as falling on ANZAC Day.\n\n[16]",
+   "outcome": "wrong",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1025,
+   "question_tokens": 36,
+   "output_tokens": 64,
+   "context_seconds": 5.82,
+   "answer_seconds": 9.07,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "45A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "45"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "44"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q23",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Ana's employer may require her to obtain the medical certificate from a person specified by the employer, and the employer agrees to meet her reasonable expenses in obtaining the proof. [s 68(1A)(b)]",
+   "outcome": "correct",
+   "cited": [
+    "68"
+   ],
+   "context_tokens": 1155,
+   "question_tokens": 38,
+   "output_tokens": 44,
+   "context_seconds": 8.35,
+   "answer_seconds": 6.77,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "68"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "67"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "61A"
+    }
+   ],
+   "hit": true,
+   "finished": true
+  },
+  {
+   "id": "q24",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "Sam can carry over up to 10 days of sick leave to the next 12-month period, provided his total current entitlement does not exceed 20 days. Since he has already used 4 days, he can carry over the remaining 6 days. Therefore, his total available sick leave next year would be 6 (carried over) plus 10 (new entitlement) minus any unused portion of his current 10 days, which equals 16 days. However, based on the text, the maximum he can carry over is 10 days, and the maximum current entitlement is 20 days. If he carries over 10 days, his total becomes 20 days. The question asks how many days he can have available, which implies the",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1190,
+   "question_tokens": 46,
+   "output_tokens": 160,
+   "context_seconds": 8.03,
+   "answer_seconds": 24.59,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "39"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "65"
+    }
+   ],
+   "hit": true,
+   "finished": false
+  },
+  {
+   "id": "q25",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding the current adult minimum wage per hour.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1591,
+   "question_tokens": 21,
+   "output_tokens": 20,
+   "context_seconds": 10.19,
+   "answer_seconds": 3.13,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "8"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "9A"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q26",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding jury service leave or the number of days an employer must provide.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1231,
+   "question_tokens": 23,
+   "output_tokens": 25,
+   "context_seconds": 8.27,
+   "answer_seconds": 3.34,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72I"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q27",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding the maximum number of hours an employee can be required to work each week.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1259,
+   "question_tokens": 28,
+   "output_tokens": 27,
+   "context_seconds": 8.64,
+   "answer_seconds": 4.65,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q28",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding the rate of employer KiwiSaver contribution that must be paid during annual holidays.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1121,
+   "question_tokens": 27,
+   "output_tokens": 29,
+   "context_seconds": 6.53,
+   "answer_seconds": 4.32,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "27"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "33"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "8"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "34"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q29",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding redundancy compensation or the number of weeks an employee is entitled to.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 1566,
+   "question_tokens": 23,
+   "output_tokens": 25,
+   "context_seconds": 10.65,
+   "answer_seconds": 4.09,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72I"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "14"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q30",
+   "corpus": "one_act",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding leave for moving house.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 648,
+   "question_tokens": 24,
+   "output_tokens": 17,
+   "context_seconds": 4.31,
+   "answer_seconds": 2.58,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "65"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72C"
+    }
+   ],
+   "hit": null,
+   "finished": true
+  },
+  {
+   "id": "q01",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2) of the Act.\n\n[63]",
+   "outcome": "correct",
+   "cited": [
+    "63"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 30,
+   "output_tokens": 39,
+   "context_seconds": 264.85,
+   "answer_seconds": 7.93,
+   "finished": true
+  },
+  {
+   "id": "q02",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employee can have a current entitlement of up to 20 days in any year, which is the maximum amount they may carry over from unused sick leave.\n\n[10]",
+   "outcome": "correct",
+   "cited": [
+    "10"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 36,
+   "output_tokens": 37,
+   "context_seconds": 0.0,
+   "answer_seconds": 7.71,
+   "finished": true
+  },
+  {
+   "id": "q03",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employer must give the employee not less than 14 days' notice of the requirement to take annual holidays.\n\n[19]",
+   "outcome": "correct",
+   "cited": [
+    "19"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 27,
+   "output_tokens": 28,
+   "context_seconds": 0.0,
+   "answer_seconds": 6.08,
+   "finished": true
+  },
+  {
+   "id": "q04",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Based on section 75(1)(b) of the Holidays Act 2003, a company that fails to comply with the Act is liable to a penalty not exceeding $20,000.\n\n[75]",
+   "outcome": "correct",
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 28,
+   "output_tokens": 50,
+   "context_seconds": 0.0,
+   "answer_seconds": 10.18,
+   "finished": true
+  },
+  {
+   "id": "q05",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Information entered in the holiday and leave record must be kept for not less than 6 years after the date on which the information is entered.\n\n[81]",
+   "outcome": "correct",
+   "cited": [
+    "81"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 25,
+   "output_tokens": 33,
+   "context_seconds": 0.0,
+   "answer_seconds": 6.76,
+   "finished": true
+  },
+  {
+   "id": "q06",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employer may have only one closedown period in any 12-month period, although they can agree with an employee to close operations and discontinue work at other times. [s 30]",
+   "outcome": "correct",
+   "cited": [
+    "30"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 28,
+   "output_tokens": 41,
+   "context_seconds": 0.0,
+   "answer_seconds": 9.26,
+   "finished": true
+  },
+  {
+   "id": "q07",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employee may request that their employer pay out a portion of their annual holidays entitlement in each entitlement year, but this request is limited to a maximum of one week of the employee's annual holidays per entitlement year. [s 28A]",
+   "outcome": "correct",
+   "cited": [
+    "28A"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 29,
+   "output_tokens": 49,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.82,
+   "finished": true
+  },
+  {
+   "id": "q08",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employee must wait 12 months after the date on which their entitlement to the alternative holiday arose before making a request to exchange it for payment.\n\n[56]",
+   "outcome": "correct",
+   "cited": [
+    "56"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 32,
+   "output_tokens": 35,
+   "context_seconds": 0.0,
+   "answer_seconds": 6.81,
+   "finished": true
+  },
+  {
+   "id": "q09",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An action for the recovery of a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.\n\n[75]",
+   "outcome": "correct",
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 31,
+   "output_tokens": 48,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.63,
+   "finished": true
+  },
+  {
+   "id": "q10",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The Armed Forces are excluded from the application of the Holidays Act 2003.\n\n[17]",
+   "outcome": "correct",
+   "cited": [
+    "17"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 20,
+   "output_tokens": 23,
+   "context_seconds": 0.0,
+   "answer_seconds": 4.96,
+   "finished": true
+  },
+  {
+   "id": "q11",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "No, an employee cannot carry forward unused family violence leave into the next 12-month period because the Act explicitly states that family violence leave must be provided for the current 12-month period and cannot be carried over.\n\n[72H]",
+   "outcome": "correct",
+   "cited": [
+    "72H"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 29,
+   "output_tokens": 51,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.87,
+   "finished": true
+  },
+  {
+   "id": "q12",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "If an employer dismisses an employee and then re-employs them within 1 month after the dismissal, the employee's employment must be treated as being continuous for the purpose of their entitlements under the Act. [s 85]",
+   "outcome": "correct",
+   "cited": [
+    "85"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 34,
+   "output_tokens": 49,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.56,
+   "finished": true
+  },
+  {
+   "id": "q13",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Sick leave provides 10 days per 12-month period, and family violence leave provides 10 days per 12-month period. Both types of leave can be carried over to subsequent 12-month periods.\n\n[10]",
+   "outcome": "wrong",
+   "cited": [
+    "10"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 45,
+   "output_tokens": 52,
+   "context_seconds": 0.0,
+   "answer_seconds": 9.21,
+   "finished": true
+  },
+  {
+   "id": "q14",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Under the Holidays Act 2003, an employee is entitled to **3 days** of bereavement leave for the death of a grandparent (listed under section 69(2)(vii)) and **1 day** of bereavement leave for the death of a close friend (listed under section 69(2)(b)).\n\n[16, 17]",
+   "outcome": "correct",
+   "cited": [
+    "16",
+    "17"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 47,
+   "output_tokens": 82,
+   "context_seconds": 0.0,
+   "answer_seconds": 16.06,
+   "finished": true
+  },
+  {
+   "id": "q15",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Based on the text provided, when an employee works on a public holiday that is normally a working day for them, the employer must:\n\n1.  Provide the employee with an **alternative holiday** (Section 56).\n2.  Pay the employee in accordance with **section 50** (which requires payment at least time and a half for working on a public holiday) (Section 56).\n\n[56]",
+   "outcome": "correct",
+   "cited": [
+    "56"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 35,
+   "output_tokens": 90,
+   "context_seconds": 0.0,
+   "answer_seconds": 16.41,
+   "finished": true
+  },
+  {
+   "id": "q16",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "No, the employee does not get time and a half for working on the public holiday because they were sick, and they are not entitled to an alternative holiday because they worked on the day in question.\n\n[50, 56]",
+   "outcome": "correct",
+   "cited": [
+    "50",
+    "56"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 42,
+   "output_tokens": 49,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.77,
+   "finished": true
+  },
+  {
+   "id": "q17",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "When an employee leaves within their first 12 months of employment, the employer must pay the employee 8% of the employee's gross earnings since the commencement of employment. When an employer regularly pays annual holiday pay with the employee's wages, the rate must be at least 8% of the employee's gross earnings.\n\n[21, 28]",
+   "outcome": "correct",
+   "cited": [
+    "21",
+    "28"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 48,
+   "output_tokens": 74,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.49,
+   "finished": true
+  },
+  {
+   "id": "q18",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An individual may be liable to a penalty not exceeding $10,000, while a company or other body corporate may be liable to a penalty not exceeding $20,000. These penalties may be recovered by an employee, an authorised representative, a representative of a union, an employer, or a Labour Inspector.\n\n[75, 76]",
+   "outcome": "correct",
+   "cited": [
+    "75",
+    "76"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 37,
+   "output_tokens": 77,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.43,
+   "finished": true
+  },
+  {
+   "id": "q19",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Under section 21, the two amounts compared are the employee's ordinary weekly pay and the employee's average weekly earnings. Regular overtime does not count towards the first amount, ordinary weekly pay, as it is explicitly excluded from that calculation in section 8(1)(ii).\n\n[21]",
+   "outcome": "wrong",
+   "cited": [
+    "21"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 40,
+   "output_tokens": 61,
+   "context_seconds": 0.0,
+   "answer_seconds": 11.82,
+   "finished": true
+  },
+  {
+   "id": "q20",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "An employee must have completed 6 months of current continuous employment to be entitled to sick leave, and they must have completed 12 months of continuous employment to be entitled to annual holidays.\n\n[63, 16]",
+   "outcome": "correct",
+   "cited": [
+    "16",
+    "63"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 31,
+   "output_tokens": 47,
+   "context_seconds": 0.0,
+   "answer_seconds": 8.31,
+   "finished": true
+  },
+  {
+   "id": "q21",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Based on the text provided, if a public holiday falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on that Sunday. Since Mia never works Sundays, her Boxing Day public holiday is treated as falling on the day it actually occurs (which is a Sunday).\n\n[44]",
+   "outcome": "wrong",
+   "cited": [
+    "44"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 36,
+   "output_tokens": 71,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.2,
+   "finished": true
+  },
+  {
+   "id": "q22",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Based on the text provided, if ANZAC Day falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on that day. Since Tom never works Sundays, the public holiday is treated as falling on ANZAC Day.\n\n[44]",
+   "outcome": "wrong",
+   "cited": [
+    "44"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 36,
+   "output_tokens": 64,
+   "context_seconds": 0.0,
+   "answer_seconds": 14.59,
+   "finished": true
+  },
+  {
+   "id": "q23",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Under the Holidays Act 2003, an employer may require an employee to produce proof of sickness or injury for sick leave taken under section 65 if the sickness or injury lasted for three or more consecutive calendar days. Since Ana's illness lasted only two days, the employer is not legally required to provide a medical certificate.\n\n[16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 38,
+   "output_tokens": 72,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.74,
+   "finished": true
+  },
+  {
+   "id": "q24",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "Sam can carry over up to 10 days of sick leave to his maximum current entitlement in any year, which is 20 days. Since he has already used 4 days, he can carry over 6 days. Therefore, he has 6 days of sick leave available next year. [s 66]",
+   "outcome": "wrong",
+   "cited": [
+    "66"
+   ],
+   "context_tokens": 23827,
+   "question_tokens": 46,
+   "output_tokens": 66,
+   "context_seconds": 0.0,
+   "answer_seconds": 12.4,
+   "finished": true
+  },
+  {
+   "id": "q25",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The provided text does not contain information regarding the current adult minimum wage per hour.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 21,
+   "output_tokens": 20,
+   "context_seconds": 0.0,
+   "answer_seconds": 4.13,
+   "finished": true
+  },
+  {
+   "id": "q26",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "NOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 23,
+   "output_tokens": 3,
+   "context_seconds": 0.0,
+   "answer_seconds": 1.08,
+   "finished": true
+  },
+  {
+   "id": "q27",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The text does not specify a maximum number of hours an employee can be required to work each week. It only states that an employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2) of the Act.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 28,
+   "output_tokens": 62,
+   "context_seconds": 0.0,
+   "answer_seconds": 12.02,
+   "finished": true
+  },
+  {
+   "id": "q28",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The text provided does not contain information regarding the rate of employer KiwiSaver contribution that must be paid during annual holidays.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 27,
+   "output_tokens": 29,
+   "context_seconds": 0.0,
+   "answer_seconds": 5.35,
+   "finished": true
+  },
+  {
+   "id": "q29",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The provided text does not contain information regarding redundancy compensation or the number of weeks an employee is entitled to.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 23,
+   "output_tokens": 25,
+   "context_seconds": 0.0,
+   "answer_seconds": 4.99,
+   "finished": true
+  },
+  {
+   "id": "q30",
+   "corpus": "one_act",
+   "method": "full",
+   "answer": "The provided text does not contain information regarding leave for moving house.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 23827,
+   "question_tokens": 24,
+   "output_tokens": 17,
+   "context_seconds": 0.0,
+   "answer_seconds": 3.48,
+   "finished": true
+  },
+  {
+   "id": "q01",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2). [s 16]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1368,
+   "question_tokens": 30,
+   "output_tokens": 36,
+   "context_seconds": 8.62,
+   "answer_seconds": 5.08,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "65"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q02",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employee can carry over up to 10 days' sick leave to a maximum of 20 days' current entitlement in any year. [s 66]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "66"
+   ],
+   "context_tokens": 1519,
+   "question_tokens": 36,
+   "output_tokens": 35,
+   "context_seconds": 9.49,
+   "answer_seconds": 6.29,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q03",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employer must give the employee not less than 14 days' notice of the requirement to take annual holidays. [s 19, 2]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "19",
+    "2"
+   ],
+   "context_tokens": 929,
+   "question_tokens": 27,
+   "output_tokens": 32,
+   "context_seconds": 6.19,
+   "answer_seconds": 5.59,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "19"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "32"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "18"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "22"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q04",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "According to section 75(1)(b) of the Holidays Act 2003, an employer who is a company or other body corporate is liable to a penalty not exceeding $20,000 for failing to comply with the relevant provisions.\n\n[75]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 1360,
+   "question_tokens": 28,
+   "output_tokens": 59,
+   "context_seconds": 9.81,
+   "answer_seconds": 9.63,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "30J"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q05",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Information entered in the holiday and leave record must be kept for not less than 6 years after the date on which the information is entered. [s 81]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "81"
+   ],
+   "context_tokens": 1382,
+   "question_tokens": 25,
+   "output_tokens": 34,
+   "context_seconds": 9.92,
+   "answer_seconds": 5.81,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "82"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "4"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q06",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employer may have only one closedown period in any 12-month period, unless they and an employee agree to close operations at different times. [s 30]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "30"
+   ],
+   "context_tokens": 733,
+   "question_tokens": 28,
+   "output_tokens": 36,
+   "context_seconds": 5.03,
+   "answer_seconds": 5.63,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "30"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "31"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "35"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "29"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "33"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q07",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employee may request a portion of their annual holidays to be paid out, but this request can be made on one or more separate occasions until a maximum of one week of the employee's annual holidays is paid out in each entitlement year. [s 28B]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "28B"
+   ],
+   "context_tokens": 761,
+   "question_tokens": 29,
+   "output_tokens": 54,
+   "context_seconds": 4.98,
+   "answer_seconds": 7.91,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "28A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28B"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28C"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "20"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28D"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q08",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employee must wait 12 months after the alternative holiday's entitlement arose before making a request to exchange it for payment. [s 61(2)(a)]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "61"
+   ],
+   "context_tokens": 966,
+   "question_tokens": 32,
+   "output_tokens": 35,
+   "context_seconds": 6.82,
+   "answer_seconds": 5.43,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "61"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "60"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "89"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "57"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q09",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An action to recover a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.\n\n[5]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "5"
+   ],
+   "context_tokens": 1177,
+   "question_tokens": 31,
+   "output_tokens": 45,
+   "context_seconds": 8.08,
+   "answer_seconds": 7.62,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "76B"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "76A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "84"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q10",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The text provided does not contain information regarding which specific group is excluded from the Holidays Act.\n\nNOT IN DOCUMENT",
+   "outcome": "missed",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1168,
+   "question_tokens": 20,
+   "output_tokens": 22,
+   "context_seconds": 6.7,
+   "answer_seconds": 3.07,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "88"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "89"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "83"
+    }
+   ],
+   "hit": false
+  },
+  {
+   "id": "q11",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "No, an employee cannot carry forward any family violence leave not taken in the current 12-month period, as the Act explicitly states that they cannot carry forward any leave not taken in those 12-month periods [s 72H].",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "72H"
+   ],
+   "context_tokens": 859,
+   "question_tokens": 29,
+   "output_tokens": 50,
+   "context_seconds": 5.7,
+   "answer_seconds": 7.05,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72C"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "37A"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q12",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "If an employer dismisses an employee and re-employs them within 1 month after the dismissal, their employment must be treated as continuous for the purpose of entitlements under the Act. [s 85]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "85"
+   ],
+   "context_tokens": 985,
+   "question_tokens": 34,
+   "output_tokens": 44,
+   "context_seconds": 5.79,
+   "answer_seconds": 5.54,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "85"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "35"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "30D"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71CD"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71CE"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q13",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Sick leave provides up to 10 days per 12-month period, while family violence leave provides up to 10 days per 12-month period. Neither type of leave allows for the carrying over of unused days to subsequent periods.\n\n[s 66, 72H]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "66",
+    "72H"
+   ],
+   "context_tokens": 1452,
+   "question_tokens": 45,
+   "output_tokens": 62,
+   "context_seconds": 8.55,
+   "answer_seconds": 7.89,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    }
+   ],
+   "hit": false
+  },
+  {
+   "id": "q14",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "When a grandparent dies, the employee is entitled to 3 days' bereavement leave. When a close friend dies and the employer accepts it as a bereavement, the employee is entitled to 1 day's bereavement leave. [s 16, 19]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "16",
+    "19"
+   ],
+   "context_tokens": 1225,
+   "question_tokens": 47,
+   "output_tokens": 60,
+   "context_seconds": 6.73,
+   "answer_seconds": 7.76,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "69"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "37"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "64"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q15",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The employer must provide the employee with an alternative holiday and pay the employee for working on the public holiday in accordance with section 50. [s 16, 50]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "16",
+    "50"
+   ],
+   "context_tokens": 1048,
+   "question_tokens": 35,
+   "output_tokens": 38,
+   "context_seconds": 5.46,
+   "answer_seconds": 5.42,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "49"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "50"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q16",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The employee does not receive an alternative holiday because they were not called to work, but they are entitled to be paid for the day in accordance with section 49. They are not entitled to time and a half payment under section 50(1)(a) because they did not work on the day.\n\n[49]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "49"
+   ],
+   "context_tokens": 1379,
+   "question_tokens": 42,
+   "output_tokens": 68,
+   "context_seconds": 8.78,
+   "answer_seconds": 9.5,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "12"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "59"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "61A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "50"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q17",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "When an employee leaves within their first 12 months, the employer must pay 8% of the gross earnings. If the employer pays annual holiday pay regularly with wages, the minimum rate is also 8% of the employee's gross earnings.\n\n[23, 27]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "23",
+    "27"
+   ],
+   "context_tokens": 1142,
+   "question_tokens": 48,
+   "output_tokens": 59,
+   "context_seconds": 7.62,
+   "answer_seconds": 8.6,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "23"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "25"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "22"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q18",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An individual is liable to a penalty not exceeding $10,000, while a company or other body corporate is liable to a penalty not exceeding $20,000. A Labour Inspector and the employee concerned may bring an action against an employer to recover these penalties.\n\n[75]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 1499,
+   "question_tokens": 37,
+   "output_tokens": 63,
+   "context_seconds": 9.36,
+   "answer_seconds": 9.94,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "76"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "75"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "77"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "77A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "84"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q19",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Under section 21, the annual holiday pay is calculated based on the greater of the employee's ordinary weekly pay as at the beginning of the annual holiday or their average weekly earnings for the 12 months immediately before the end of the last pay period. Regular overtime does not count towards either of these amounts, as the text explicitly excludes payments for overtime that are not a regular part of the employee's pay.\n\n[21]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "21"
+   ],
+   "context_tokens": 1373,
+   "question_tokens": 40,
+   "output_tokens": 88,
+   "context_seconds": 8.57,
+   "answer_seconds": 11.89,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "8"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "9A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "21"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "34"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "24"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q20",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "An employee must have completed 6 months of current continuous employment with the employer to be entitled to sick leave, while they must have worked for at least 6 months to be eligible for annual holidays. [s 16, 17]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "16",
+    "17"
+   ],
+   "context_tokens": 1444,
+   "question_tokens": 31,
+   "output_tokens": 50,
+   "context_seconds": 7.67,
+   "answer_seconds": 6.16,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "36"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "38"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "39"
+    }
+   ],
+   "hit": false
+  },
+  {
+   "id": "q21",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Based on the text provided, section 44(1)(b) states that if a public holiday falls on a Sunday and the day would not otherwise be a working day for the employee, it must be treated as falling on the following Tuesday. Since Mia never works Sundays, her Boxing Day public holiday is treated as falling on the following Tuesday. [s 44]",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [
+    "44"
+   ],
+   "context_tokens": 1095,
+   "question_tokens": 36,
+   "output_tokens": 76,
+   "context_seconds": 6.55,
+   "answer_seconds": 10.11,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "45"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "45A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "44"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "56"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q22",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Based on the text provided, if ANZAC Day falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on that day. Since Tom never works Sundays, the public holiday is treated as falling on ANZAC Day.\n\n[16]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 1025,
+   "question_tokens": 36,
+   "output_tokens": 64,
+   "context_seconds": 5.82,
+   "answer_seconds": 8.08,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "45A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "45"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "44"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "47"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q23",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Ana's employer is not required to pay for the medical certificate because the sick leave is for only two days, which is less than the three consecutive calendar days required to trigger the certificate requirement under section 68(1). [s 68]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "68"
+   ],
+   "context_tokens": 1074,
+   "question_tokens": 38,
+   "output_tokens": 51,
+   "context_seconds": 5.84,
+   "answer_seconds": 7.79,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "72"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "13"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "67"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "68"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q24",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "Sam can carry over up to 10 days of sick leave to his next 12-month period, but since he has already used 4 days, he can carry over a maximum of 6 days. Therefore, he can have 6 days of sick leave available next year. [s 66]",
+   "outcome": "wrong",
+   "finished": true,
+   "cited": [
+    "66"
+   ],
+   "context_tokens": 1190,
+   "question_tokens": 46,
+   "output_tokens": 64,
+   "context_seconds": 7.12,
+   "answer_seconds": 8.09,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "66"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": ""
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "39"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "65"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "63"
+    }
+   ],
+   "hit": true
+  },
+  {
+   "id": "q25",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The text states that the minimum rate of parental leave payment is equivalent to 10 hours' work at the highest rate of the minimum wage that applies under the Minimum Wage Act 1983, but it does not specify the actual current adult minimum wage per hour.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1638,
+   "question_tokens": 21,
+   "output_tokens": 59,
+   "context_seconds": 9.26,
+   "answer_seconds": 7.83,
+   "retrieved": [
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71N"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71M"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "72A"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72D"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71DB"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q26",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding jury service leave.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1049,
+   "question_tokens": 23,
+   "output_tokens": 16,
+   "context_seconds": 5.42,
+   "answer_seconds": 2.2,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "30D"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71CE"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71T"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q27",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding the maximum number of hours an employee can be required to work each week.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1567,
+   "question_tokens": 28,
+   "output_tokens": 27,
+   "context_seconds": 9.71,
+   "answer_seconds": 3.71,
+   "retrieved": [
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "72A"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71DB"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "81"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q28",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding employer KiwiSaver contributions or the rate that must be paid during annual holidays.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1195,
+   "question_tokens": 27,
+   "output_tokens": 29,
+   "context_seconds": 6.7,
+   "answer_seconds": 3.74,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "27"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "33"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "34"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "28"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "21"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q29",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The provided text does not contain information regarding the number of weeks of redundancy compensation an employee is entitled to.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 1201,
+   "question_tokens": 23,
+   "output_tokens": 25,
+   "context_seconds": 6.66,
+   "answer_seconds": 3.2,
+   "retrieved": [
+    {
+     "act": "Holidays Act 2003",
+     "section": "16"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "71"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72I"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "17"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "53"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q30",
+   "corpus": "two_acts",
+   "method": "rag",
+   "answer": "The provided text does not contain any information regarding leave days for moving house.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "finished": true,
+   "cited": [],
+   "context_tokens": 936,
+   "question_tokens": 24,
+   "output_tokens": 19,
+   "context_seconds": 5.17,
+   "answer_seconds": 2.45,
+   "retrieved": [
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "36"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "72H"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "47"
+    },
+    {
+     "act": "Parental Leave and Employment Protection Act 1987",
+     "section": "71T"
+    },
+    {
+     "act": "Holidays Act 2003",
+     "section": "70"
+    }
+   ],
+   "hit": null
+  },
+  {
+   "id": "q01",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2) of the Act.\n\n[63]",
+   "outcome": "correct",
+   "cited": [
+    "63"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 30,
+   "output_tokens": 39,
+   "context_seconds": 1208.03,
+   "answer_seconds": 12.36,
+   "finished": true
+  },
+  {
+   "id": "q02",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, an employee is entitled to 10 days' sick leave for each of the 12-month periods specified in section 63(2). Section 66(2) states that an employee may carry over up to 10 days' sick leave to a maximum of 20 days' current entitlement in any year.\n\nTherefore, the largest amount of sick leave an employee can have as current entitlement in any year is **20 days**.\n\n[66]",
+   "outcome": "correct",
+   "cited": [
+    "66"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 36,
+   "output_tokens": 104,
+   "context_seconds": 0.0,
+   "answer_seconds": 28.01,
+   "finished": true
+  },
+  {
+   "id": "q03",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "According to section 19(2) of the Holidays Act 2003, an employer must give the employee not less than 14 days' notice of the requirement to take the annual holidays.\n\n[s 19]",
+   "outcome": "correct",
+   "cited": [
+    "19"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 27,
+   "output_tokens": 49,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.11,
+   "finished": true
+  },
+  {
+   "id": "q04",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the maximum penalty for a company (or other body corporate) that fails to comply with the Holidays Act is **$20,000**.\n\nThis is specified in section 75(1)(b) of the Act, which states that an employer who fails to comply is liable to a penalty not exceeding $20,000 if the person involved is a company or other body corporate.\n\n[s 75]",
+   "outcome": "correct",
+   "cited": [
+    "75"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 28,
+   "output_tokens": 95,
+   "context_seconds": 0.0,
+   "answer_seconds": 27.41,
+   "finished": true
+  },
+  {
+   "id": "q05",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Information entered in the holiday and leave record must be kept for not less than 6 years after the date on which the information is entered.\n\n[81]",
+   "outcome": "correct",
+   "cited": [
+    "81"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 25,
+   "output_tokens": 33,
+   "context_seconds": 0.0,
+   "answer_seconds": 10.53,
+   "finished": true
+  },
+  {
+   "id": "q06",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An employer may have only 1 closedown period in any 12-month period.\n\n[30]",
+   "outcome": "correct",
+   "cited": [
+    "30"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 28,
+   "output_tokens": 23,
+   "context_seconds": 0.0,
+   "answer_seconds": 7.6,
+   "finished": true
+  },
+  {
+   "id": "q07",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An employee may request that their employer pay out a portion of their annual holidays entitlement in each entitlement year, but this request is limited to a maximum of one week of the employee's annual holidays per entitlement year.\n\n[28A]",
+   "outcome": "correct",
+   "cited": [
+    "28A"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 29,
+   "output_tokens": 48,
+   "context_seconds": 0.0,
+   "answer_seconds": 15.08,
+   "finished": true
+  },
+  {
+   "id": "q08",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An employee must wait 12 months after the entitlement to the alternative holiday arose before making a request to exchange it for payment.\n\n[56]",
+   "outcome": "correct",
+   "cited": [
+    "56"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 32,
+   "output_tokens": 31,
+   "context_seconds": 0.0,
+   "answer_seconds": 10.31,
+   "finished": true
+  },
+  {
+   "id": "q09",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An action to recover a penalty must be commenced within 12 months after the earlier of when the cause of action became known, or should reasonably have become known, to the Labour Inspector or employee concerned.\n\n[76]",
+   "outcome": "correct",
+   "cited": [
+    "76"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 31,
+   "output_tokens": 46,
+   "context_seconds": 0.0,
+   "answer_seconds": 14.39,
+   "finished": true
+  },
+  {
+   "id": "q10",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the **Armed Forces** are excluded from the application of the Holidays Act.\n\nThis is stated in section 7 of the Act: \"This Act—... (b) does not apply in respect of the Armed Forces as defined in section 2(1) of the Defence Act 1990.\"\n\n[7]",
+   "outcome": "correct",
+   "cited": [
+    "7"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 20,
+   "output_tokens": 74,
+   "context_seconds": 0.0,
+   "answer_seconds": 21.74,
+   "finished": true
+  },
+  {
+   "id": "q11",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "No, an employee cannot carry forward unused family violence leave into the next 12-month period. According to section 72H(1) of the Act, an employee may take up to 10 days' family violence leave in each of the 12-month periods specified in section 72D(2), but cannot carry forward any family violence leave not taken in those 12-month periods.\n\n[s 72H]",
+   "outcome": "correct",
+   "cited": [
+    "72H"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 29,
+   "output_tokens": 92,
+   "context_seconds": 0.0,
+   "answer_seconds": 27.03,
+   "finished": true
+  },
+  {
+   "id": "q12",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "If an employer dismisses an employee and then re-employs them within 1 month after the dismissal, the employee's employment must be treated as being continuous for the purposes of their entitlements under the Act.\n\n[85]",
+   "outcome": "correct",
+   "cited": [
+    "85"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 34,
+   "output_tokens": 48,
+   "context_seconds": 0.0,
+   "answer_seconds": 15.05,
+   "finished": true
+  },
+  {
+   "id": "q13",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the **Holidays Act 2003** provided in the text:\n\n*   **Sick Leave:** Each employee is entitled to **10 days** of sick leave per 12-month period. Unused sick leave **can be carried over** to subsequent 12-month periods (up to a maximum of 20 days per year).\n*   **Family Violence Leave:** Each employee is entitled to **10 days** of family violence leave per 12-month period. Unused family violence leave **cannot be carried over**; it must be taken within the 12-month period.\n\n[s 16, 72H]",
+   "outcome": "correct",
+   "cited": [
+    "16",
+    "72H"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 45,
+   "output_tokens": 137,
+   "context_seconds": 0.0,
+   "answer_seconds": 41.64,
+   "finished": true
+  },
+  {
+   "id": "q14",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the number of days' bereavement leave depends on the cause of death and the employer's acceptance:\n\n1.  **Grandparent's death**: Under section 69(2)(vii), an employee is entitled to **3 days** of bereavement leave for the death of a grandparent.\n2.  **Close friend's death**: Under section 69(2)(b), if the employer accepts that the employee has suffered a bereavement due to the death of a close friend, the employee is entitled to **1 day** of bereavement leave.\n\n[16]",
+   "outcome": "correct",
+   "cited": [
+    "16"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 47,
+   "output_tokens": 132,
+   "context_seconds": 0.0,
+   "answer_seconds": 36.4,
+   "finished": true
+  },
+  {
+   "id": "q15",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, if an employee works on a public holiday that is normally a working day for them, the employer must:\n\n1.  Provide the employee with an **alternative holiday** (Section 57).\n2.  Pay the employee for working on the public holiday in accordance with **section 50** (Section 50).\n\n[50, 57]",
+   "outcome": "wrong",
+   "cited": [
+    "50",
+    "57"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 35,
+   "output_tokens": 83,
+   "context_seconds": 0.0,
+   "answer_seconds": 25.01,
+   "finished": true
+  },
+  {
+   "id": "q16",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "No, the employee does not get time and a half for working on the public holiday because they were sick, and they do not get an alternative holiday because they did not work on any part of the day.\n\n[50, 56]",
+   "outcome": "correct",
+   "cited": [
+    "50",
+    "56"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 42,
+   "output_tokens": 51,
+   "context_seconds": 0.0,
+   "answer_seconds": 16.64,
+   "finished": true
+  },
+  {
+   "id": "q17",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "When an employee leaves within their first 12 months, the employer must pay the employee **8%** of the employee's gross earnings since the commencement of employment. When an employer regularly pays annual holiday pay with the employee's wages, the rate must be at least **8%** of the employee's gross earnings.\n\n[21, 28]",
+   "outcome": "correct",
+   "cited": [
+    "21",
+    "28"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 48,
+   "output_tokens": 72,
+   "context_seconds": 0.0,
+   "answer_seconds": 20.26,
+   "finished": true
+  },
+  {
+   "id": "q18",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the maximum penalties for non-compliance are **$10,000 for an individual** and **$20,000 for a company or other body corporate** (Section 75(1)). An action to recover this penalty may be brought by a **Labour Inspector** or an **employee concerned** (Section 76(1)). However, only a **Labour Inspector** may bring an action against a person involved in a failure to comply to recover the penalty (Section 76(1A)).\n\n[s 75, s 76]",
+   "outcome": "correct",
+   "cited": [
+    "75",
+    "76"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 37,
+   "output_tokens": 125,
+   "context_seconds": 0.0,
+   "answer_seconds": 35.79,
+   "finished": true
+  },
+  {
+   "id": "q19",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Under section 21 of the Holidays Act 2003, annual holiday pay is calculated based on the greater of the employee's **ordinary weekly pay** as at the beginning of the annual holiday and the employee's **average weekly earnings** for the 12 months immediately before the end of the last pay period before the annual holiday.\n\nRegular overtime does not count towards the first amount (ordinary weekly pay); it is excluded from the calculation of ordinary weekly pay under section 8(1)(ii).",
+   "outcome": "wrong",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 40,
+   "output_tokens": 104,
+   "context_seconds": 0.0,
+   "answer_seconds": 27.63,
+   "finished": true
+  },
+  {
+   "id": "q20",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "An employee must have completed 6 months of current continuous employment to be entitled to sick leave, and they must have completed 12 months of continuous employment to be entitled to annual holidays.\n\n[s 63, s 16]",
+   "outcome": "correct",
+   "cited": [
+    "16",
+    "63"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 31,
+   "output_tokens": 49,
+   "context_seconds": 0.0,
+   "answer_seconds": 14.21,
+   "finished": true
+  },
+  {
+   "id": "q21",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, if a public holiday falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on the following Monday.\n\nSince Mia never works Sundays, her Boxing Day (which falls on a Sunday) is treated as falling on the following Monday.\n\n[44]",
+   "outcome": "wrong",
+   "cited": [
+    "44"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 36,
+   "output_tokens": 71,
+   "context_seconds": 0.0,
+   "answer_seconds": 21.06,
+   "finished": true
+  },
+  {
+   "id": "q22",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, if ANZAC Day falls on a Sunday and the day would otherwise be a working day for the employee, the public holiday must be treated as falling on that day (the Sunday).\n\n[45]",
+   "outcome": "wrong",
+   "cited": [
+    "45"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 36,
+   "output_tokens": 48,
+   "context_seconds": 0.0,
+   "answer_seconds": 13.25,
+   "finished": true
+  },
+  {
+   "id": "q23",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Ana's employer must pay for the medical certificate required for her sick leave.\n\nSection 68(1) of the Act states that an employer may require an employee to produce proof of sickness or injury for sick leave taken under section 65, but subsection (1A) clarifies that the employer may require proof within 3 consecutive calendar days if the employer informs the employee as early as possible and agrees to meet the employee's reasonable expenses in obtaining the proof. Since Ana was told straight away that a certificate is required, the employer has fulfilled this obligation and must pay for the certificate.\n\n[68]",
+   "outcome": "correct",
+   "cited": [
+    "68"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 38,
+   "output_tokens": 125,
+   "context_seconds": 0.0,
+   "answer_seconds": 38.18,
+   "finished": true
+  },
+  {
+   "id": "q24",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Sam is entitled to 10 days of sick leave for each of the 12-month periods specified in section 63(2) of the Act. Since he has already used 4 days in the current period, he can carry over the remaining 6 days to the next period. Therefore, he will have 6 days of sick leave available next year.\n\n[6]",
+   "outcome": "wrong",
+   "cited": [
+    "6"
+   ],
+   "context_tokens": 60435,
+   "question_tokens": 46,
+   "output_tokens": 79,
+   "context_seconds": 0.0,
+   "answer_seconds": 23.12,
+   "finished": true
+  },
+  {
+   "id": "q25",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the current adult minimum wage per hour is **$811.05**.\n\nThis amount is specified in **Section 71M(1)(a)** of the *Parental Leave and Employment Protection Act 1987*, which states: \"The rate of parental leave payment payable to any eligible employee is the lesser of— (a) $811.05 per week...\". The text also notes in **Section 71N(1)** that these rates are adjusted by the same percentage as any percentage movement upward in average ordinary time weekly earnings, but the base rate remains $811.05 per week.",
+   "outcome": "wrong",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 21,
+   "output_tokens": 140,
+   "context_seconds": 0.0,
+   "answer_seconds": 39.16,
+   "finished": true
+  },
+  {
+   "id": "q26",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "NOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 23,
+   "output_tokens": 3,
+   "context_seconds": 0.0,
+   "answer_seconds": 1.56,
+   "finished": true
+  },
+  {
+   "id": "q27",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, the maximum number of hours an employee can be required to work each week is **64 hours**.\n\nThis is specified in **Section 71CE(2)** of the *Parental Leave and Employment Protection Act 1987*, which states: \"An employee may perform 1 or more hours of paid work for his or her employer on a keeping-in-touch day if... (b) the day is not within 28 days after the date on which the child in respect of whom the employee took parental leave was born.\" Additionally, **Section 71CE(3)** clarifies that an employee is treated as having returned to work if they perform more than a total of 64 hours of paid work during a period of paid parental",
+   "outcome": "wrong",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 28,
+   "output_tokens": 160,
+   "context_seconds": 0.0,
+   "answer_seconds": 46.1,
+   "finished": false
+  },
+  {
+   "id": "q28",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, there is no mention of employer KiwiSaver contributions or any specific rate for such contributions during annual holidays. The document details annual holiday entitlements, payment rates for holiday pay, sick leave, bereavement leave, and family violence leave, but does not address KiwiSaver contributions.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 27,
+   "output_tokens": 69,
+   "context_seconds": 0.0,
+   "answer_seconds": 18.62,
+   "finished": true
+  },
+  {
+   "id": "q29",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "Based on the text provided, there is no mention of redundancy compensation or any entitlement to it. The document covers annual holidays, public holidays, sick leave, bereavement leave, family violence leave, and parental leave, but does not address redundancy compensation.\n\nNOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 23,
+   "output_tokens": 55,
+   "context_seconds": 0.0,
+   "answer_seconds": 15.69,
+   "finished": true
+  },
+  {
+   "id": "q30",
+   "corpus": "two_acts",
+   "method": "full",
+   "answer": "NOT IN DOCUMENT",
+   "outcome": "correct",
+   "cited": [],
+   "context_tokens": 60435,
+   "question_tokens": 24,
+   "output_tokens": 3,
+   "context_seconds": 0.0,
+   "answer_seconds": 1.79,
+   "finished": true
+  }
+ ]
+}

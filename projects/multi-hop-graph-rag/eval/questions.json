@@ -1,0 +1,1607 @@
+[
+ {
+  "id": "m01",
+  "type": "multi",
+  "split": "dev",
+  "question": "What clusterIP value do I set to create the kind of Service a StatefulSet needs for its network identity?",
+  "answer_contains": "None",
+  "hops": [
+   {
+    "fact": "StatefulSets require a headless Service",
+    "evidence": "StatefulSets currently require a Headless"
+   },
+   {
+    "fact": "headless means clusterIP None",
+    "evidence": "clusterIP` (set )?to (`\\\"None\\\"`|None)"
+   }
+  ]
+ },
+ {
+  "id": "m02",
+  "type": "multi",
+  "split": "dev",
+  "question": "How many times are the objects that a CronJob creates retried before they are considered failed?",
+  "answer_contains": "6",
+  "hops": [
+   {
+    "fact": "a CronJob creates Jobs",
+    "evidence": "CronJob (creates|starts|is meant)|creates a Job object|creating Jobs|creates Jobs"
+   },
+   {
+    "fact": "backoffLimit defaults to 6",
+    "evidence": "backoffLimit` is set by default to 6"
+   }
+  ]
+ },
+ {
+  "id": "m03",
+  "type": "multi",
+  "split": "dev",
+  "question": "How can the finished runs that a CronJob leaves behind be deleted automatically a set time after they end?",
+  "answer_contains": "ttlSecondsAfterFinished",
+  "hops": [
+   {
+    "fact": "a CronJob creates Jobs",
+    "evidence": "CronJob (creates|starts|is meant)|creates a Job object|creating Jobs|creates Jobs"
+   },
+   {
+    "fact": "ttlSecondsAfterFinished",
+    "evidence": "ttlSecondsAfterFinished` field of (the|a) Job"
+   }
+  ]
+ },
+ {
+  "id": "m04",
+  "type": "multi",
+  "split": "dev",
+  "question": "What is the default maximum number of backends held in each object that tracks the Pod IPs behind a Service?",
+  "answer_contains": "100",
+  "hops": [
+   {
+    "fact": "EndpointSlices track a Service's Pods",
+    "evidence": "automatically creates EndpointSlices|EndpointSlices? .{0,60}(track|references)"
+   },
+   {
+    "fact": "100 endpoints each",
+    "evidence": "no more than 100 endpoints"
+   }
+  ]
+ },
+ {
+  "id": "m05",
+  "type": "multi",
+  "split": "dev",
+  "question": "If every container in a Pod has equal CPU and memory requests and limits, what oom_score_adj does the kubelet set?",
+  "answer_contains": "-997",
+  "hops": [
+   {
+    "fact": "equal requests and limits give Guaranteed QoS",
+    "evidence": "For every (Container|container) in the Pod, the (CPU|memory) limit must equal|must equal the (memory|CPU) request"
+   },
+   {
+    "fact": "Guaranteed gets -997",
+    "evidence": "The kubelet sets an `oom_score_adj` value for each"
+   }
+  ]
+ },
+ {
+  "id": "m06",
+  "type": "multi",
+  "split": "dev",
+  "question": "A Pod sets no CPU or memory requests or limits. How early is it evicted when its node runs out of resources?",
+  "answer_contains": "first",
+  "hops": [
+   {
+    "fact": "no requests or limits means BestEffort",
+    "evidence": "don't have a memory limit or a memory request|has a QoS class of `BestEffort` if|doesn't meet the criteria for either"
+   },
+   {
+    "fact": "BestEffort is evicted first",
+    "evidence": "will first evict `BestEffort`"
+   }
+  ]
+ },
+ {
+  "id": "m07",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which object can make kubectl drain refuse to remove a Pod, and can that object also stop involuntary disruptions?",
+  "answer_contains": "PodDisruptionBudget",
+  "hops": [
+   {
+    "fact": "drain respects PodDisruptionBudgets",
+    "evidence": "kubectl drain.{0,400}(PodDisruptionBudget|PDB)|(PodDisruptionBudget|PDB).{0,400}kubectl drain"
+   },
+   {
+    "fact": "involuntary disruptions cannot be prevented by a PDB",
+    "evidence": "nvoluntary disruptions cannot be prevented"
+   }
+  ]
+ },
+ {
+  "id": "m08",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which toleration lets the workload that runs one Pod on every node start on nodes marked unschedulable?",
+  "answer_contains": "node.kubernetes.io/unschedulable:NoSchedule",
+  "hops": [
+   {
+    "fact": "a DaemonSet runs a Pod per node",
+    "evidence": "DaemonSet_? ensures that all|Ensures a copy of a Pod is running"
+   },
+   {
+    "fact": "unschedulable:NoSchedule toleration",
+    "evidence": "node.kubernetes.io/unschedulable"
+   }
+  ]
+ },
+ {
+  "id": "m09",
+  "type": "multi",
+  "split": "dev",
+  "question": "On a kubeadm cluster, what happens if I kubectl delete the Pod that etcd runs in?",
+  "answer_contains": "kubelet",
+  "hops": [
+   {
+    "fact": "kubeadm runs control plane components as static Pods",
+    "evidence": "static Pods?.{0,200}(etcd|control plane components)|control plane components.{0,200}static Pods"
+   },
+   {
+    "fact": "deleting the mirror Pod does not remove it",
+    "evidence": "to delete the mirror Pod"
+   }
+  ]
+ },
+ {
+  "id": "m10",
+  "type": "multi",
+  "split": "dev",
+  "question": "How do I declare the extra memory used by the sandbox when I pick a non-default container runtime for a Pod?",
+  "answer_contains": "overhead",
+  "hops": [
+   {
+    "fact": "RuntimeClass selects the runtime",
+    "evidence": "RuntimeClass.{0,120}(allows you to specify|is a feature for selecting|container runtime configuration)"
+   },
+   {
+    "fact": "overhead field",
+    "evidence": "overhead.{0,40}(field|podFixed)|`overhead`"
+   }
+  ]
+ },
+ {
+  "id": "m11",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which annotation marks the class given to a PersistentVolumeClaim that does not name one?",
+  "answer_contains": "storageclass.kubernetes.io/is-default-class",
+  "hops": [
+   {
+    "fact": "a claim without a class gets the default StorageClass",
+    "evidence": "(PVC|PersistentVolumeClaim)s?.{0,160}(default StorageClass|DefaultStorageClass)|default `?StorageClass`?.{0,160}(PVC|PersistentVolumeClaim)"
+   },
+   {
+    "fact": "is-default-class annotation",
+    "evidence": "storageclass.kubernetes.io/is-default-c"
+   }
+  ]
+ },
+ {
+  "id": "m12",
+  "type": "multi",
+  "split": "dev",
+  "question": "If a Pod does not name an identity, which one is it given and which API issues its short-lived credential?",
+  "answer_contains": "TokenRequest",
+  "hops": [
+   {
+    "fact": "default ServiceAccount is assigned",
+    "evidence": "automatically assigned the default service account|assigns the `default` ServiceAccount|assigned? .{0,40}`default` ServiceAccount"
+   },
+   {
+    "fact": "TokenRequest API",
+    "evidence": "TokenRequest` API|TokenRequest API"
+   }
+  ]
+ },
+ {
+  "id": "m13",
+  "type": "multi",
+  "split": "dev",
+  "question": "What minimum Linux kernel version does the feature behind Memory QoS throttling need?",
+  "answer_contains": "5.8",
+  "hops": [
+   {
+    "fact": "Memory QoS uses cgroup v2",
+    "evidence": "Memory QoS.{0,120}cgroup v2|cgroup v2.{0,160}Memory ?QoS"
+   },
+   {
+    "fact": "cgroup v2 needs kernel 5.8",
+    "evidence": "[Kk]ernel version is 5\\.8|5\\.8 or later"
+   }
+  ]
+ },
+ {
+  "id": "m14",
+  "type": "multi",
+  "split": "dev",
+  "question": "What fulfils an Ingress, and how is one chosen when the Ingress does not say which?",
+  "answer_contains": "IngressClass",
+  "hops": [
+   {
+    "fact": "an ingress controller fulfils the Ingress",
+    "evidence": "Ingress controller is responsible for fulfilling|must have an Ingress controller"
+   },
+   {
+    "fact": "default IngressClass annotation",
+    "evidence": "ingressclass.kubernetes.io/is-default-class"
+   }
+  ]
+ },
+ {
+  "id": "m15",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which field on the Pods of a ReplicaSet links them to it, and what happens to them in foreground deletion of the parent?",
+  "answer_contains": "ownerReferences",
+  "hops": [
+   {
+    "fact": "metadata.ownerReferences",
+    "evidence": "ReplicaSet is linked to its Pods"
+   },
+   {
+    "fact": "foreground cascading deletion",
+    "evidence": "In foreground cascading deletion"
+   }
+  ]
+ },
+ {
+  "id": "m16",
+  "type": "multi",
+  "split": "dev",
+  "question": "A namespace quota forces Pods to declare CPU requests. What can fill them in automatically?",
+  "answer_contains": "LimitRange",
+  "hops": [
+   {
+    "fact": "quota makes requests mandatory",
+    "evidence": "quota.{0,300}must specify|must specify.{0,200}(quota|requests)"
+   },
+   {
+    "fact": "LimitRange sets defaults",
+    "evidence": "LimitRange.{0,500}(default request|default (values|limit))|[Ss]et default request"
+   }
+  ]
+ },
+ {
+  "id": "m17",
+  "type": "multi",
+  "split": "dev",
+  "question": "My NetworkPolicy has no effect. What has to implement it, and which specification version does that component need to follow?",
+  "answer_contains": "0.4.0",
+  "hops": [
+   {
+    "fact": "a network plugin implements NetworkPolicy",
+    "evidence": "implemented by (the|a supported) \\[?network plugin"
+   },
+   {
+    "fact": "CNI spec v0.4.0",
+    "evidence": "v0\\.4\\.0"
+   }
+  ]
+ },
+ {
+  "id": "m18",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which object reports how much space is left when volume creation waits until a Pod is scheduled?",
+  "answer_contains": "CSIStorageCapacity",
+  "hops": [
+   {
+    "fact": "WaitForFirstConsumer delays provisioning",
+    "evidence": "`WaitForFirstConsumer` mode which will delay"
+   },
+   {
+    "fact": "CSIStorageCapacity objects",
+    "evidence": "CSIStorageCapacity"
+   }
+  ]
+ },
+ {
+  "id": "m19",
+  "type": "multi",
+  "split": "dev",
+  "question": "Over what protocol does the kubelet talk to software such as containerd?",
+  "answer_contains": "gRPC",
+  "hops": [
+   {
+    "fact": "containerd is a container runtime",
+    "evidence": "containerd.{0,120}container runtime|container runtimes? (such as|like) containerd"
+   },
+   {
+    "fact": "CRI uses gRPC",
+    "evidence": "protocol for the communication between the kubelet|kubelet acts as a client when connecting to the container runtime via gRPC"
+   }
+  ]
+ },
+ {
+  "id": "m20",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which built-in admission controller enforces the Restricted profile, and what do I label to turn it on?",
+  "answer_contains": "namespace",
+  "hops": [
+   {
+    "fact": "Restricted is a Pod Security Standard",
+    "evidence": "Restricted.{0,200}(hardening|restrict)"
+   },
+   {
+    "fact": "Pod Security Admission uses namespace labels",
+    "evidence": "pod-security.kubernetes.io/|labels? .{0,80}namespace.{0,80}Pod Security|define the admission control mode"
+   }
+  ]
+ },
+ {
+  "id": "m21",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which label stops the child sets that a Deployment manages from overlapping?",
+  "answer_contains": "pod-template-hash",
+  "hops": [
+   {
+    "fact": "a Deployment manages ReplicaSets",
+    "evidence": "Deployment is a higher-level concept that manages ReplicaSets|Deployment manages ReplicaSets|let that Deployment manage"
+   },
+   {
+    "fact": "pod-template-hash",
+    "evidence": "`pod-template-hash` label is added"
+   }
+  ]
+ },
+ {
+  "id": "m22",
+  "type": "multi",
+  "split": "dev",
+  "question": "What are the main resource kinds of the API that the project recommends instead of Ingress?",
+  "answer_contains": "HTTPRoute",
+  "hops": [
+   {
+    "fact": "Gateway is recommended over Ingress",
+    "evidence": "recommends using Gateway"
+   },
+   {
+    "fact": "GatewayClass, Gateway, HTTPRoute",
+    "evidence": "GatewayClass.{0,400}HTTPRoute"
+   }
+  ]
+ },
+ {
+  "id": "m23",
+  "type": "multi",
+  "split": "dev",
+  "question": "What two steps does the component that assigns newly created Pods to nodes run?",
+  "answer_contains": "filtering",
+  "hops": [
+   {
+    "fact": "kube-scheduler assigns Pods",
+    "evidence": "watches for newly created Pods with no assigned"
+   },
+   {
+    "fact": "filtering and scoring",
+    "evidence": "2-step operation|1\\. Filtering"
+   }
+  ]
+ },
+ {
+  "id": "m24",
+  "type": "multi",
+  "split": "dev",
+  "question": "Is direct access to the store that holds all cluster data covered by admission control and audit logging?",
+  "answer_contains": "not",
+  "hops": [
+   {
+    "fact": "etcd stores cluster data",
+    "evidence": "key.value store used as Kubernetes' backing store"
+   },
+   {
+    "fact": "direct etcd access bypasses both",
+    "evidence": "Direct access to etcd is not subject"
+   }
+  ]
+ },
+ {
+  "id": "m25",
+  "type": "multi",
+  "split": "dev",
+  "question": "What does a driver publish so the scheduler knows which devices exist, and what does a workload create to ask for one?",
+  "answer_contains": "ResourceSlice",
+  "hops": [
+   {
+    "fact": "ResourceSlice describes devices",
+    "evidence": "Represents one or more infrastructure resources|Create ResourceSlices that provide|ResourceSlices?.{0,60}represents? one or more"
+   },
+   {
+    "fact": "ResourceClaim requests devices",
+    "evidence": "Describes the resources that a workload needs|ResourceClaims? to request|ResourceClaim describes"
+   }
+  ]
+ },
+ {
+  "id": "m26",
+  "type": "multi",
+  "split": "dev",
+  "question": "FlexVolume is deprecated. What replaces it, and which field names the driver when a PersistentVolume uses the replacement?",
+  "answer_contains": "driver",
+  "hops": [
+   {
+    "fact": "CSI replaces FlexVolume",
+    "evidence": "FlexVolume.{0,400}CSI"
+   },
+   {
+    "fact": "driver field",
+    "evidence": "`driver`: A string value that specifies the name of the volume driver"
+   }
+  ]
+ },
+ {
+  "id": "m27",
+  "type": "multi",
+  "split": "dev",
+  "question": "If the autoscaler that changes replica counts needs CPU usage, which add-on must run to supply it?",
+  "answer_contains": "Metrics Server",
+  "hops": [
+   {
+    "fact": "HPA changes the number of replicas",
+    "evidence": "HorizontalPodAutoscaler.{0,200}(automatically updates|number of (Pod )?replicas)"
+   },
+   {
+    "fact": "Metrics Server provides metrics.k8s.io",
+    "evidence": "metrics\\.k8s\\.io` API.{0,60}(provided by)"
+   }
+  ]
+ },
+ {
+  "id": "m28",
+  "type": "multi",
+  "split": "dev",
+  "question": "Can the claim that a StatefulSet creates for a replica be deleted while its Pod is still running?",
+  "answer_contains": "postponed",
+  "hops": [
+   {
+    "fact": "volumeClaimTemplates create a claim per Pod",
+    "evidence": "VolumeClaimTemplates?.{0,200}(PersistentVolumeClaim|PVC)|each Pod receives one PersistentVolumeClaim"
+   },
+   {
+    "fact": "in-use protection postpones deletion",
+    "evidence": "PVC is not removed immediately|PVC removal is postponed"
+   }
+  ]
+ },
+ {
+  "id": "m29",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which namespace holds the objects that the node agent renews to prove its machine is alive?",
+  "answer_contains": "kube-node-lease",
+  "hops": [
+   {
+    "fact": "the kubelet is the node agent",
+    "evidence": "agent that runs on each node"
+   },
+   {
+    "fact": "Leases in kube-node-lease",
+    "evidence": "kube-node-lease"
+   }
+  ]
+ },
+ {
+  "id": "m30",
+  "type": "multi",
+  "split": "dev",
+  "question": "When a high-priority Pod cannot fit, what happens to lower-priority ones, and is their disruption budget honoured?",
+  "answer_contains": "best effort",
+  "hops": [
+   {
+    "fact": "preemption evicts lower-priority Pods",
+    "evidence": "scheduler tries to preempt|preemption logic is triggered"
+   },
+   {
+    "fact": "PDB is best effort in preemption",
+    "evidence": "PDB.{0,100}best effort|best effort.{0,200}PDB"
+   }
+  ]
+ },
+ {
+  "id": "s31",
+  "type": "single",
+  "split": "dev",
+  "question": "How long do Pods stay bound to a not-ready node by default?",
+  "answer_contains": "300",
+  "hops": [
+   {
+    "fact": "300",
+    "evidence": "tolerationSeconds=300"
+   }
+  ]
+ },
+ {
+  "id": "s32",
+  "type": "single",
+  "split": "dev",
+  "question": "Which signal and grace period are used when a Pod is terminated?",
+  "answer_contains": "30",
+  "hops": [
+   {
+    "fact": "30",
+    "evidence": "TERM.{0,400}grace period|grace period.{0,300}(SIGTERM|TERM)"
+   }
+  ]
+ },
+ {
+  "id": "s33",
+  "type": "single",
+  "split": "dev",
+  "question": "How do I make a ConfigMap immutable?",
+  "answer_contains": "immutable",
+  "hops": [
+   {
+    "fact": "immutable",
+    "evidence": "immutable` field to `true"
+   }
+  ]
+ },
+ {
+  "id": "s34",
+  "type": "single",
+  "split": "dev",
+  "question": "What does the Retain reclaim policy do?",
+  "answer_contains": "Retain",
+  "hops": [
+   {
+    "fact": "Retain",
+    "evidence": "`Retain` reclaim policy allows for manual"
+   }
+  ]
+ },
+ {
+  "id": "s35",
+  "type": "single",
+  "split": "dev",
+  "question": "In which kube-proxy mode are NodePort Services limited to the node primary IP by default?",
+  "answer_contains": "nftables",
+  "hops": [
+   {
+    "fact": "nftables",
+    "evidence": "When using `nftables` mode, they are only available only|nftables` mode, they are only"
+   }
+  ]
+ },
+ {
+  "id": "s36",
+  "type": "single",
+  "split": "dev",
+  "question": "What does internalTrafficPolicy Local do?",
+  "answer_contains": "Local",
+  "hops": [
+   {
+    "fact": "Local",
+    "evidence": "internalTrafficPolicy` to `Local|internalTrafficPolicy` setting"
+   }
+  ]
+ },
+ {
+  "id": "s37",
+  "type": "single",
+  "split": "dev",
+  "question": "Are environment variables from a ConfigMap updated automatically?",
+  "answer_contains": "not",
+  "hops": [
+   {
+    "fact": "not",
+    "evidence": "environment variables are not updated automatically"
+   }
+  ]
+ },
+ {
+  "id": "s38",
+  "type": "single",
+  "split": "dev",
+  "question": "What is a taint with the NoExecute effect?",
+  "answer_contains": "evicted",
+  "hops": [
+   {
+    "fact": "evicted",
+    "evidence": "`?NoExecute`?.{0,300}evicted"
+   }
+  ]
+ },
+ {
+  "id": "s39",
+  "type": "single",
+  "split": "dev",
+  "question": "How do sidecar containers start and stop relative to app containers?",
+  "answer_contains": "reverse",
+  "hops": [
+   {
+    "fact": "reverse",
+    "evidence": "[Ss]idecar.{0,400}(reverse|opposite) order"
+   }
+  ]
+ },
+ {
+  "id": "s40",
+  "type": "single",
+  "split": "dev",
+  "question": "What does the PreStop hook do?",
+  "answer_contains": "PreStop",
+  "hops": [
+   {
+    "fact": "PreStop",
+    "evidence": "called immediately before a container is terminated"
+   }
+  ]
+ },
+ {
+  "id": "s41",
+  "type": "single",
+  "split": "dev",
+  "question": "What is the maximum size of a Secret?",
+  "answer_contains": "1MiB",
+  "hops": [
+   {
+    "fact": "1MiB",
+    "evidence": "1MiB"
+   }
+  ]
+ },
+ {
+  "id": "s42",
+  "type": "single",
+  "split": "dev",
+  "question": "What does ReadWriteOncePod mean?",
+  "answer_contains": "single Pod",
+  "hops": [
+   {
+    "fact": "single Pod",
+    "evidence": "`ReadWriteOncePod` : "
+   }
+  ]
+ },
+ {
+  "id": "s43",
+  "type": "single",
+  "split": "dev",
+  "question": "How does maxSkew work in topology spread constraints?",
+  "answer_contains": "maxSkew",
+  "hops": [
+   {
+    "fact": "maxSkew",
+    "evidence": "maxSkew`? describes"
+   }
+  ]
+ },
+ {
+  "id": "s44",
+  "type": "single",
+  "split": "dev",
+  "question": "What does a startup probe do?",
+  "answer_contains": "started",
+  "hops": [
+   {
+    "fact": "started",
+    "evidence": "[Ss]tartup probe.{0,400}(disable|slow|started)|startupProbe"
+   }
+  ]
+ },
+ {
+  "id": "s45",
+  "type": "single",
+  "split": "dev",
+  "question": "How are Pods in an Indexed Job numbered?",
+  "answer_contains": "index",
+  "hops": [
+   {
+    "fact": "index",
+    "evidence": "completion index from 0|associated completion index"
+   }
+  ]
+ },
+ {
+  "id": "s46",
+  "type": "single",
+  "split": "dev",
+  "question": "What does the cloud controller manager route controller do?",
+  "answer_contains": "routes",
+  "hops": [
+   {
+    "fact": "routes",
+    "evidence": "route controller is responsible for configuring routes"
+   }
+  ]
+ },
+ {
+  "id": "m47",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which restart policies are allowed for the Pods behind a CronJob run?",
+  "answer_contains": "OnFailure",
+  "hops": [
+   {
+    "fact": "a CronJob creates Jobs",
+    "evidence": "CronJob (creates|starts|is meant)|creates a Job object|creating Jobs|creates Jobs"
+   },
+   {
+    "fact": "Jobs allow Never or OnFailure",
+    "evidence": "RestartPolicy.{0,60}equal to `Never` or `OnFailure`|`restartPolicy`.{0,80}`Never` or `OnFailure`"
+   }
+  ]
+ },
+ {
+  "id": "m48",
+  "type": "multi",
+  "split": "dev",
+  "question": "How does the controller used for running a log collector on every node tell the scheduler where each Pod goes?",
+  "answer_contains": "nodeAffinity",
+  "hops": [
+   {
+    "fact": "log collection is a DaemonSet use",
+    "evidence": "logs collection daemon on every node"
+   },
+   {
+    "fact": "DaemonSet controller sets node affinity",
+    "evidence": "DaemonSet controller.{0,300}(nodeAffinity|affinity)"
+   }
+  ]
+ },
+ {
+  "id": "m49",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which update strategy makes the controller that gives Pods a sticky identity wait for me to delete them?",
+  "answer_contains": "OnDelete",
+  "hops": [
+   {
+    "fact": "StatefulSet keeps a sticky identity",
+    "evidence": "sticky identity"
+   },
+   {
+    "fact": "OnDelete",
+    "evidence": "`?OnDelete`?.{0,300}(manually delete|StatefulSet controller will not)"
+   }
+  ]
+ },
+ {
+  "id": "m50",
+  "type": "multi",
+  "split": "dev",
+  "question": "How do I make the controller that gives Pods a sticky identity start them all at once?",
+  "answer_contains": "Parallel",
+  "hops": [
+   {
+    "fact": "StatefulSet keeps a sticky identity",
+    "evidence": "sticky identity"
+   },
+   {
+    "fact": "Parallel pod management",
+    "evidence": "`Parallel` pod management"
+   }
+  ]
+ },
+ {
+  "id": "m51",
+  "type": "multi",
+  "split": "dev",
+  "question": "Pod Security Policy was removed. What three modes does its built-in replacement have?",
+  "answer_contains": "enforce",
+  "hops": [
+   {
+    "fact": "Pod Security Admission replaces it",
+    "evidence": "PodSecurityPolicy.{0,400}Pod Security [Aa]dmission|Pod Security [Aa]dmission.{0,200}PodSecurityPolic"
+   },
+   {
+    "fact": "enforce, audit, warn",
+    "evidence": "enforce.{0,300}audit.{0,300}warn"
+   }
+  ]
+ },
+ {
+  "id": "m52",
+  "type": "multi",
+  "split": "dev",
+  "question": "The Endpoints API is deprecated. Which label ties its replacement to a Service?",
+  "answer_contains": "kubernetes.io/service-name",
+  "hops": [
+   {
+    "fact": "EndpointSlice replaces Endpoints",
+    "evidence": "Endpoints API.{0,400}EndpointSlice|EndpointSlice.{0,300}(replacement|successor|instead of).{0,60}Endpoints"
+   },
+   {
+    "fact": "kubernetes.io/service-name label",
+    "evidence": "kubernetes\\.io/service-name"
+   }
+  ]
+ },
+ {
+  "id": "m53",
+  "type": "multi",
+  "split": "dev",
+  "question": "What superseded the ReplicationController, and which object should normally manage that successor?",
+  "answer_contains": "Deployment",
+  "hops": [
+   {
+    "fact": "ReplicaSet succeeds ReplicationController",
+    "evidence": "ReplicaSets? (is|are) the (next-generation|successors?)|next-generation ReplicationController"
+   },
+   {
+    "fact": "a Deployment should manage ReplicaSets",
+    "evidence": "let that Deployment manage|recommend using Deployments instead of directly using ReplicaSets|higher-level concept that manages"
+   }
+  ]
+ },
+ {
+  "id": "m54",
+  "type": "multi",
+  "split": "dev",
+  "question": "When the kubelet kills Pods to win back resources, what is its default hard threshold for free image storage?",
+  "answer_contains": "15%",
+  "hops": [
+   {
+    "fact": "that is node-pressure eviction",
+    "evidence": "kubelet proactively (terminates|fails)"
+   },
+   {
+    "fact": "imagefs.available<15%",
+    "evidence": "imagefs.available<15%"
+   }
+  ]
+ },
+ {
+  "id": "m55",
+  "type": "multi",
+  "split": "dev",
+  "question": "How do I turn a container that would normally finish before the app starts into one that keeps running beside it?",
+  "answer_contains": "Always",
+  "hops": [
+   {
+    "fact": "init containers finish before app containers",
+    "evidence": "must (run to completion|complete) before|run to completion before"
+   },
+   {
+    "fact": "restartPolicy Always makes it a sidecar",
+    "evidence": "sidecar.{0,200}`?restartPolicy`? set to `Always`|restartPolicy: Always` for init containers"
+   }
+  ]
+ },
+ {
+  "id": "m56",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which admission plugin stops the agent that runs on each node from adding protected labels to its own machine?",
+  "answer_contains": "NodeRestriction",
+  "hops": [
+   {
+    "fact": "the kubelet is that agent",
+    "evidence": "agent that runs on each node"
+   },
+   {
+    "fact": "NodeRestriction",
+    "evidence": "`NodeRestriction` admission plugin prevents"
+   }
+  ]
+ },
+ {
+  "id": "m57",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which feature protects the front end of the control plane from being flooded with requests?",
+  "answer_contains": "Priority and Fairness",
+  "hops": [
+   {
+    "fact": "the API server is the front end",
+    "evidence": "front end for the Kubernetes control plane"
+   },
+   {
+    "fact": "API Priority and Fairness",
+    "evidence": "API Priority and Fairness.{0,300}(classif|overload|alternative)"
+   }
+  ]
+ },
+ {
+  "id": "m58",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which objects does the network proxy that runs on every node watch to learn the backends of a Service?",
+  "answer_contains": "EndpointSlice",
+  "hops": [
+   {
+    "fact": "kube-proxy is that proxy",
+    "evidence": "network proxy that runs on each node"
+   },
+   {
+    "fact": "it watches EndpointSlices",
+    "evidence": "watching EndpointSlices|kube-proxy.{0,300}(watch|source of truth).{0,200}EndpointSlice|EndpointSlices?.{0,200}source of truth for kube-proxy"
+   }
+  ]
+ },
+ {
+  "id": "m59",
+  "type": "multi",
+  "split": "dev",
+  "question": "How can I stop a new Pod from being considered by the component that picks nodes until an outside system is ready?",
+  "answer_contains": "schedulingGates",
+  "hops": [
+   {
+    "fact": "the scheduler picks nodes",
+    "evidence": "watches for newly created Pods with no assigned"
+   },
+   {
+    "fact": "schedulingGates",
+    "evidence": "schedulingGates"
+   }
+  ]
+ },
+ {
+  "id": "m60",
+  "type": "multi",
+  "split": "dev",
+  "question": "What setting stops the object that starts work on a repeating schedule from overlapping its previous run?",
+  "answer_contains": "Forbid",
+  "hops": [
+   {
+    "fact": "a CronJob runs on a repeating schedule",
+    "evidence": "on a repeating schedule|periodic schedule"
+   },
+   {
+    "fact": "concurrencyPolicy Forbid",
+    "evidence": "`Forbid`: "
+   }
+  ]
+ },
+ {
+  "id": "m61",
+  "type": "multi",
+  "split": "dev",
+  "question": "Can the object that caps total resource use in a namespace count only Pods of one priority?",
+  "answer_contains": "PriorityClass",
+  "hops": [
+   {
+    "fact": "ResourceQuota caps a namespace",
+    "evidence": "limits aggregate resource consumption per namespace|constraints that limit aggregate"
+   },
+   {
+    "fact": "PriorityClass scope",
+    "evidence": "PriorityClass`? .{0,200}(scope|quota)|priority class.{0,100}(scope|quota)|quota.{0,120}specific priority"
+   }
+  ]
+ },
+ {
+  "id": "m62",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which label holds the index number that the controller with stable, sticky Pod names gives each Pod?",
+  "answer_contains": "pod-index",
+  "hops": [
+   {
+    "fact": "StatefulSet keeps a sticky identity",
+    "evidence": "sticky identity"
+   },
+   {
+    "fact": "pod-index label",
+    "evidence": "apps.kubernetes.io/pod-index"
+   }
+  ]
+ },
+ {
+  "id": "m63",
+  "type": "multi",
+  "split": "dev",
+  "question": "How long is the default scale-down stabilization window of the object that matches replica count to demand?",
+  "answer_contains": "300",
+  "hops": [
+   {
+    "fact": "HPA matches capacity to demand",
+    "evidence": "HorizontalPodAutoscaler.{0,200}match demand"
+   },
+   {
+    "fact": "300 seconds",
+    "evidence": "(stabilization window|stabilizationWindowSeconds).{0,300}(300|5 minutes)"
+   }
+  ]
+ },
+ {
+  "id": "m64",
+  "type": "multi",
+  "split": "dev",
+  "question": "My image is distroless with no shell. What can I add to the running Pod, and will it be restarted if it exits?",
+  "answer_contains": "ephemeral",
+  "hops": [
+   {
+    "fact": "ephemeral containers help with distroless images",
+    "evidence": "distroless.{0,400}ephemeral|ephemeral.{0,400}distroless"
+   },
+   {
+    "fact": "they are never restarted",
+    "evidence": "never be automatically restarted"
+   }
+  ]
+ },
+ {
+  "id": "m65",
+  "type": "multi",
+  "split": "dev",
+  "question": "What happens to replicas' disks when I scale down the controller that gives Pods a sticky identity?",
+  "answer_contains": "not",
+  "hops": [
+   {
+    "fact": "StatefulSet keeps a sticky identity",
+    "evidence": "sticky identity"
+   },
+   {
+    "fact": "volumes are not deleted on scale down",
+    "evidence": "scaling a StatefulSet down will _?not_? delete|will \\*not\\* delete the volumes"
+   }
+  ]
+ },
+ {
+  "id": "m66",
+  "type": "multi",
+  "split": "dev",
+  "question": "Which kind of Service builds on the one that opens a fixed port on each machine to add an external load balancer?",
+  "answer_contains": "LoadBalancer",
+  "hops": [
+   {
+    "fact": "NodePort opens a static port",
+    "evidence": "Exposes the Service on each Node's IP at a static port"
+   },
+   {
+    "fact": "LoadBalancer builds on NodePort",
+    "evidence": "type: LoadBalancer.{0,300}NodePort|equivalent to you requesting a Service of `type: NodePort`"
+   }
+  ]
+ },
+ {
+  "id": "m67",
+  "type": "multi",
+  "split": "test",
+  "question": "If I raise the flag, how many backends can each of the objects that replaced Endpoints hold at most?",
+  "answer_contains": "1000",
+  "hops": [
+   {
+    "fact": "EndpointSlices replaced Endpoints",
+    "evidence": "uses EndpointSlices rather than Endpoints|Endpoints API.{0,400}EndpointSlice"
+   },
+   {
+    "fact": "maximum of 1000",
+    "evidence": "up to a maximum of 1000"
+   }
+  ]
+ },
+ {
+  "id": "m68",
+  "type": "multi",
+  "split": "test",
+  "question": "How many parameters can I define on the object that drives automatic creation of storage volumes?",
+  "answer_contains": "512",
+  "hops": [
+   {
+    "fact": "StorageClass drives dynamic provisioning",
+    "evidence": "[Dd]ynamic(ally)? (volume )?provision.{0,300}StorageClass|automatically provisions storage"
+   },
+   {
+    "fact": "at most 512 parameters",
+    "evidence": "at most 512 parameters defined for a StorageClass"
+   }
+  ]
+ },
+ {
+  "id": "m69",
+  "type": "multi",
+  "split": "test",
+  "question": "What is the longest name allowed for the object that runs Jobs on a schedule?",
+  "answer_contains": "52",
+  "hops": [
+   {
+    "fact": "that object is a CronJob",
+    "evidence": "Manages a Job that runs on a periodic schedule|creates Jobs on a repeating schedule"
+   },
+   {
+    "fact": "52 characters",
+    "evidence": "no longer than 52 characters"
+   }
+  ]
+ },
+ {
+  "id": "m70",
+  "type": "multi",
+  "split": "test",
+  "question": "Which restart policy must Pods use when they belong to the controller for system daemons such as log collectors?",
+  "answer_contains": "Always",
+  "hops": [
+   {
+    "fact": "a DaemonSet runs system daemons",
+    "evidence": "system daemons such as log collectors|logs collection daemon on every node"
+   },
+   {
+    "fact": "RestartPolicy Always",
+    "evidence": "must have a `RestartPolicy` equal to `Always`|DaemonSet must have a .{0,40}RestartPolicy"
+   }
+  ]
+ },
+ {
+  "id": "m71",
+  "type": "multi",
+  "split": "test",
+  "question": "How much of my app stays available by default while the object that manages ReplicaSets rolls out a new version?",
+  "answer_contains": "75%",
+  "hops": [
+   {
+    "fact": "a Deployment manages ReplicaSets",
+    "evidence": "higher-level concept that manages ReplicaSets|let that Deployment manage|Deployment make use of ReplicaSets"
+   },
+   {
+    "fact": "75 percent stays up",
+    "evidence": "at least 75% of the desired number"
+   }
+  ]
+ },
+ {
+  "id": "m72",
+  "type": "multi",
+  "split": "test",
+  "question": "Does the front end of the control plane verify the certificate of the agent on each node?",
+  "answer_contains": "not",
+  "hops": [
+   {
+    "fact": "the API server is the front end",
+    "evidence": "front end for the Kubernetes control plane"
+   },
+   {
+    "fact": "kubelet certificate is not verified by default",
+    "evidence": "does not verify the kubelet's serving certificate"
+   }
+  ]
+ },
+ {
+  "id": "m73",
+  "type": "multi",
+  "split": "test",
+  "question": "How often does the controller that notices when machines go down check them?",
+  "answer_contains": "5 seconds",
+  "hops": [
+   {
+    "fact": "the node controller notices failures",
+    "evidence": "Responsible for noticing and responding when nodes go down"
+   },
+   {
+    "fact": "every 5 seconds",
+    "evidence": "state of each node every 5 seconds"
+   }
+  ]
+ },
+ {
+  "id": "m74",
+  "type": "multi",
+  "split": "test",
+  "question": "Which cascading mode does the clean-up mechanism for unused cluster resources use unless told otherwise?",
+  "answer_contains": "background",
+  "hops": [
+   {
+    "fact": "garbage collection cleans up resources",
+    "evidence": "collective term for the various mechanisms Kubernetes uses to clean up"
+   },
+   {
+    "fact": "background is the default",
+    "evidence": "uses background cascading deletion unless"
+   }
+  ]
+ },
+ {
+  "id": "m75",
+  "type": "multi",
+  "split": "test",
+  "question": "Is the autoscaler that adjusts CPU and memory requests of Pods installed by default?",
+  "answer_contains": "separately",
+  "hops": [
+   {
+    "fact": "the VerticalPodAutoscaler adjusts requests",
+    "evidence": "VerticalPodAutoscaler_? automatically updates|automatically adjusting infrastructure resource"
+   },
+   {
+    "fact": "it is a separate add-on",
+    "evidence": "VPA doesn't come with Kubernetes by default|VPA must be installed separately"
+   }
+  ]
+ },
+ {
+  "id": "m76",
+  "type": "multi",
+  "split": "test",
+  "question": "In the API recommended over Ingress, which namespaces can attach routes to a listener by default?",
+  "answer_contains": "same namespace",
+  "hops": [
+   {
+    "fact": "Gateway is recommended over Ingress",
+    "evidence": "recommends using Gateway"
+   },
+   {
+    "fact": "same namespace only",
+    "evidence": "Gateway only accepts Routes from the same namespace"
+   }
+  ]
+ },
+ {
+  "id": "m78",
+  "type": "multi",
+  "split": "test",
+  "question": "How does the component that maintains network rules on nodes treat a Service limited to node-local endpoints?",
+  "answer_contains": "Local",
+  "hops": [
+   {
+    "fact": "kube-proxy maintains network rules",
+    "evidence": "kube-proxy maintains network rules"
+   },
+   {
+    "fact": "it filters endpoints by internalTrafficPolicy",
+    "evidence": "kube-proxy filters the endpoints|tells kube-proxy to only use node local"
+   }
+  ]
+ },
+ {
+  "id": "m79",
+  "type": "multi",
+  "split": "test",
+  "question": "Which annotation marks the API copy of a Pod that the kubelet runs straight from a file on disk?",
+  "answer_contains": "kubernetes.io/config.mirror",
+  "hops": [
+   {
+    "fact": "those are static Pods",
+    "evidence": "[Ss]tatic Pods? .{0,80}managed directly by the kubelet"
+   },
+   {
+    "fact": "kubernetes.io/config.mirror",
+    "evidence": "kubernetes.io/config.mirror"
+   }
+  ]
+ },
+ {
+  "id": "m80",
+  "type": "multi",
+  "split": "test",
+  "question": "What defines the categories of hardware that can be claimed through the feature for sharing accelerators among Pods?",
+  "answer_contains": "DeviceClass",
+  "hops": [
+   {
+    "fact": "Dynamic Resource Allocation shares accelerators",
+    "evidence": "lets you request and share resources among Pods"
+   },
+   {
+    "fact": "DeviceClass defines categories",
+    "evidence": "A category of devices in the cluster|DeviceClass.{0,200}categor"
+   }
+  ]
+ },
+ {
+  "id": "m81",
+  "type": "multi",
+  "split": "test",
+  "question": "Is sensitive data encrypted by default in the key value store that backs the cluster?",
+  "answer_contains": "unencrypted",
+  "hops": [
+   {
+    "fact": "etcd is that store",
+    "evidence": "key.value store used as Kubernetes' backing store"
+   },
+   {
+    "fact": "Secrets are unencrypted by default",
+    "evidence": "stored unencrypted in"
+   }
+  ]
+ },
+ {
+  "id": "m82",
+  "type": "multi",
+  "split": "test",
+  "question": "What is the largest value a user may give the object that maps a name to a Pod's scheduling importance?",
+  "answer_contains": "1 billion",
+  "hops": [
+   {
+    "fact": "PriorityClass maps name to priority",
+    "evidence": "mapping a name to an integer priority|defines a mapping from a priority class name"
+   },
+   {
+    "fact": "1 billion",
+    "evidence": "1 billion|1000000000"
+   }
+  ]
+ },
+ {
+  "id": "m83",
+  "type": "multi",
+  "split": "test",
+  "question": "What does the object that sets per-container limits in a namespace do when a new Pod breaks them?",
+  "answer_contains": "403",
+  "hops": [
+   {
+    "fact": "LimitRange sets per-container limits",
+    "evidence": "resource consumption per container or Pod|LimitRange is a policy"
+   },
+   {
+    "fact": "the request fails with 403",
+    "evidence": "403 Forbidden.{0,200}|`?403"
+   }
+  ]
+ },
+ {
+  "id": "m84",
+  "type": "multi",
+  "split": "test",
+  "question": "What is the size limit of the object for non-confidential key-value data?",
+  "answer_contains": "1 MiB",
+  "hops": [
+   {
+    "fact": "ConfigMap stores non-confidential data",
+    "evidence": "non-confidential data in key-value pairs"
+   },
+   {
+    "fact": "1 MiB",
+    "evidence": "ConfigMap cannot exceed 1 ?MiB"
+   }
+  ]
+ },
+ {
+  "id": "m85",
+  "type": "multi",
+  "split": "test",
+  "question": "Which change triggers a new rollout in the object that manages ReplicaSets?",
+  "answer_contains": "template",
+  "hops": [
+   {
+    "fact": "a Deployment manages ReplicaSets",
+    "evidence": "higher-level concept that manages ReplicaSets|let that Deployment manage|Deployment make use of ReplicaSets"
+   },
+   {
+    "fact": "only a Pod template change",
+    "evidence": "rollout is triggered if and only if"
+   }
+  ]
+ },
+ {
+  "id": "m86",
+  "type": "multi",
+  "split": "test",
+  "question": "What does DNS return for the kind of Service that a StatefulSet depends on?",
+  "answer_contains": "IPs",
+  "hops": [
+   {
+    "fact": "StatefulSets require a headless Service",
+    "evidence": "StatefulSets currently require a Headless"
+   },
+   {
+    "fact": "DNS returns the Pod IPs",
+    "evidence": "[Hh]eadless.{0,400}resolves to the set of IPs|set of IPs of all of the Pods"
+   }
+  ]
+ },
+ {
+  "id": "m87",
+  "type": "multi",
+  "split": "test",
+  "question": "How does the kernel feature that isolates resource usage hold a container to its CPU limit?",
+  "answer_contains": "throttl",
+  "hops": [
+   {
+    "fact": "cgroups isolate resource usage",
+    "evidence": "limits, accounts for, and isolates the resource usage|constrain resources that are allocated to processes"
+   },
+   {
+    "fact": "CPU throttling",
+    "evidence": "CPU throttling|cpu.{0,40}limits are enforced by"
+   }
+  ]
+ },
+ {
+  "id": "m88",
+  "type": "multi",
+  "split": "test",
+  "question": "Does the process that frees node resources by terminating Pods honour my disruption budget?",
+  "answer_contains": "not",
+  "hops": [
+   {
+    "fact": "node-pressure eviction frees resources",
+    "evidence": "kubelet proactively terminates"
+   },
+   {
+    "fact": "it ignores PodDisruptionBudget",
+    "evidence": "does not respect your configured|doesn't respect your configured"
+   }
+  ]
+ },
+ {
+  "id": "m89",
+  "type": "multi",
+  "split": "test",
+  "question": "What chores can I automate with the design that links a controller to custom resources?",
+  "answer_contains": "backups",
+  "hops": [
+   {
+    "fact": "that is the operator pattern",
+    "evidence": "links a Controller to one or more custom resources"
+   },
+   {
+    "fact": "examples such as backups",
+    "evidence": "taking and restoring backups"
+   }
+  ]
+ },
+ {
+  "id": "m90",
+  "type": "multi",
+  "split": "test",
+  "question": "What happens by default to storage claims when I delete the controller that keeps a sticky identity for each Pod?",
+  "answer_contains": "Retain",
+  "hops": [
+   {
+    "fact": "StatefulSet keeps a sticky identity",
+    "evidence": "sticky identity"
+   },
+   {
+    "fact": "claims are retained by default",
+    "evidence": "PersistentVolumeClaims?.{0,200}`?Retain`? \\(default\\)|`Retain` \\(default\\)|default.{0,80}`?Retain"
+   }
+  ]
+ },
+ {
+  "id": "s92",
+  "type": "single",
+  "split": "test",
+  "question": "How long is a projected service account token valid by default?",
+  "answer_contains": "1 hour",
+  "hops": [
+   {
+    "fact": "1 hour",
+    "evidence": "defaults to 1 hour and must be at least 10 minutes"
+   }
+  ]
+ },
+ {
+  "id": "s93",
+  "type": "single",
+  "split": "test",
+  "question": "What is the longest delay between restarts of a crashing container?",
+  "answer_contains": "300",
+  "hops": [
+   {
+    "fact": "300",
+    "evidence": "300s|300 seconds|five minutes.{0,80}back|capped at (five|300)"
+   }
+  ]
+ },
+ {
+  "id": "s94",
+  "type": "single",
+  "split": "test",
+  "question": "What does the IfNotPresent image pull policy do?",
+  "answer_contains": "locally",
+  "hops": [
+   {
+    "fact": "locally",
+    "evidence": "`IfNotPresent` : "
+   }
+  ]
+ },
+ {
+  "id": "s95",
+  "type": "single",
+  "split": "test",
+  "question": "How long does the node controller wait before evicting Pods from an unknown node?",
+  "answer_contains": "5 minutes",
+  "hops": [
+   {
+    "fact": "5 minutes",
+    "evidence": "waits 5 minutes between marking"
+   }
+  ]
+ },
+ {
+  "id": "s96",
+  "type": "single",
+  "split": "test",
+  "question": "What is targetPort set to if I leave it out of a Service?",
+  "answer_contains": "port",
+  "hops": [
+   {
+    "fact": "port",
+    "evidence": "`targetPort` is set to the same value"
+   }
+  ]
+ },
+ {
+  "id": "s97",
+  "type": "single",
+  "split": "test",
+  "question": "Are outbound connections from a Pod allowed when no NetworkPolicy applies?",
+  "answer_contains": "allowed",
+  "hops": [
+   {
+    "fact": "allowed",
+    "evidence": "non-isolated for egress"
+   }
+  ]
+ },
+ {
+  "id": "s98",
+  "type": "single",
+  "split": "test",
+  "question": "Can I clone a PVC into a different namespace?",
+  "answer_contains": "same namespace",
+  "hops": [
+   {
+    "fact": "same namespace",
+    "evidence": "only clone a PVC when it exists in the same namespace"
+   }
+  ]
+ },
+ {
+  "id": "s99",
+  "type": "single",
+  "split": "test",
+  "question": "Must imagePullSecrets be in the same namespace as the Pod?",
+  "answer_contains": "same",
+  "hops": [
+   {
+    "fact": "same",
+    "evidence": "`imagePullSecrets` must be Secrets that exist in the same Namespace"
+   }
+  ]
+ },
+ {
+  "id": "s100",
+  "type": "single",
+  "split": "test",
+  "question": "How long can the name part of a label key be?",
+  "answer_contains": "63",
+  "hops": [
+   {
+    "fact": "63",
+    "evidence": "name segment is required and must be 63"
+   }
+  ]
+ },
+ {
+  "id": "s101",
+  "type": "single",
+  "split": "test",
+  "question": "What is the default reclaim policy of a StorageClass?",
+  "answer_contains": "Delete",
+  "hops": [
+   {
+    "fact": "Delete",
+    "evidence": "no `reclaimPolicy` is specified"
+   }
+  ]
+ },
+ {
+  "id": "s102",
+  "type": "single",
+  "split": "test",
+  "question": "What are the five phases of a Pod?",
+  "answer_contains": "Pending",
+  "hops": [
+   {
+    "fact": "Pending",
+    "evidence": "five possible Pod phases|`Pending`.{0,900}`Unknown`"
+   }
+  ]
+ },
+ {
+  "id": "s103",
+  "type": "single",
+  "split": "test",
+  "question": "What does concurrencyPolicy Replace do?",
+  "answer_contains": "replaces",
+  "hops": [
+   {
+    "fact": "replaces",
+    "evidence": "`Replace`: "
+   }
+  ]
+ }
+]

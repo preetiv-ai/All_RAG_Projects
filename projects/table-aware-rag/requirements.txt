@@ -1,0 +1,4 @@
+pdfplumber>=0.11
+numpy
+onnxruntime
+tokenizers>=0.21,<1

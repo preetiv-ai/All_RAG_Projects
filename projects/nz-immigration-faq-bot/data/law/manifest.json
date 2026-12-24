@@ -1,0 +1,20 @@
+[
+  {
+    "file": "immigration-act-2009.txt",
+    "title": "Immigration Act 2009",
+    "url": "https://www.legislation.govt.nz/act/public/2009/51/en/latest/",
+    "fetched": "2026-09-22",
+    "unit": "Section",
+    "stop_at": "Part 12 —",
+    "skip": []
+  },
+  {
+    "file": "immigration-regulations-2010.txt",
+    "title": "Immigration (Visa, Entry Permission, and Related Matters) Regulations 2010",
+    "url": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/241/en/latest/",
+    "fetched": "2026-10-19",
+    "unit": "Regulation",
+    "stop_at": null,
+    "skip": ["Schedule 1AA —"]
+  }
+]

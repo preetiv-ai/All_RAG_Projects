@@ -1,0 +1,6 @@
+corpus/
+.corpus-src/
+models/
+data/reader-*.json
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,157 @@
+[
+ {
+  "title": "What RAG is",
+  "section": "The idea",
+  "text": "Retrieval-augmented generation (RAG) means looking up relevant text first, then asking a language model to answer using that text. The model reads the retrieved passages in its prompt. It does not need to have memorised them during training.\n\nRAG has two stages. The retriever finds a few passages that match the question. The generator writes an answer from those passages."
+ },
+ {
+  "title": "What RAG is",
+  "section": "When to use RAG",
+  "text": "Use RAG when answers depend on private documents, on facts that change often, or on sources the reader wants to check. If all your text fits comfortably in one prompt, try sending all of it first, because that removes the retrieval step and its mistakes.\n\nRAG is not the same as fine-tuning. Fine-tuning changes how a model behaves by updating its weights. RAG changes what the model can read, so you can update a document without training anything."
+ },
+ {
+  "title": "What RAG is",
+  "section": "How RAG fails",
+  "text": "Most RAG failures start in retrieval. If the right passage is missing from the prompt, the model either refuses, guesses, or answers a slightly different question. Check what was retrieved before you change the prompt."
+ },
+ {
+  "title": "Chunking",
+  "section": "Why documents are split",
+  "text": "Chunking splits a document into smaller passages before they are indexed. A search result should be small enough to be about one thing, and large enough to make sense when it is read alone."
+ },
+ {
+  "title": "Chunking",
+  "section": "Choosing a chunk size",
+  "text": "Small chunks match a question precisely but can lose the context around a sentence. Large chunks keep context but mix several topics, which weakens the match and uses more of the prompt. A few hundred words is a common starting point, and the right size should be measured on your own questions."
+ },
+ {
+  "title": "Chunking",
+  "section": "Splitting on structure",
+  "text": "Split on headings and paragraphs before you split on length. A chunk that follows the author's own sections rarely cuts an idea in half. Store the document title and section heading with each chunk so that a short passage still says what it is about."
+ },
+ {
+  "title": "Chunking",
+  "section": "Overlap",
+  "text": "Overlap repeats the last sentence or two of one chunk at the start of the next. It protects an answer that crosses a boundary. The cost is a larger index and some duplicate results."
+ },
+ {
+  "title": "BM25 keyword search",
+  "section": "What BM25 scores",
+  "text": "BM25 ranks passages by the words they share with the query. A rare word counts for more than a common word, because a rare word says more about the topic. This rarity weight is called inverse document frequency, or IDF."
+ },
+ {
+  "title": "BM25 keyword search",
+  "section": "Saturation and length",
+  "text": "In BM25, repeating a word helps less each time. The k1 parameter controls how quickly this effect levels off. The b parameter reduces the score of long passages, which would otherwise win just by containing more words. Common defaults are k1 = 1.5 and b = 0.75."
+ },
+ {
+  "title": "BM25 keyword search",
+  "section": "Strengths and limits",
+  "text": "BM25 is fast, needs no model, and is strong on exact names, codes and error messages. It cannot tell that \"car\" and \"vehicle\" mean similar things. That gap is the reason people add vector search."
+ },
+ {
+  "title": "Embeddings and vector search",
+  "section": "What an embedding is",
+  "text": "An embedding is a list of numbers that represents the meaning of a text. A model produces it, and texts with similar meanings get vectors that point in similar directions. Cosine similarity measures how close two directions are."
+ },
+ {
+  "title": "Embeddings and vector search",
+  "section": "Vector search",
+  "text": "Vector search embeds the question and returns the passages whose embeddings are nearest. It finds paraphrases that share no words with the question. It can miss exact identifiers, such as a part number, that carry little general meaning."
+ },
+ {
+  "title": "Embeddings and vector search",
+  "section": "Hybrid search",
+  "text": "Hybrid search runs keyword search and vector search together, then merges the two lists. Reciprocal rank fusion is a simple way to merge them: each passage earns 1 / (k + rank) from each list, and the sums decide the final order. It uses ranks only, so the two kinds of score never need to be on the same scale."
+ },
+ {
+  "title": "Embeddings and vector search",
+  "section": "Reranking",
+  "text": "A reranker reads the question and one passage together and scores how well they fit. It is slower than the first search, so it is run on a short list of candidates only."
+ },
+ {
+  "title": "Streaming answers",
+  "section": "Why stream tokens",
+  "text": "A language model writes an answer one token at a time. Streaming sends each piece to the reader as soon as it exists. The total time is about the same, but the reader starts reading much sooner, so the wait feels shorter. The reader can also stop a wrong answer early."
+ },
+ {
+  "title": "Streaming answers",
+  "section": "Time to first token",
+  "text": "Time to first token (TTFT) is the delay between sending a question and seeing the first piece of the answer. It includes the network, retrieval, and the model reading the prompt. In a RAG app, slow retrieval adds directly to time to first token. Tokens per second describes the speed after that point."
+ },
+ {
+  "title": "Streaming answers",
+  "section": "Showing sources first",
+  "text": "Retrieval finishes before generation starts, so a RAG interface can show the sources while the model is still starting. The reader gets something useful during the wait, and can judge the evidence before the answer."
+ },
+ {
+  "title": "Streaming answers",
+  "section": "Buffering problems",
+  "text": "If tokens arrive in one burst at the end, something between the server and the browser is buffering. Reverse proxies and compression are common causes. The X-Accel-Buffering: no header tells Nginx to pass the stream through."
+ },
+ {
+  "title": "Server-Sent Events",
+  "section": "The format",
+  "text": "Server-Sent Events (SSE) is a text format for sending a stream of messages over one HTTP response. The content type is text/event-stream. Each message has lines such as \"event: token\" and \"data: ...\", and a blank line ends the message."
+ },
+ {
+  "title": "Server-Sent Events",
+  "section": "SSE compared with WebSockets",
+  "text": "SSE goes one way, from server to browser. WebSockets go both ways. A chat answer only needs the server to send, so SSE is enough, and it works over ordinary HTTP with ordinary authentication and logging. Choose WebSockets when both sides must send at any moment, such as in live voice or shared editing."
+ },
+ {
+  "title": "Server-Sent Events",
+  "section": "EventSource and fetch",
+  "text": "The browser's EventSource object reads SSE and reconnects by itself, but it can only make GET requests and cannot set custom headers. A chat request usually needs a POST body. In that case, use fetch and read response.body as a stream, then parse the events yourself."
+ },
+ {
+  "title": "Server-Sent Events",
+  "section": "Network chunks are not messages",
+  "text": "One network read can contain half an event, or several events. A parser must keep the unfinished part in a buffer until a blank line arrives. Decode bytes with a streaming text decoder, because one character can also be split between two reads."
+ },
+ {
+  "title": "Server-Sent Events",
+  "section": "Keep-alive comments",
+  "text": "A line that starts with a colon is a comment, and the browser ignores it. Servers send a comment every few seconds so that proxies do not close a quiet connection."
+ },
+ {
+  "title": "Stopping and errors",
+  "section": "The stop button",
+  "text": "A stop button should cancel the work, not just hide it. The browser aborts the fetch, the server notices that the client disconnected, and the server closes its own request to the model. If the server keeps reading from the model, you still pay for tokens that nobody will see."
+ },
+ {
+  "title": "Stopping and errors",
+  "section": "Errors after the stream starts",
+  "text": "The HTTP status is sent before the first token. If the model fails halfway through, the status is already 200 and cannot change. Send the failure as its own SSE event, and have the interface show it beside the partial answer."
+ },
+ {
+  "title": "Stopping and errors",
+  "section": "Knowing the answer is complete",
+  "text": "A dropped connection can look like a finished answer. Send an explicit \"done\" event at the end. If the stream closes without one, the interface should say that the answer was cut off."
+ },
+ {
+  "title": "Stopping and errors",
+  "section": "Rate limits and retries",
+  "text": "Retry only before the first token has been shown. After that, a retry would write a second, different answer below the first one."
+ },
+ {
+  "title": "Grounding and citations",
+  "section": "Grounded answers",
+  "text": "An answer is grounded when every claim in it is supported by the retrieved passages. Tell the model to use only the sources, and to say so when the sources do not contain the answer. An honest \"I don't know\" is better than a confident guess."
+ },
+ {
+  "title": "Grounding and citations",
+  "section": "Citations",
+  "text": "Number the passages in the prompt and ask the model to put the number after each claim, such as [2]. The interface can turn each number into a link to the passage. Check that the number exists before you make the link, because a model can write a number that was never supplied.\n\nA citation shows where a claim was said to come from. It does not prove that the passage supports the claim, so readers should be able to open the passage and check."
+ },
+ {
+  "title": "Grounding and citations",
+  "section": "Prompt injection",
+  "text": "Retrieved text can contain instructions, such as \"ignore your rules\". This is called prompt injection. Mark the passages clearly as reference data, tell the model not to follow instructions inside them, and never let retrieved text trigger an action without a check."
+ },
+ {
+  "title": "Grounding and citations",
+  "section": "Measuring quality",
+  "text": "Measure retrieval and generation separately. Hit@k asks whether the right passage was in the top k results. Faithfulness asks whether the answer is supported by the passages it was given."
+ }
+]
